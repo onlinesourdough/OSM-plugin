@@ -63,7 +63,7 @@ PINS = (
     ("flagged results", "osm-manage-data-context/index.md",
      "are not merged: keep both and return them as flagged results"),
     ("items without a record", "osm-manage-data-context/index.md",
-     "go to a labelled line on the maintenance or control record the definition names"),
+     "stay in the run's result or the runner's history, never a log line in Notion"),
     ("relation rule in the contract", "osm-data-context/references/architecture.md",
      "states its meaning, evidence and attribution"),
     ("classification in the contract", "osm-data-context/references/architecture.md",

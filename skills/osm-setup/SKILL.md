@@ -2,7 +2,7 @@
 name: osm-setup
 description: "Set up or resume OSM and its Notion context home, or check and repair a broken install."
 metadata:
-  version: "4.0.2"
+  version: "4.1.0"
 ---
 
 # OSM:setup
@@ -86,7 +86,12 @@ calls back into Setup. Interview's new-connection route is separate:
    owns manual/task-time curation; [Dreaming](../osm-dreaming/SKILL.md) reflects
    across recent work, manually or scheduled. Scheduling through the host needs
    an explicit request and exact authority. Record only readable history/source
-   routes; unavailable or unqualified routes stay explicit gaps.
+   routes; unavailable or unqualified routes stay explicit gaps. When recurring
+   upkeep is set up, create one daily Dreaming routine in the runner whose
+   prompt carries Dreaming's [run rules](../osm-dreaming/SKILL.md#run-rules)
+   and its no-report, no-run-log return. In the definition record only that its
+   [run receipts](../osm-data-context/references/architecture.md#maintenance-loop)
+   stay in the runner's own history and Notion gets no meta log.
 7. **Check the whole accepted plan.** Deliver the agreed result and verify the
    foundation, continuing write policy, pointer and brief snapshot confirmation.
    An explicitly chosen narrow policy is valid; a task grant alone does not

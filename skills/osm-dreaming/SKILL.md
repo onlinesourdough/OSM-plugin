@@ -2,7 +2,7 @@
 name: osm-dreaming
 description: "Keep the Notion context home useful, readable and current between tasks."
 metadata:
-  version: "1.5.0"
+  version: "1.6.0"
 ---
 
 # OSM:dreaming
@@ -13,9 +13,9 @@ progress, decisions and source changes; hand authorized curation to
 [Manage Data & Context](../osm-manage-data-context/index.md). Task-time Log
 captures lasting context at checkpoints; Dreaming reviews it across work.
 
-A person or caller invokes it; it creates no schedule, store or service.
-The invocation owns model, effort and quota. Qualify a cheaper model on the same
-inputs before switching a live caller ([model measurement](../osm/references/model-measurement.md)).
+A person or a runner's routine invokes it; it creates no schedule, store or
+service. The invocation owns model, effort and quota
+([model measurement](../osm/references/model-measurement.md)).
 
 ## Start
 
@@ -23,9 +23,8 @@ The request or job prompt is the mandate. Fetch the home's root entry once per
 run and use the current definition to select sources, write policy and
 checkpoints. For each due source, follow its recorded scope, contract and
 reader. Skip automatic intake from a recurring source without its required
-agreement and report the coverage gap. Use only this host's selected, qualified routes, including due CRM or accounting
-sources. Keep transcripts and live records with their owners; report unavailable
-or unqualified routes.
+agreement and note the gap. Use only this host's selected, qualified routes;
+keep transcripts and live records with their owners and note unavailable routes.
 
 The definition is a gateway, not an ingestion list. Query selected tools directly
 without importing their records. Apply permitted use, processing environment and
@@ -33,10 +32,29 @@ retention to reads, proposed memories and results. Source-only or restricted
 material stays at its owner: no hidden copy in a summary or receipt. Retain only
 permitted context and content-free progress.
 
-An unattended run uses the recorded mandate and already available evidence.
-Apply supported, authorized repairs without waiting for the owner. Report
-specific failures while continuing independent selected work. Dreaming uses its own start and finish:
-skip task-time Prime and Log and exclude maintenance sessions from chat intake.
+An unattended run uses the recorded mandate and already available evidence,
+applies authorized repairs without waiting, and notes specific failures while
+continuing independent work. Skip task-time Prime and Log and exclude
+maintenance sessions from chat intake.
+
+## Run rules
+
+Defaults the owner can change in the definition:
+
+- **Stop** if the OSM MCP or Notion cannot be loaded; the failed run shows in the
+  runner's history.
+- **Reach.** Source only what this host can reach; other hosts capture with Log
+  at the source.
+- **Budget.** About 15 minutes and at most 20 Notion writes per run.
+- **One fact, one owner.** Merge a duplicate or point it to the owning page; never
+  copy. Add a section to an existing page before creating one.
+- **Label.** Every record created or changed gets Evidence (Knowledge: its
+  provenance text) starting `OSM Dreaming YYYY-MM-DD:` with the run date, then
+  the real source. In Knowledge also set Evidence from to the existing agent-work
+  option. No schema change.
+- **Retention.** Mark stale records Superseded with a link to the replacement.
+  Trash one only after 30 days Superseded, when it links its replacement and has
+  no backlinks; never trash a decision with its rationale.
 
 ## Select
 
@@ -47,11 +65,9 @@ or flagged. Follow the shared
 for archived history, deduplication and selected operational sources. Read the
 smallest useful part and skip routine chatter.
 
-A created-since boundary only helps discovery. Review completed turns in
-unfinished work when supported, and hold the active turn by its stable
-identity. Revisit it as it progresses or finishes, however old its creation
-time. Report the last supported milestone, open question and next step without
-promoting incomplete work to a finished result. Discovery, inspection and
+A created-since boundary only helps discovery. Hold an unfinished active turn
+by its stable identity and revisit it as it progresses, however old; never
+promote incomplete work to a finished result. Discovery, inspection and
 verified-write progress are separate; see the
 [item and stage failure rules](../osm-data-context/references/architecture.md#item-and-stage-failures).
 
@@ -74,43 +90,34 @@ Check each candidate before keeping it:
   and [retrieval order](../osm-data-context/references/architecture.md#retrieval):
   authority belongs to the fact, not its edit or import date. Source edits or
   re-extraction never override owner corrections or accepted decisions. Read live
-  finance, accounts and status at their owner; keep the purpose, access route and
-  freshness boundary here. Snapshots need a clear use and visible date.
+  finance, accounts and status at their owner; snapshots need a use and a date.
 - **Records.** Compare identity and meaning. Consolidate only verified duplicates,
   preserving unique evidence, human originals and accepted decisions. Keep both
   versions of unsettled conflicts, including duplicate current Keys, and flag them.
 - **Repair.** Recheck recently changed or flagged records and the routes that
-  made relevant evidence hard to find. Use already available authoritative
-  evidence, such as an attributed owner decision in chat or a live record at
-  its owning source. Recheck Prime and Log's session repair notes against
-  their evidence within the selected history scope. Review changed or due OSM
-  records even when history is unavailable, and report the uninspected
-  coverage. Correct a proven error, broken link or stale projection in its
-  existing OSM record. If Prime used the wrong scope, source or route, repair
-  a verified stored error under policy and surface the impact on the earlier
-  answer in the run result.
-  Propose behavior or access changes through their owners.
+  made relevant evidence hard to find, using available authoritative evidence
+  such as an attributed owner decision or a live record at its source. Recheck
+  Prime and Log's repair notes against their evidence. Review changed or due
+  records even without history, noting uninspected coverage. Correct a proven
+  error, broken link or stale projection in its existing record; note the impact
+  of a wrong Prime route on the earlier answer. Propose behavior or access
+  changes through their owners.
 - **Memory.** Keep the current record concise with enough evidence to use it.
   For verified duplicates or replaced decisions, preserve unique evidence in
   the applicable records and use the schema's Superseded state to keep
   replaced rows out of current retrieval. Use Needs review for a material
-  freshness gap under source policy. Age breaks ties between comparable evidence;
-  it never retires valid decisions or history. Stay within the run budget.
-- **Definition.** Check exact destinations and source references touched by
-  this run or due for a route review, including missing or moved links. Before
-  changing a route, verify the identity, selected account and scope. Read back
-  the compact definition and confirm the native destinations remain reachable.
-  Use the existing [drift rules](../osm-data-context/references/architecture.md#maintained-controls-and-skills)
-  for proposals. The job's recorded policy, source selection and runtime pins
-  govern the run.
-
-- **Readability.** Within the changed, due or flagged set and run budget, repair
-  misleading titles, incoherent explanations or Summaries, broken links and
-  navigation when evidence and authority support it. Preserve owner-chosen titles,
-  order, icons and voice; use approved icon defaults where applicable. No whole-home
-  cosmetic sweep. Non-substantive hygiene never bumps Revised or changes Source or
-  Source date. Unsupported or out-of-mandate view, icon or structural edits become
-  proposals. Selected Content follows
+  freshness gap under source policy. Age only breaks ties; it never retires
+  valid decisions or history.
+- **Definition.** Check destinations and source references touched by this run
+  or due for review, including missing or moved links. Before changing a route,
+  verify identity, account and scope; read back the definition. Use the
+  [drift rules](../osm-data-context/references/architecture.md#maintained-controls-and-skills)
+  for proposals. The job's recorded policy, sources and pins govern the run.
+- **Readability.** Within the changed, due or flagged set, repair misleading
+  titles, incoherent Summaries, broken links and navigation when evidence and
+  authority support it. Preserve owner-chosen titles, order, icons and voice; no
+  whole-home cosmetic sweep. Hygiene never bumps Revised, Source or Source date.
+  Unsupported view, icon or structural edits become proposals. Selected Content follows
   [Content foundation](../osm-data-context/references/notion/content-foundation.md);
   upkeep neither activates deferral nor starts an editorial workflow.
 
@@ -131,13 +138,12 @@ An unchanged replay produces no context writes. A newly completed due review
 can clear or move Review due under the
 [maintenance loop](../osm-data-context/references/architecture.md#maintenance-loop).
 An uncertain write, a conflict and a denied or removed source keep their
-verified progress and are reported as they are.
+verified progress and are noted as they are.
 
 ## Return
 
-Report concisely: verified changes with provenance, what was inspected, useful
-open progress and next actions, what stays pending and why, and actionable
-failures. Use the existing task or project status where authorized, or the
-existing control record or native history the definition names. Keep run logs
-out of Memory. An empty report means nothing needed attention in what was
-checked, not that the home is in good shape.
+The result is the Memory and Knowledge records written, each with Source and
+Evidence. Send no report and write no run log or meta record in Notion. End with
+a short summary in the runner's history: verified changes, what was inspected,
+what stays pending and why, and actionable failures. An empty summary means
+nothing needed attention in what was checked, not that the home is healthy.

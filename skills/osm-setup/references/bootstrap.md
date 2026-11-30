@@ -84,7 +84,11 @@ runtime.
    tool qualification; report any limit the host cannot enforce.
 7. **Show state.** Report current coverage, the qualified reader and source-route
    states and the actual last scheduled result, each as its own readiness state.
-   Establish maintenance only under the owner's recurring-work authority. A saved
+   Establish maintenance only under the owner's recurring-work authority: one
+   daily Dreaming routine in the runner, its prompt carrying Dreaming's
+   [run rules](../../osm-dreaming/SKILL.md#run-rules) and no-report return.
+   Record in the definition only that its run receipts stay in the runner's own
+   history and Notion gets no meta log. A saved
    schedule, a manual proof and actual timed use are different states; an
    unchanged run makes zero writes.
    An authorised source that is currently empty shows as configured/empty with
