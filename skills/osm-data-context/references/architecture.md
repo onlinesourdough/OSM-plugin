@@ -542,7 +542,8 @@ Reader, collector and curator are different roles with different credentials.
   individually granted pages stay canonical, while new records need a qualified
   parent with suitable inherited access. Never widen a business database to make
   creation work. Trash is qualified separately under explicit action authority:
-  no purge and no standing daily delete. No user-directory, comments or
+  no purge and no standing daily delete beyond the gated
+  [retention rule](#maintenance-loop). No user-directory, comments or
   agent-session permissions by default.
 - **Official Notion plugin**: the normal owner-setup route. Verify its actual
   account and page access. Preserve an existing selected route. It is never
@@ -841,8 +842,8 @@ For each: reread, revise the concise current
 record, keep relevant history, verify, and set only meaningful dates. A missing source or
 owner choice becomes a precise pending item. Unchanged content gets no rewrite
 and no date. Context upkeep stays core without any Content store and keeps
-one existing job with its runtime, scope and checkpoints. A run returns the
-needs-attention list that [Manage Data & Context](../../osm-manage-data-context/index.md#upkeep)
+one existing job with its runtime, scope and checkpoints. A run ends with the
+needs-attention list in its runner's history, as [Manage Data & Context](../../osm-manage-data-context/index.md#upkeep)
 defines, and advances a checkpoint only after readback.
 
 - **Completing a review.** A completed review with no substantive change leaves
@@ -860,6 +861,16 @@ defines, and advances a checkpoint only after readback.
   selected upkeep cycle and is never promised as instant. Resume leaves no
   duplicates, and unchanged replay writes nothing. Use native relations and
   stable references; no graph service.
+- **Run receipts.** A recurring job's run history stays in the tool that runs
+  it, whichever runner that is; the definition records this next to the job's
+  checkpoint. Notion gets no run log: no log page, log entry or run list in
+  Memory, Knowledge or elsewhere. What a run leaves in Notion is its real
+  Memory and Knowledge records, each with Source and Evidence.
+- **Retention.** Stale records are marked Superseded with a link to their
+  replacement. A recurring job may move one to Notion's trash only when the
+  route qualifies trash, it has been Superseded for at least 30 days (an owner
+  default), it links its replacement and it has no backlinks. A decision with
+  its rationale is never trashed.
 - The safeguards are unchanged: read-before-write, complete-body and
   unknown-block checks, conflict detection, stable-key deduplication, native
   child references, uncertain-write reconciliation and verified readback.
