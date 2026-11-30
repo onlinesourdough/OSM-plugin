@@ -461,11 +461,11 @@
       "authoritative_for": "Setup and configuration explanation and its special cases: Notion access choices, provider API keys, agent workspace and tools",
       "original": {
         "notion": "40d6d2e17f56812bb597fef2bdc1265d",
-        "revision": "26f4ceb64668c7c1ef06d0f46f42a9589ce97f3072cc5711da534d65dcc8926f",
+        "revision": "65f9992966caba2bc94c5aaeb6bce5704290420bbed786ece4e9106470484d53",
         "edition": "0.39.1",
         "reader": "notion-api-markdown-v2-stable-media/1",
-        "read_at": "2026-11-26T10:27:48+00:00",
-        "last_edited_time": "2026-11-26T10:28:00.000Z"
+        "read_at": "2026-11-30T15:31:57+00:00",
+        "last_edited_time": "2026-11-30T15:25:00.000Z"
       }
     },
     {
