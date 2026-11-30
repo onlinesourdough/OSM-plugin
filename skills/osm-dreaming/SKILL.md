@@ -2,7 +2,7 @@
 name: osm-dreaming
 description: "Keep the Notion context home useful, readable and current between tasks."
 metadata:
-  version: "1.6.0"
+  version: "1.7.0"
 ---
 
 # OSM:dreaming
@@ -129,9 +129,9 @@ access, or send anything.
 Manage Data & Context owns writes and readback under its
 [upkeep rules](../osm-manage-data-context/index.md#upkeep) and recorded
 [home write policy](../osm-data-context/references/architecture.md#home-write-policy).
-Use its writing and schema procedures, without a second writer. Method changes go to
-[Manage Skills](../osm-manage-skills/index.md); a note does not become a skill by
-itself. When neither the mandate nor a recorded policy covers a result, return
+Use its writing and schema procedures, without a second writer. Method changes
+and skill reviews go to [Manage Skills](../osm-manage-skills/index.md); a note
+does not become a skill by itself. When neither the mandate nor a recorded policy covers a result, return
 the proposed change.
 
 An unchanged replay produces no context writes. A newly completed due review

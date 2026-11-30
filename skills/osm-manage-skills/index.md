@@ -7,8 +7,10 @@ This OSM skill owns the reviewed lifecycle for capabilities and personal/team
 skills: creation/import/edit/rename/removal decisions, canonical placement,
 registration and discovery, plus adoption, update and rollback. Follow the
 [owner skill lifecycle](references/owner-skills.md) for personal/team methods. The
-native Skill Creator owns authoring mechanics; Manage Data & Context owns durable
-owner facts. Neither takes back this lifecycle.
+native Skill Creator owns authoring mechanics where the host has one; otherwise
+use [skill creator](references/skill-authoring.md), whose rules also govern
+skill text and skill reviews. Manage Data & Context owns durable owner facts.
+Neither takes back this lifecycle.
 
 Use the Notion Skills store for owner placement and discovery through
 that lifecycle; a cloud page is not automatically a native installation.

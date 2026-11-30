@@ -16,7 +16,8 @@ the actual connected user's access. Notion permissions enforce access, not label
 Promoting a personal skill to Team requires explicit scope, review of private
 content/references and verified permissions; ordinary onboarding grants no sharing.
 
-Use the native Skill Creator for authoring mechanics and validation. Notion is
+Use the native Skill Creator for authoring mechanics and validation, or
+[skill creator](skill-authoring.md) when the host has none. Notion is
 the canonical destination; any local authoring directory is
 temporary staging. Preserve the skill's identity, invocation policy, supporting
 files and dependencies. Updating one skill does not authorize an inventory-wide

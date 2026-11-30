@@ -26,7 +26,8 @@ authority first. Do not place a shared method in an individual global folder or
 promote a personal skill by changing its label. Preserve actual access controls.
 
 Use the harness's available Skill Creator for authoring and validation, giving
-it the explicit canonical destination above. Do not copy the creator into OSM,
+it the explicit canonical destination above. Without one, follow
+[skill creator](skill-authoring.md); its rules apply to skill text either way. Do not copy the creator into OSM,
 accept its unrelated default directory, or create a second canonical body.
 An explicit owner-requested alternative takes precedence; report how its
 discovery and backup differ. Pass accepted task intent, not unrelated context.
