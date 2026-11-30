@@ -8,7 +8,7 @@ OSM uses the same hybrid model proven by Notion:
 
 - **Plugin-capable apps** (Codex, Claude Code, Cursor, Gemini CLI, Copilot CLI, Pi) keep the official native OSM plugin from GitHub for native auto-triggering and offline `SKILL.md` discovery.
 - **MCP-capable apps without that plugin format** (OpenBot, Grok Bot, custom MCP clients) connect once to the public OSM MCP server (`https://mcp.onlinesourdough.com/mcp`, or pinned `/v0.39.1/mcp`) and receive the exact same reviewed GitHub release — no manual ZIP repackaging, no stale local copies.
-- **Keep the short host instructions as your backbone:** Because MCP-only apps do not store local `SKILL.md` files, put the six-line host bridge (from `osm_get_setup_guide`) in the app's persistent instructions or standing memory, alongside your separate official Notion MCP connection.
+- **Keep the short host instructions as your backbone:** Because MCP-only apps do not store local `SKILL.md` files, run OSM Setup (`osm_get_setup_guide`) and paste the six-line host bridge it returns into the app's persistent agent instructions or standing memory, alongside your separate official Notion MCP connection. Steps: [MCP-only setup](../../docs/mcp-server.md#backbone-on-mcp-only-apps-openbot-grok-bot-and-similar).
 
 ## Public hosted endpoint
 
@@ -27,7 +27,7 @@ OSM uses the same hybrid model proven by Notion:
 
 | Tool | Purpose |
 | --- | --- |
-| `osm_get_setup_guide` | Returns `osm-setup/SKILL.md` and the short host bridge template |
+| `osm_get_setup_guide` | Returns `osm-setup/SKILL.md`, the MCP-only setup steps and the short host bridge template |
 | `osm_list_skills` | Compact index of all 8 discoverable skills (name, description, version, SHA-256) and 4 reference folders |
 | `osm_get_skill` | Full `SKILL.md` and supporting reference list for one skill by exact name |
 | `osm_get_reference` | Exact content and SHA-256 of one bundled reference file or `docs/osm.md` |

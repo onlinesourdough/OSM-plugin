@@ -25,8 +25,8 @@ grant access merely because you installed a plugin.
 Prime finds the smallest relevant context for a task,
 Log saves lasting changes at a useful checkpoint, and Dreaming checks recent
 work and selected sources between tasks. Your Notion home keeps the definition
-and databases. The short host instructions link to it and prefer the host's
-built-in workspace and tools, including its side panel where available.
+and databases. The short host instructions link to it, point to the OSM skills and prefer
+the host's built-in workspace and tools.
 
 Authorised Notion pages and their accompanying replies use the destination's
 useful format, with the point first and relevant evidence kept readable.
@@ -179,7 +179,7 @@ Apps that support MCP without the plugin formats above can connect directly to t
 - **Pinned release:** `https://mcp.onlinesourdough.com/v0.39.1/mcp`
 - **Health & SHA-256 verification:** `https://mcp.onlinesourdough.com/health`
 
-It is **public, stateless, read-only and login-free**: it stores no user data, logs no requests, rejects credentials/cookies, and never accesses Notion. Your official Notion MCP remains separate and owns your Notion home. Because MCP-only apps do not install local `SKILL.md` files, keep the same six-line short host instructions (from `osm_get_setup_guide`) in the app's persistent instructions or standing memory as the backbone pointing to your `AI Operating Model`.
+It is **public, stateless, read-only and login-free**: it stores no user data, logs no requests, rejects credentials/cookies, and never accesses Notion. Your official Notion MCP remains separate and owns your Notion home. Because MCP-only apps do not install local `SKILL.md` files, the six-line short host instructions are the backbone pointing to your `AI Operating Model`: connect the server and your Notion connector, ask the agent to run OSM Setup (`osm_get_setup_guide`), paste the six lines it returns into the app's persistent agent instructions (or standing memory if it has none), and check Prime in a fresh chat. See [MCP-only setup](docs/mcp-server.md#backbone-on-mcp-only-apps-openbot-grok-bot-and-similar).
 
 You can also run it offline over stdio (`node apps/mcp/stdio.mjs`), locally over Streamable HTTP (`node apps/mcp/http.mjs`), or self-host the included zero-dependency Cloudflare Worker (`apps/mcp/wrangler.jsonc`). See [apps/mcp/README.md](apps/mcp/README.md).
 

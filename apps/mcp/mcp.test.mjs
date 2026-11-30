@@ -76,6 +76,8 @@ test('MCP initialize, ping, tools/list, tools/call, resources, and prompts work'
   });
   assert.match(setup.result.content[0].text, /# OSM:setup/);
   assert.match(setup.result.content[0].text, /Use OSM Prime when relevant context is missing/);
+  assert.match(setup.result.content[0].text, /## MCP-only hosts[\s\S]*osm_get_setup_guide[\s\S]*persistent agent instructions/);
+  assert.doesNotMatch(setup.result.content[0].text, /## Evidence limits/);
 
   const prime = handleJsonRpcMessage({
     jsonrpc: '2.0',
