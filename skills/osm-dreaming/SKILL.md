@@ -130,7 +130,7 @@ Manage Data & Context owns writes and readback under its
 [upkeep rules](../osm-manage-data-context/index.md#upkeep) and recorded
 [home write policy](../osm-data-context/references/architecture.md#home-write-policy).
 Use its writing and schema procedures, without a second writer. Method changes
-and skill reviews go to [Manage Skills](../osm-manage-skills/index.md); a note
+and skill reviews go to [Skill Creator](../osm-skill-creator/index.md); a note
 does not become a skill by itself. When neither the mandate nor a recorded policy covers a result, return
 the proposed change.
 

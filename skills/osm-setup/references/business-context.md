@@ -22,7 +22,7 @@ offer is current or who approves a price. Never complete the map with assumption
 
 Docs holds facts and links to maintained sources. Skills holds repeatable ways
 to use them. Inspect existing SOPs, checklists and useful prompts with the owner;
-adapt selected personal methods through Manage Skills, preserving references.
+adapt selected personal methods through Skill Creator, preserving references.
 Do not copy shared plugin methods or project skills into personal Skills, or
 invent a skill for every area. Working principles are optional owner preferences
 or real constraints, not a default philosophy to generate for every customer.

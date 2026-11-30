@@ -1,6 +1,6 @@
 # Personal and team skill lifecycle and discovery
 
-Manage Skills owns this owner-method procedure. Use it when an authorized
+Skill Creator owns this owner-method procedure. Use it when an authorized
 conversation creates, imports, edits, renames or removes a personal or team
 skill, and when Setup places owner methods. Callers link here; do not copy these
 steps into another skill. It keeps personal placement, registration and
@@ -25,9 +25,9 @@ For a team method, resolve the actual team-owned source, maintainer and change
 authority first. Do not place a shared method in an individual global folder or
 promote a personal skill by changing its label. Preserve actual access controls.
 
-Use the harness's available Skill Creator for authoring and validation, giving
-it the explicit canonical destination above. Without one, follow
-[skill creator](skill-authoring.md); its rules apply to skill text either way. Do not copy the creator into OSM,
+Use the harness's native skill creator for authoring and validation, giving
+it the explicit canonical destination above. Without one, follow the
+[rules](../index.md#rules); they apply to skill text either way. Do not copy the creator into OSM,
 accept its unrelated default directory, or create a second canonical body.
 An explicit owner-requested alternative takes precedence; report how its
 discovery and backup differ. Pass accepted task intent, not unrelated context.

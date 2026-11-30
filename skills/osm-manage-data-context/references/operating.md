@@ -62,7 +62,7 @@ an uncertain result is inspected first, and a retry reuses the same identity. Wi
 re-fetch before mutation and stop a conflicting write rather than claiming a
 lock. Do not replace a truncated page or erase unknown blocks.
 
-Personal and team methods use [the skill lifecycle](../../osm-manage-skills/references/notion-skills.md). Shared OSM
+Personal and team methods use [the skill lifecycle](../../osm-skill-creator/references/notion-skills.md). Shared OSM
 methods are updated in the plugin, not copied into the owner's workspace.
 Local exports are dated recovery artifacts or disposable execution caches;
 they do not become a second editable source of truth. Nothing silently merges

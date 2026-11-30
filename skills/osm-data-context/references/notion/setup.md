@@ -14,7 +14,7 @@ Use [operating boundaries](../../../osm-manage-data-context/references/operating
 
 OSM Setup leads this route. Accept an ordinary request such as
 “Use OSM Setup to set up my Notion; start at [URL].” Stay in this flow; the owner
-need not invoke Context, Manage Skills or Check separately.
+need not invoke Context, Skill Creator or Check separately.
 For normal owner setup, use the official Notion plugin first. Preserve an
 existing selected route. A dedicated connection is optional when the selected
 team, worker or unattended task needs a separate identity or access scope; see
@@ -114,8 +114,8 @@ Reuse one native Skills database with Audience views when its permissions fit;
 keep private/team destinations separate when access differs. A solo setup needs
 no empty team database. Do not infer sharing consent from a Team label.
 
-Migrate selected personal or team methods through [Manage Skills](../../../osm-manage-skills/index.md)
-and the [Notion skill lifecycle](../../../osm-manage-skills/references/notion-skills.md). Preserve every
+Migrate selected personal or team methods through [Skill Creator](../../../osm-skill-creator/index.md)
+and the [Notion skill lifecycle](../../../osm-skill-creator/references/notion-skills.md). Preserve every
 supporting file and repair references before retiring an old registration.
 
 ## Starting in a messy workspace

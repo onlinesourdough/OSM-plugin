@@ -45,6 +45,6 @@ Verify owner routing and independent repository isolation in fresh tasks.
 Never place owner-context preload in parent/owner-home AGENTS or overrides.
 A pointer supplies no account access or permission grant.
 
-Selected personal-skill setup or home moves use Manage Skills'
-[personal skill lifecycle](../../osm-manage-skills/references/owner-skills.md).
+Selected personal-skill setup or home moves use Skill Creator's
+[personal skill lifecycle](../../osm-skill-creator/references/owner-skills.md).
 Do not repeat that procedure or register personal skills merely to install OSM.

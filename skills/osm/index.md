@@ -12,7 +12,7 @@ If a source is unavailable, report the gap and continue independent work.
   [Writing for a person](../osm-manage-data-context/references/human-output.md).
 - Retrieve and curate: [Manage Data & Context](../osm-manage-data-context/index.md).
 - Review and repair between sessions: [Dreaming](../osm-dreaming/SKILL.md).
-- Change a method: [Manage Skills](../osm-manage-skills/index.md).
+- Change a method: [Skill Creator](../osm-skill-creator/index.md).
 - Explore or find direction: [Interview](../osm-interview/SKILL.md). Reuse accepted
   answers; clear work and isolated questions proceed directly.
 - [Work routing](references/routing.md) selects context and method. Use the
@@ -40,7 +40,7 @@ skill and no second discovery entry.
 | `osm` | This procedure index. Start with [Setup](../osm-setup/SKILL.md) for first use or recovery. |
 | `osm-data-context` | [Data & Context setup](../osm-data-context/index.md), loaded by Setup. |
 | `osm-manage-data-context` | [Context curation](../osm-manage-data-context/index.md) for manual use and writes. [Dreaming](../osm-dreaming/SKILL.md) owns new schedules. |
-| `osm-manage-skills` | [Personal and team skill maintenance](../osm-manage-skills/index.md). |
+| `osm-skill-creator` | [Create, fix, review and retire skills](../osm-skill-creator/index.md). |
 | `osm-context`, `OSM Context`, `AIOS Context` | [Data & Context](../osm-data-context/index.md) for the home, [Manage Data & Context](../osm-manage-data-context/index.md) for manual retrieval and upkeep. Use [Dreaming](../osm-dreaming/SKILL.md) for new schedules. |
 | `osm-maintain-context`, `Maintain Context`, `osm sync` | [Manage Data & Context](../osm-manage-data-context/index.md) for manual upkeep. Use [Dreaming](../osm-dreaming/SKILL.md) for new schedules. For folder-home Sync, see the [legacy-home guidance](references/update.md#legacy-file-and-vault-homes) |
 | `osm-orchestrate-workers`, `aios-orchestrate-workers` | [Council](../osm-council/SKILL.md) for another agent’s review or bounded help |

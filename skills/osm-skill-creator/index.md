@@ -1,13 +1,19 @@
-# Skill creator
+# OSM:skill-creator
+
+Creates, fixes, reviews and retires skills: use it when a method should become a
+skill, an existing skill needs a change, a set of skills needs a review, or a
+skill should be replaced or removed.
 
 ## Purpose
 
 Turn a documented method into a skill that gives the same process and the
-wanted output every time. Use it when the host has no Skill Creator; a native
-creator still packages and validates, and these rules apply to the text either
-way. Placement and authority stay with the
-[owner skill lifecycle](owner-skills.md) and the
-[Notion skill lifecycle](notion-skills.md).
+wanted output every time. A native skill creator may still package and
+validate; these rules apply to the text either way. Placement and authority
+follow the [owner skill lifecycle](references/owner-skills.md) and the
+[Notion skill lifecycle](references/notion-skills.md); finding, installing,
+updating or rolling back a capability follows
+[acquisition](references/acquisition.md). Shared OSM skills stay in the plugin
+and project skills stay with their project.
 
 ## Format
 
@@ -49,4 +55,5 @@ as `@name`, and never copies it. A skill is shared with every agent or with one.
 
 To review an existing skill, read it against the same rules and return short
 findings per skill: the rule number, the passage and the fix. A skill with no
-findings is clean.
+findings is clean. A review changes nothing unless the owner's write policy or
+approval covers the fix.
