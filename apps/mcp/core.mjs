@@ -27,7 +27,7 @@ export const SERVER_INSTRUCTIONS =
   'Call osm_get_setup_guide when setting up or resuming an AI Operating Model in Notion. ' +
   'Call osm_get_reference to read one specific supporting reference or docs/osm.md. ' +
   'On hosts without local OSM skill files, this server is where the short OSM host instructions resolve: when they say "Use OSM Prime" or "run OSM Log" (or name another OSM skill), load that skill with osm_get_skill (for example osm-prime or osm-log) and follow it against the Data and Context URL in those instructions. ' +
-  'If no such instructions exist yet, offer OSM Setup (osm_get_setup_guide) to create the AI Operating Model home and the six-line pointer. ' +
+  'If no such instructions exist yet, offer OSM Setup (osm_get_setup_guide): it creates the AI Operating Model home and returns the six-line bridge to paste into the host\'s persistent agent instructions, or its standing memory if it has none. ' +
   'This server never authenticates, never stores or logs user data, and never accesses Notion — use your official Notion connector for workspace access.';
 
 const TOOL_DEFINITIONS = [
@@ -181,6 +181,12 @@ function executeTool(name, args = {}, bundle = OSM_BUNDLE) {
         '',
         setupFile.content.trimEnd(),
       ];
+
+      const otherFile = bundle.files['skills/osm-setup/references/adapter-other.md'];
+      const mcpOnly = otherFile?.content.match(/^## MCP-only hosts\n[\s\S]*?(?=^## )/m);
+      if (mcpOnly) {
+        sections.push('', '---', mcpOnly[0].trimEnd());
+      }
 
       if (includeBridge && bridgeFile) {
         sections.push(

@@ -609,7 +609,7 @@ def negative_controls():
 
     def bridge_guide_drift(root):
         path = root / "skills/osm-data-context/assets/bridge.md"
-        path.write_text(path.read_text().replace("built-in tools can't do the work.", "built-in tools are unavailable."))
+        path.write_text(path.read_text().replace("built-in workspace and tools first.", "built-in tools when convenient."))
 
     def dropped_retained_context_names(root):
         path = root / "skills/osm-data-context/index.md"

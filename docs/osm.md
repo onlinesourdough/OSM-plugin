@@ -47,8 +47,8 @@ retrieval and verified curation for all three. The shared
 [host instruction template](../skills/osm-data-context/assets/bridge.md)
 is saved in the host's persistent instruction file or, if the host has none,
 in its built-in persistent memory or standing instructions. It
-prefers the host's built-in workspace and tools, including its side panel
-where available.
+points to the OSM skills from the plugin or the OSM MCP and prefers the
+host's built-in workspace and tools.
 [Council](../skills/osm-council/SKILL.md) is available for an independent
 review or bounded help from another agent. Update saved direct calls to
 `osm-orchestrate-workers` to use `osm-council`.

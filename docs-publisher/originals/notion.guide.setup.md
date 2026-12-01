@@ -1,3 +1,7 @@
+<callout icon="🧭">
+Looking for the illustrated getting-started guide? Read the [OSM setup guide on Resources](https://resources.onlinesourdough.com/collection/in-practice/osm-setup-guide) (maintained in <mention url="https://app.notion.com/p/4246d2e17f56816a9d92d598c22d6cd8">OSM setup guide</mention>). This page holds the detailed technical reference for workspace setup, scoped connections and access boundaries.
+</callout>
+
 Use AI to establish a shared data and context foundation for the way your business works. Notion is OSM's supported context home.
 
 Use the Setup skill included with your installed OSM plugin. It guides the conversation and opens supporting instructions when needed.
@@ -27,8 +31,8 @@ OSM distributes the same reviewed method from GitHub through two complementary c
 | Option | What it provides | When to use it |
 | --- | --- | --- |
 | <b>Native plugin</b> | Local <code>SKILL.md</code> files, native pickers/slash commands and offline discovery | <b>Best default</b> for plugin-capable apps (Codex, Claude Code, Pi, Gemini CLI, Copilot CLI, Cursor). |
-| <b>Public OSM MCP server</b> (<code>https://mcp.onlinesourdough.com/mcp</code>) | Read-only MCP access to the exact same reviewed GitHub release — zero login, zero user data, no manual ZIP upkeep (pin with <code>/vX.Y.Z/mcp</code> when needed) | <b>Best fit</b> for MCP-capable apps without those plugin formats (such as OpenBot, Grok Bot or custom MCP clients). |
-| <b>Official Notion connector / MCP</b> | Authorized read/write access to your private Notion workspace and <code>AI operating model</code> | <b>Always separate.</b> OSM MCP only serves the public method and never touches Notion. |
+| <b>Public OSM MCP server</b> (<code>https://mcp.onlinesourdough.com/mcp</code>) | Read-only MCP access to the exact same reviewed GitHub release — zero login, zero user data, no manual ZIP upkeep (pin with <code>/vX.Y.Z/mcp</code> when needed) | <b>Best fit</b> for MCP-capable apps without those plugin formats (such as OpenBot, Grok Bot or custom MCP clients). Set it up with the steps under Short agent instructions. |
+| <b>Official Notion connector / MCP</b> | Authorized read/write access to your private Notion workspace and <code>AI Operating Model</code> | <b>Always separate.</b> OSM MCP only serves the public method and never touches Notion. |
 
 ### Set up through a conversation
 
@@ -50,7 +54,7 @@ Codex's bundled OSM tools use Node.js 22 or later. If the host does not provide 
 
 ### Data & Context definition template
 
-Use the definition and database guidance in <mention url="https://app.notion.com/p/40d6d2e17f56816da06ff15c39dcc038">AI operating model</mention>. Setup adapts that template to the company's actual sources and existing databases.
+Use the definition and database guidance in <mention url="https://app.notion.com/p/40d6d2e17f56816da06ff15c39dcc038">AI Operating Model</mention>. Setup adapts that template to the company's actual sources and existing databases.
 
 Replace the placeholders with identities and routes that have actually been verified. Store credential values in the host or provider credential store.
 
@@ -71,7 +75,7 @@ The Content foundation is part of authorised new-home Setup in OSM 0.35.0 or lat
 | You work for several clients | Select the appropriate client's home, account and permissions for the task. Keep each client's context in its own home. |
 | A connection fails or is revoked | Report the affected source and restore the selected connection. A different connected account is a separate choice. |
 
-A company can own its shared AI operating model while employees keep personal homes, including in different Notion workspaces. Each home has its own definition, account, policy and destinations. Record a deliberately selected cross-home source with its actual reader, grants and retention; do not merge private Memory or automatically switch the agent's default home. An employee can use their own authorised Notion account, or a dedicated connection when a narrower identity is needed. A link to the company home creates no access.
+A company can own its shared AI Operating Model while employees keep personal homes, including in different Notion workspaces. Each home has its own definition, account, policy and destinations. Record a deliberately selected cross-home source with its actual reader, grants and retention; do not merge private Memory or automatically switch the agent's default home. An employee can use their own authorised Notion account, or a dedicated connection when a narrower identity is needed. A link to the company home creates no access.
 
 A scoped connection limits the pages available through that connection. An agent that can also call a broader account still has that other route. When a workflow needs a technical boundary, configure its actual tools and credentials to match that boundary. Database views and labels help retrieval; Notion sharing controls access.
 
@@ -83,22 +87,27 @@ An API key is an authentication credential. Notion remains the context home. Ext
 
 ## Short agent instructions
 
-Put this pointer in the selected host's instruction file (such as <code>AGENTS.md</code> or <code>CLAUDE.md</code>) or, on MCP-only apps without a local instruction file (such as OpenBot or Grok Bot), in the app's persistent instructions or standing memory. When you use OSM via MCP instead of local skill files, these six lines act as the backbone connecting OSM MCP to your verified Notion home. Replace the URL with your own verified home; Prime reads the definition there.
+Put this pointer in the selected host's instruction file (such as <code>AGENTS.md</code> or <code>CLAUDE.md</code>) or, on MCP-only apps without a local instruction file (such as OpenBot or Grok Bot), in the app's persistent agent instructions or standing memory. Replace the URL with your own verified home; Prime reads the definition there. With the plugin, Setup writes it for you. With only the OSM MCP, these six lines are the backbone connecting OSM MCP to your Notion home, and you add them yourself:
+
+1. Connect the public OSM MCP server (<code>https://mcp.onlinesourdough.com/mcp</code>) and, separately, the official Notion connector.
+2. Ask the agent to run OSM Setup. It calls <code>osm_get_setup_guide</code>, follows the returned setup and gives you the six lines with your verified URL.
+3. Paste them into the app's persistent agent instructions (system prompt, custom instructions or <code>AGENTS.md</code>), keeping your other instructions.
+4. Start a fresh chat and check that the agent loads Prime through <code>osm_get_skill</code> and reads your Notion home.
 
 ```txt
 Use OSM Prime when relevant context is missing at the start or after resuming.
 Data and Context: [your verified Notion Data & Context URL]
 Always run OSM Log at meaningful checkpoints or when asked.
-Use the host's built-in workspace and tools first, including its side panel when available.
-Use external apps only when built-in tools can't do the work.
+Load OSM skills from the plugin or OSM MCP (osm_get_skill); before new work, use or extend a matching one or a Skills database skill.
+Use the host's built-in workspace and tools first.
 Use the official Notion connector when available; preserve the selected account and any explicit dedicated route.
 ```
 
-A short description helps the app select a skill; it does not guarantee that every host will invoke it. Keep the verified Data and Context pointer. Reuse relevant verified context in the same conversation, including after compaction when it remains available. A new task, changed scope or stale source may need a fresh lookup. Provider prompt caching is separate: it can reduce repeated-prefix processing, but cached input still uses context space and matching across fresh chats is not guaranteed.
+<span discussion-urls="discussion://40d6d2e1-7f56-812b-b597-fef2bdc1265d/4236d2e1-7f56-8150-b2e1-c594fd2d190a/4286d2e1-7f56-81da-9501-001c2e87d512">A short description helps the app select a skill; it does not guarantee that every host will invoke it.</span> Keep the verified Data and Context pointer. Reuse relevant verified context in the same conversation, including after compaction when it remains available. A new task, changed scope or stale source may need a fresh lookup. Provider prompt caching is separate: it can reduce repeated-prefix processing, but cached input still uses context space and matching across fresh chats is not guaranteed.
 
 ## Agent workspace and tools
 
-Use the host's built-in workspace and tools first, including its browser, terminal and side panel when available. Use external apps when the built-in tools cannot do the work. Keep the same short context pointer in the selected host's instructions, with Prime at session start and Log at meaningful checkpoints or on request.
+Use the host's built-in workspace and tools first. Keep the same short context pointer in the selected host's instructions, with Prime at session start and Log at meaningful checkpoints or on request.
 
 Full access, action approvals and computer use are host settings. Choose them for the intended task and workspace and verify the effective tools and permissions. [Host setup for Codex, Claude Code, Antigravity, Cursor, Pi, OpenBot and Grok Bot](https://github.com/onlinesourdough/OSM-plugin/blob/main/docs/native-installation.md#start-with-a-clean-agent-workspace)
 

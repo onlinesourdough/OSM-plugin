@@ -1,4 +1,4 @@
-# Gemini CLI, Cursor and OpenCode
+# Gemini CLI, Cursor, OpenCode and MCP-only hosts
 
 Use the [native adapter boundary](adapters.md) for authorized adoption in one
 selected harness. The package has one canonical `skills/` source containing the declared skills. Native installation may materialize a package; OSM adds no copied
@@ -124,6 +124,30 @@ XDG configuration, data, cache and state roots and an empty fixture workspace.
 Keep `HOME` unchanged; account for ambient home-based skill discovery separately.
 Do not read/copy credentials, change providers/models, or launch a model to
 prove packaging. Native discovery remains a separate check.
+
+## MCP-only hosts
+
+A host that connects MCP servers but installs no plugin or local `SKILL.md`
+files (such as OpenBot, Grok Bot or a custom MCP client) uses the public OSM
+MCP server instead of a package. Nothing is installed, so the host instructions
+are the only standing link between the agent, OSM and the Notion home:
+
+1. Connect the OSM MCP server (`https://mcp.onlinesourdough.com/mcp`, or a
+   pinned `/vX.Y.Z/mcp`). It needs no login or key.
+2. Connect the official Notion connector separately and verify the selected
+   workspace. The OSM MCP never reads Notion.
+3. Run Setup: call `osm_get_setup_guide` and follow the returned `osm-setup`,
+   loading its references with `osm_get_reference`.
+4. When Setup saves the pointer, paste the returned six-line bridge into the
+   host's persistent agent instructions (system prompt, custom instructions or
+   `AGENTS.md`), or its standing memory if it has none, with
+   `Data and Context:` set to the verified Notion root URL. Preserve unrelated
+   instructions.
+5. In a fresh session, check that the agent loads Prime with `osm_get_skill`
+   and reads the Notion home before it relies on OSM.
+
+The bridge lines that name an OSM skill resolve through `osm_get_skill`;
+updates arrive with the server's release, so there is nothing to update locally.
 
 ## Evidence limits
 
