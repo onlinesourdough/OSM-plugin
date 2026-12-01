@@ -38,20 +38,20 @@ chain schema is required. Working material stays in the project.
 ## Triggers and calls
 
 One owner per operation. "Calls" lists what a skill may hand work to; nothing in the
-Setup, Data & Context, Prime, Log, Manage Data & Context, Dreaming and Manage Skills chain calls back into
+Setup, Data & Context, Prime, Log, Manage Data & Context, Dreaming and Skill Creator chain calls back into
 Setup, and nothing calls back into Dreaming. The check in `tests/responsibility-rehearsal.py` keeps this table's owners
 consistent with the skill text.
 
 | Trigger | Owner | Calls |
 | --- | --- | --- |
 | Explain OSM, pick a method, use a retired name | [Procedure index](../skills/osm/index.md) | Any owner below (routing only) |
-| Set up or resume the foundation | [OSM:setup](../skills/osm-setup/SKILL.md) | Interview (only if context is missing), Data & Context, Manage Data & Context, Dreaming (optional upkeep), Manage Skills |
+| Set up or resume the foundation | [OSM:setup](../skills/osm-setup/SKILL.md) | Interview (only if context is missing), Data & Context, Manage Data & Context, Dreaming (optional upkeep), Skill Creator |
 | Engineer the Notion home | [Data & Context setup](../skills/osm-data-context/index.md) | None |
-| Retrieve, take in or curate context | [Context curation](../skills/osm-manage-data-context/index.md) | Data & Context (its contract), Manage Skills (method changes only) |
+| Retrieve, take in or curate context | [Context curation](../skills/osm-manage-data-context/index.md) | Data & Context (its contract), Skill Creator (method changes only) |
 | Start a configured session | [OSM:prime](../skills/osm-prime/SKILL.md) | Manage Data & Context (retrieval only) |
 | Save lasting context at a checkpoint | [OSM:log](../skills/osm-log/SKILL.md) | Manage Data & Context (authorized writes) |
-| Review recent work and repair context between sessions | [OSM:dreaming](../skills/osm-dreaming/SKILL.md) | Manage Data & Context (all writes), Manage Skills (method changes only) |
-| Create or change a personal or team method | [Personal skill maintenance](../skills/osm-manage-skills/index.md) | None in the context chain |
+| Review recent work and repair context between sessions | [OSM:dreaming](../skills/osm-dreaming/SKILL.md) | Manage Data & Context (all writes), Skill Creator (method changes only) |
+| Create, fix, review or retire a personal or team skill | [OSM:skill-creator](../skills/osm-skill-creator/index.md) | None in the context chain |
 | Explore direction | [OSM:interview](../skills/osm-interview/SKILL.md) | Active specification method when needed, Log (durable owner facts only) |
 | Get another agent’s review or bounded help | [OSM:council](../skills/osm-council/SKILL.md) | Native workers or a selected CLI; model advice when needed |
 | Write prose for its intended reader | [Human Writing](../skills/osm-human-writing/SKILL.md) | None |
@@ -65,7 +65,7 @@ design and delivery. Older saved direct calls to Build Work, Create Project,
 Clarify, Review Work, Risky Changes, Ship Work, Spec Work, Triage Improvement
 and Write Code need a project-specific replacement. The old bodies remain on
 the v0.33.0 tag. The former `osm`, `osm-data-context`,
-`osm-manage-data-context` and `osm-manage-skills` entries map to procedures in
+`osm-manage-data-context` and `osm-skill-creator` entries map to procedures in
 the [index](../skills/osm/index.md#renamed-and-retired-entries). Keep pinned
 scheduled callers on their verified version until the replacement Dreaming
 caller has been tested.

@@ -2,7 +2,7 @@
 name: osm-setup
 description: "Set up or resume OSM and its Notion context home, or check and repair a broken install."
 metadata:
-  version: "4.1.0"
+  version: "4.1.1"
 ---
 
 # OSM:setup
@@ -31,7 +31,7 @@ Use the [procedure index](../osm/index.md) for earlier names and package recover
 
 ## One path
 
-Setup leads Data & Context, Manage Data & Context and Manage Skills; nothing
+Setup leads Data & Context, Manage Data & Context and Skill Creator; nothing
 calls back into Setup. Interview's new-connection route is separate:
 
 1. **Connection and access.** Inspect exposed connections first and reuse a
@@ -101,10 +101,10 @@ calls back into Setup. Interview's new-connection route is separate:
    report unavailable proof. Unchanged resumes need only their task checks.
 
 Use [setup](references/setup.md) for readiness and acceptance and
-[bootstrap](references/bootstrap.md) for a new root. Manage Skills owns the
-[personal skill lifecycle](../osm-manage-skills/references/owner-skills.md).
+[bootstrap](references/bootstrap.md) for a new root. Skill Creator owns the
+[personal skill lifecycle](../osm-skill-creator/references/owner-skills.md).
 Ordinary-language requests for local autonomous guardrails also go to
-[Manage Skills](../osm-manage-skills/index.md); normal setup does not
+[Skill Creator](../osm-skill-creator/index.md); normal setup does not
 depend on an optional guard implementation.
 
 ## Boundaries

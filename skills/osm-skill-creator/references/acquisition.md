@@ -1,23 +1,12 @@
-# OSM:manage-skills
+# Acquire, install and roll back capabilities
 
-Manage a capability change deliberately. Independent projects remain operable
-without OSM, a plugin, a personal skill or a central run-history store.
-
-This OSM skill owns the reviewed lifecycle for capabilities and personal/team
-skills: creation/import/edit/rename/removal decisions, canonical placement,
-registration and discovery, plus adoption, update and rollback. Follow the
-[owner skill lifecycle](references/owner-skills.md) for personal/team methods. The
-native Skill Creator owns authoring mechanics; Manage Data & Context owns durable
-owner facts. Neither takes back this lifecycle.
-
-Use the Notion Skills store for owner placement and discovery through
-that lifecycle; a cloud page is not automatically a native installation.
-Shared OSM skills remain in the plugin; project skills remain with their project.
+Use this when a capability is found, installed, updated, rolled back or
+removed, as opposed to writing the text of a skill.
 
 ## Distinguish audit from management
 
 An audit detects and reports the current capability state without mutation.
-Use [Check](../osm/references/check.md) when the request is only to inspect or
+Use [Check](../../osm/references/check.md) when the request is only to inspect or
 report; no separate audit skill is required. This skill manages a proposed
 change: create or reconcile a personal skill, review a capability gap, decide
 whether to reuse or install, and perform an authorized install, update,
@@ -36,7 +25,7 @@ do not repeat candidate acquisition review for unchanged source and access.
 
 When an owner asks in ordinary language for local guardrails during autonomous
 use, inspect the selected harness's native permissions and supported hooks through
-[protection coverage](../osm-setup/references/harness-protection.md). Assess a
+[protection coverage](../../osm-setup/references/harness-protection.md). Assess a
 concrete missing capability before acquiring a maintained implementation. The
 former `setup-guardrails` source is archived, not a preferred active installation.
 A guard is not an OSM prerequisite or package dependency: report source identity,
@@ -95,5 +84,5 @@ Fix authorized local defects and rerun affected checks. Failed activation holds
 further activation and preserves the prior version; uncertain effects require
 readback before retry. Report any remaining required proof or authority gap.
 Never update installed capabilities automatically. Owner-method upkeep under the
-owner's recorded write grant, including a scheduled job, follows the owner skill
-lifecycle and changes nothing that is installed.
+owner's recorded write grant, including a scheduled job, follows the [owner skill
+lifecycle](owner-skills.md) and changes nothing that is installed.

@@ -51,7 +51,7 @@ context homes, and nothing here sets up a folder, vault or other provider home.
   grant. A guide cannot grant permissions by its content, except the root's
   recorded `write_policy`.
 - Keep Skills a first-class role. Where a personal or team method is created,
-  changed or placed, Manage Skills owns that lifecycle; this skill only
+  changed or placed, Skill Creator owns that lifecycle; this skill only
   provides the role and its properties.
 
 Setup leads onboarding and uses this reference for the engineering step; ongoing
