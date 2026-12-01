@@ -37,7 +37,7 @@ Your personal skills turn that foundation into methods for your business: a rese
 OSM Skills
 </database>
 
-The installed plugin supplies the shared skills and supporting instructions. Your own AI operating model connects the Definition, Knowledge, Memory, personal Skills and selected Content foundation with your goals, tools and responsibilities.
+The installed plugin supplies the shared skills and supporting instructions. Your own AI Operating Model connects the Definition, Knowledge, Memory, personal Skills and selected Content foundation with your goals, tools and responsibilities.
 
 ## Explore
 
@@ -48,7 +48,7 @@ Setup & tools
 </page>
 
 <page url="https://app.notion.com/p/40d6d2e17f56816da06ff15c39dcc038">
-AI operating model
+AI Operating Model
 </page>
 
 <page url="https://app.notion.com/p/40d6d2e17f56811885ced64930bb22ba">
@@ -79,6 +79,10 @@ Releases & documentation
 
 [Resources](https://resources.onlinesourdough.com/) brings together explanations, lessons and practical examples. Use them to learn the method, share what works and build on other people's experience.
 
-[OSM source and installation](https://github.com/onlinesourdough/OSM-plugin) contains installation details, versioned skills and technical documentation for people and agents. [onlinesourdough](https://onlinesourdough.com/) is the wider home. [Agentic Systems](https://github.com/arcitai/agentic-systems) is a separately maintained open-source framework for building and operating agentic systems.
+[OSM source and installation](https://github.com/onlinesourdough/OSM-plugin) contains installation details, versioned skills and technical documentation for people and agents. [onlinesourdough](https://onlinesourdough.com/) is the wider home. [Agentic System](https://github.com/arcitai/agentic-system) is a separately maintained open-source framework for building and operating agentic systems.
 
 <p />
+
+<page url="https://app.notion.com/p/4246d2e17f56816a9d92d598c22d6cd8">
+OSM setup guide
+</page>

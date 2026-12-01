@@ -17,7 +17,7 @@ PUBLIC = 'https://gustavanderson.notion.site/'
 GIT = 'https://github.com/onlinesourdough/OSM-plugin/blob/'
 ICON_DEFAULTS = 'skills/osm-data-context/assets/icon-defaults.json'
 ICON_GUIDE = 'notion.guide.data-context'
-ICON_ROLES = {'AI operating model': 'root', 'Knowledge': 'knowledge',
+ICON_ROLES = {'AI Operating Model': 'root', 'Knowledge': 'knowledge',
               'Memory': 'memory', 'Skills': 'skills', 'Content, when selected': 'content'}
 FOUNDATION_ICONS = 'skills/osm-data-context/assets/foundation-icon-examples.json'
 FOUNDATION_ROLES = {name: name.lower().replace(' ', '-') for name in (
@@ -150,7 +150,7 @@ def build(root=ROOT):
     add(config['catalogue'], 'OSM skills',
         'Shared methods for the context module. Setup conducts onboarding in the conversation. '
         'Prime, Log and Dreaming maintain context; Interview, Human Writing and Council help when relevant; Unslop removes generic AI phrasing when selected.\n\n'
-        + '\n'.join(links) + '\n\nThe source links identify the exact instruction edition. Personal skills belong in your own AI operating model home.\n')
+        + '\n'.join(links) + '\n\nThe source links identify the exact instruction edition. Personal skills belong in your own AI Operating Model home.\n')
     result = {'format': 'osm-public-guide/1', 'root': config['root'], 'source': PUBLIC + config['root'],
               'reader': 'bound-public-originals-and-exact-git-skills', 'pages': pages}
     if config['root'] not in pages or len(pages) > 80 or len(json.dumps(result).encode()) > 512 * 1024:
