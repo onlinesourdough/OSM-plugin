@@ -18,14 +18,14 @@ SKILL_NAMES = {
     "osm-council", "osm-dreaming", "osm-human-writing", "osm-interview",
     "osm-log", "osm-prime", "osm-setup", "unslop",
 }
-REFERENCE_ONLY = {"osm", "osm-data-context", "osm-manage-data-context", "osm-manage-skills"}
+REFERENCE_ONLY = {"osm", "osm-data-context", "osm-manage-data-context", "osm-skill-creator"}
 RELEASE_ARCHIVE = "https://github.com/onlinesourdough/OSM-plugin/blob/v0.33.0/skills/"
 LEGACY_ROUTE_TARGETS = {
     "aios": ("../../osm/index.md", "../SKILL.md", "../../osm/references/check.md",
              "../../osm-manage-data-context/index.md", "../../osm/references/update.md"),
     "aios-build-work": (RELEASE_ARCHIVE + "osm-build-work/SKILL.md",),
     "aios-create-project": (RELEASE_ARCHIVE + "osm-create-project/SKILL.md",),
-    "aios-create-system": ("../../osm-manage-skills/index.md",
+    "aios-create-system": ("../../osm-skill-creator/index.md",
                            RELEASE_ARCHIVE + "osm-create-project/SKILL.md"),
     "aios-evaluate-completeness": (RELEASE_ARCHIVE + "osm-review-work/SKILL.md",
                                    RELEASE_ARCHIVE + "osm-review-work/references/completeness.md"),
@@ -50,7 +50,7 @@ LEGACY_ROUTE_TARGETS = {
 }
 LEGACY_EXTERNAL_TARGETS = {
     "clarify": "](" + RELEASE_ARCHIVE + "osm-clarify/SKILL.md)",
-    "manage-skills": "](../../osm-manage-skills/index.md)",
+    "manage-skills": "](../../osm-skill-creator/index.md)",
     "orchestrate-workers": "](../../osm-council/SKILL.md)",
     "route-models": "historical change `8b81375`",
     "shape-offer": "Retained in the public Global Skills archive",
@@ -60,7 +60,8 @@ FORBIDDEN_BOUNDARY_TEXT = {
     "skills/osm/references/routing.md": (
         "ACS", "OpenPencil", "DESIGN.md", "HANDOFF.md", ".op",
     ),
-    "skills/osm-manage-skills/index.md": ("skills.sh", "npx skills"),
+    "skills/osm-skill-creator/index.md": ("skills.sh", "npx skills"),
+    "skills/osm-skill-creator/references/acquisition.md": ("skills.sh", "npx skills"),
 }
 FORBIDDEN_SHIPPED_PATTERNS = (r"\bnpx skills\b", r"\bskills\.sh\b")
 PRODUCT_PATHS = (".codex-plugin", ".claude-plugin", ".cursor-plugin",
@@ -211,7 +212,7 @@ def validate(root=ROOT, release_tag=None):
     for name in ("osm-human-writing", "osm-interview", "osm-setup", "osm-dreaming"):
         require((skill_root / name / "SKILL.md").resolve() in primary_targets,
                 f"built-in method route missing: {name}")
-    for name in ("osm-data-context", "osm-manage-data-context", "osm-manage-skills"):
+    for name in ("osm-data-context", "osm-manage-data-context", "osm-skill-creator"):
         require((skill_root / name / "index.md").resolve() in primary_targets,
                 f"built-in reference route missing: {name}")
     require(not (skill_root / "osm-project-foundation").exists(),
@@ -245,11 +246,11 @@ def validate(root=ROOT, release_tag=None):
             "without hunting a session, deleting, reactivating, replacing or duplicating a goal or worker" in workflow_scenarios,
             "native-state deadlock scenario")
     onboard = (skill_root / "osm-setup/SKILL.md").read_text()
-    manage_skills = (skill_root / "osm-manage-skills/index.md").read_text()
-    require("[Manage Skills](../osm-manage-skills/index.md)" in onboard and
+    manage_skills = (skill_root / "osm-skill-creator/references/acquisition.md").read_text()
+    require("[Skill Creator](../osm-skill-creator/index.md)" in onboard and
             re.search(r"normal setup does not\s+depend on an optional guard implementation", onboard, re.I) and
             "setup-guardrails" in manage_skills and
-            "[protection coverage](../osm-setup/references/harness-protection.md)" in manage_skills and
+            "[protection coverage](../../osm-setup/references/harness-protection.md)" in manage_skills and
             "archived, not a preferred active installation" in manage_skills and
             "setup-agent-guardrails" not in manage_skills and
             "not an OSM prerequisite or package dependency" in manage_skills and
@@ -328,7 +329,7 @@ def validate(root=ROOT, release_tag=None):
             "## Release and adoption" in distribution,
             "local documentation and release contract")
 
-    manager = skill_root / "osm-manage-skills"
+    manager = skill_root / "osm-skill-creator"
     owner_lifecycle = manager / "references/owner-skills.md"
     require(owner_lifecycle.is_file(), "missing personal-skill owner")
     require(not (skill_root / "osm-manage-data-context/references/owner-skills.md").exists(),
@@ -341,7 +342,7 @@ def validate(root=ROOT, release_tag=None):
         "skills/osm-manage-data-context/references/curation.md",
     ):
         caller_targets.update(link_targets(root / relative))
-    require((manager / "index.md").resolve() in caller_targets, "Manage Skills not routed")
+    require((manager / "index.md").resolve() in caller_targets, "Skill Creator not routed")
     require(owner_lifecycle.resolve() in caller_targets, "personal-skill procedure not routed")
 
     bridge = (skill_root / "osm-data-context/assets/bridge.md").read_text()

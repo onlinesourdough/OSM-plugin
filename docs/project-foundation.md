@@ -28,7 +28,7 @@ engineering readiness in new or existing projects. The conditional repository
 seed shares the established engineering/document criteria; general folder
 setup does not load them or imply an application is ready.
 
-Create System is retired. Reusable methods use Manage Skills, while separately
+Create System is retired. Reusable methods use Skill Creator, while separately
 maintained solutions retain their ordinary project ownership. Agentic Systems remains
 an independent environment and method selected separately by the operator.
 See [project creation](project-creation.md) for the scoped change and evidence.

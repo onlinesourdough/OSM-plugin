@@ -99,7 +99,7 @@ and its owning phases, not this audit.
   Report a useful improvement through the task or project's selected issue route;
   no OSM triage phase is required. Optional external methods remain external.
 - Personal skill discovery: inspect the acceptance evidence required by
-  [Manage Skills](../../osm-manage-skills/references/owner-skills.md#verify-before-saying-ready).
+  [Skill Creator](../../osm-skill-creator/references/owner-skills.md#verify-before-saying-ready).
   This check observes the result; that procedure owns any authorized repair.
 - Migration/recovery: explicit mapping, content/mode/route preservation,
   unknown-version stop, idempotent rerun, conflicts keep both, restore tested,

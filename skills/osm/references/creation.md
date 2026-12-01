@@ -9,7 +9,7 @@ Use [Interview](../../osm-interview/SKILL.md) when requested or when material
 uncertainty at the start prevents choosing a direction. Reuse accepted answers.
 A small self-contained task needs no project setup.
 
-Use [Manage Skills](../../osm-manage-skills/index.md) for reusable methods.
+Use [Skill Creator](../../osm-skill-creator/index.md) for reusable methods.
 Keep small coding work direct. A substantial software engineering foundation or
 repair uses a separately selected method such as Agentic Foundation; if none is
 available, report the gap. Continue through the [shared lifecycle](lifecycle.md) proportionately; project

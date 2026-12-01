@@ -69,7 +69,7 @@ can recover missed learning and useful progress from unfinished or archived work
 Shared details are reference material, not additional discoverable skills:
 [home structure](../skills/osm-data-context/index.md),
 [retrieval and curation](../skills/osm-manage-data-context/index.md), and
-[personal methods](../skills/osm-manage-skills/index.md).
+[personal methods](../skills/osm-skill-creator/index.md).
 
 ## Access and execution
 

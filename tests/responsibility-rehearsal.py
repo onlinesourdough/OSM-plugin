@@ -15,7 +15,7 @@ EXPECTED = {
     "osm-council", "osm-dreaming", "osm-human-writing", "osm-interview",
     "osm-log", "osm-prime", "osm-setup", "unslop",
 }
-REFERENCES = {"osm", "osm-data-context", "osm-manage-data-context", "osm-manage-skills"}
+REFERENCES = {"osm", "osm-data-context", "osm-manage-data-context", "osm-skill-creator"}
 RETIRED = {
     "osm-check", "osm-update", "osm-select-model", "osm-context", "osm-maintain-context",
     "content", "diffusion-studio", "osm-build-work", "osm-clarify", "osm-create-project",
@@ -30,20 +30,20 @@ OWNERS = {
     "start with the selected scope": ("osm-prime/SKILL.md", ["osm/index.md"]),
     "save lasting changes": ("osm-log/SKILL.md", ["osm/index.md"]),
     "review recent work and repair context": ("osm-dreaming/SKILL.md", ["osm/index.md", "osm-setup/SKILL.md"]),
-    "skill lifecycle": ("osm-manage-skills/index.md", ["osm/index.md", "osm-manage-data-context/index.md", "osm-dreaming/SKILL.md"]),
-    "read-only check": ("osm/references/check.md", ["osm/index.md", "osm-manage-skills/index.md"]),
+    "skill lifecycle": ("osm-skill-creator/index.md", ["osm/index.md", "osm-manage-data-context/index.md", "osm-dreaming/SKILL.md"]),
+    "read-only check": ("osm/references/check.md", ["osm/index.md", "osm-skill-creator/references/acquisition.md"]),
     "update and rollback": ("osm/references/update.md", ["osm/index.md", "osm-setup/references/legacy-parity.md"]),
     "model advice": ("osm/references/model-advice.md",
                      ["osm/index.md", "osm-council/SKILL.md"]),
-    "personal-skill lifecycle": ("osm-manage-skills/references/owner-skills.md", ["osm-setup/SKILL.md"]),
+    "personal-skill lifecycle": ("osm-skill-creator/references/owner-skills.md", ["osm-setup/SKILL.md"]),
 }
-CHAIN = {"osm-setup", "osm-data-context", "osm-manage-data-context", "osm-manage-skills",
+CHAIN = {"osm-setup", "osm-data-context", "osm-manage-data-context", "osm-skill-creator",
          "osm-prime", "osm-log", "osm-dreaming"}
 # Files that may still name retired things, because they explain the retirement.
 HISTORY = {"osm/index.md", "osm/references/update.md", "osm/references/check.md",
            "osm-setup/references/migration.md", "osm-setup/references/legacy-parity.md",
            "osm-setup/references/setup.md", "osm-setup/references/setup-scenarios.md",
-           "osm-setup/references/adapters.md", "osm-manage-skills/references/owner-skills.md",
+           "osm-setup/references/adapters.md", "osm-skill-creator/references/owner-skills.md",
            "osm-manage-data-context/index.md", "osm-manage-data-context/references/curation.md",
            "osm-data-context/index.md", "osm-data-context/references/architecture.md",
            "osm-setup/SKILL.md"}
@@ -76,7 +76,7 @@ PINS = (
 # column must link the value. Every owner is then pinned, so a deleted or re-assigned row fails.
 TRIGGER_ROWS = {
     "Explain OSM": "osm/index.md", "Set up or resume": "osm-setup/SKILL.md", "Engineer the Notion home": "osm-data-context/index.md",
-    "Retrieve, take in": "osm-manage-data-context/index.md", "Create or change a personal": "osm-manage-skills/index.md",
+    "Retrieve, take in": "osm-manage-data-context/index.md", "Create, fix, review or retire": "osm-skill-creator/index.md",
     "Start a configured session": "osm-prime/SKILL.md",
     "Save lasting context": "osm-log/SKILL.md",
     "Review recent work": "osm-dreaming/SKILL.md",
@@ -88,10 +88,10 @@ TRIGGER_ROWS = {
     "Model advice": "osm/references/model-advice.md",
 }
 # Calls are checked against the skill's own links for the context chain and Interview.
-CALLS_CHECKED = {"osm-setup": None, "osm-data-context": None, "osm-manage-data-context": None, "osm-manage-skills": None,
+CALLS_CHECKED = {"osm-setup": None, "osm-data-context": None, "osm-manage-data-context": None, "osm-skill-creator": None,
                  "osm-interview": None, "osm-prime": None, "osm-log": None, "osm-dreaming": None}
 DISPLAY = {"osm-interview": r"Interview", "osm-data-context": r"(?<!Manage )Data & Context",
-           "osm-manage-data-context": r"Manage Data & Context", "osm-manage-skills": r"Manage Skills",
+           "osm-manage-data-context": r"Manage Data & Context", "osm-skill-creator": r"Skill Creator",
            "osm-dreaming": r"Dreaming", "osm-log": r"\bLog\b"}
 ACTIVE_DENY = ("AIOS_ROOT", "provider selection", "existing-home", "Use a folder or other link",
                "file bridge", "legacy-file-home")
@@ -157,18 +157,18 @@ def check(root=ROOT):
     require(not any("osm-setup" in graph[name] for name in CHAIN - {"osm-setup"}),
             "something calls back into Setup")
     require("osm-manage-data-context" not in graph["osm-data-context"] and
-            "osm-data-context" not in graph["osm-manage-skills"], "unexpected reverse delegation")
+            "osm-data-context" not in graph["osm-skill-creator"], "unexpected reverse delegation")
     # Dreaming is a leaf caller: it selects and reflects, then hands every write to Manage Data &
-    # Context and every method change to Manage Skills. Nothing in the chain calls back into it.
+    # Context and every method change to Skill Creator. Nothing in the chain calls back into it.
     require(not any("osm-dreaming" in graph[name] for name in CHAIN - {"osm-setup"}),
             "something calls back into Dreaming")
-    require(graph["osm-dreaming"] == {"osm-manage-data-context", "osm-manage-skills"},
-            f"Dreaming must call exactly Manage Data & Context and Manage Skills: {graph}")
+    require(graph["osm-dreaming"] == {"osm-manage-data-context", "osm-skill-creator"},
+            f"Dreaming must call exactly Manage Data & Context and Skill Creator: {graph}")
     for name in ("osm-prime", "osm-log"):
         require(graph[name] == {"osm-manage-data-context"},
                 f"{name} must delegate context access to one owner: {graph}")
-    require(graph["osm-manage-data-context"] <= {"osm-data-context", "osm-manage-skills"} and
-            graph["osm-setup"] == {"osm-data-context", "osm-manage-data-context", "osm-manage-skills", "osm-dreaming"},
+    require(graph["osm-manage-data-context"] <= {"osm-data-context", "osm-skill-creator"} and
+            graph["osm-setup"] == {"osm-data-context", "osm-manage-data-context", "osm-skill-creator", "osm-dreaming"},
             f"unexpected delegation edges: {graph}")
 
     for path in skills.rglob("*.md"):
@@ -268,7 +268,7 @@ def rejected(mutate, expected):
 
 def negative_controls():
     def call_back(root):
-        path = root / "skills/osm-manage-skills/index.md"
+        path = root / "skills/osm-skill-creator/index.md"
         path.write_text(path.read_text() + "\nSee [Setup](../osm-setup/SKILL.md).\n")
 
     def reverse_edge(root):
@@ -344,10 +344,10 @@ def negative_controls():
                         "| Engineer the Notion home | [OSM:manage-data-context](../skills/osm-manage-data-context/index.md) |"),
              "omits the owner of engineer the Notion home")
     rejected(table_edit("Log (durable owner facts only)", "None"), "Calls for osm-interview omits osm-log")
-    rejected(table_edit("| Interview (only if context is missing), Data & Context, Manage Data & Context, Dreaming (optional upkeep), Manage Skills |",
-                        "| Interview (only if context is missing), Manage Data & Context, Dreaming (optional upkeep), Manage Skills |"), "Calls for osm-setup omits osm-data-context")
+    rejected(table_edit("| Interview (only if context is missing), Data & Context, Manage Data & Context, Dreaming (optional upkeep), Skill Creator |",
+                        "| Interview (only if context is missing), Manage Data & Context, Dreaming (optional upkeep), Skill Creator |"), "Calls for osm-setup omits osm-data-context")
     rejected(table_edit("Dreaming (optional upkeep), ", ""), "Calls for osm-setup omits osm-dreaming")
-    rejected(table_edit("| Manage Data & Context (all writes), Manage Skills (method changes only) |", "| Manage Skills (method changes only) |"),
+    rejected(table_edit("| Manage Data & Context (all writes), Skill Creator (method changes only) |", "| Skill Creator (method changes only) |"),
              "Calls for osm-dreaming omits osm-manage-data-context")
     rejected(table_edit("## Triggers and calls\n", "## Triggers and calls\n| Surprise row | [OSM:log](../skills/osm-log/SKILL.md) | None |\n"),
              "has a row this check does not know")

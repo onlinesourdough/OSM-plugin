@@ -115,7 +115,7 @@ field map, without any Content module. Follow the
 [foundation binding](../osm-data-context/references/notion/content-foundation.md)
 for source ownership, retention and trigger-sensitive writes. Upkeep never
 creates a missing store, activates deferral or starts an editorial workflow. Skill or method changes go through
-[Manage Skills](../osm-manage-skills/index.md), which owns capability lifecycle
+[Skill Creator](../osm-skill-creator/index.md), which owns capability lifecycle
 and discovery; do not duplicate or resume skill management here.
 
 Keep shared facts in routed Notion records, durable corrections in Memory, and

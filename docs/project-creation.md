@@ -24,7 +24,7 @@ template receipt do not prove an application, deployment or execution host ready
 The description and entrypoint now make the software boundary explicit.
 
 Create System is retired, including its native display metadata and active
-callers. Reusable methods use Manage Skills; separately maintained solutions
+callers. Reusable methods use Skill Creator; separately maintained solutions
 retain their own ordinary project lifecycle. The legacy route map redirects
 the old name without shipping a second discoverable skill. Immutable `v0.16.0`
 retains the earlier source for recovery. No existing project or specialist is

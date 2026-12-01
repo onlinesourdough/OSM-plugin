@@ -723,7 +723,7 @@ Source, index and semantic-control records (the definition, pipeline agreements,
 source maps, mapping tables, progress records) and Skills are maintained
 records. They need owner meaning, provenance, stable identity and a
 useful-change reason. The scope decides whether a write is allowed; for Skills,
-[Manage Skills](../../osm-manage-skills/index.md) keeps the lifecycle procedure
+[Skill Creator](../../osm-skill-creator/index.md) keeps the lifecycle procedure
 and decides how it is done.
 
 - **Pins and host bindings.** A supported runtime or configuration change updates
