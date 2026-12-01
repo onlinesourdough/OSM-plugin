@@ -21,6 +21,10 @@ destinations, access and authority. Manage Data & Context owns curation.
   authorized for that status. If the job cannot write there, report and link to
   the source in its current run. Keep unfinished work out of durable Memory;
   an independently confirmed lasting decision can still be curated.
+- Inside the home, a record created or changed in any store the write policy
+  covers is a candidate: Memory, Knowledge, Skills, Content, descendant
+  operational collections and maintained control records. Check its placement
+  and duplicates against the owning record before curating it.
 - For other explicitly selected sources, read only the bounded new, changed
   or due items through the recorded reader. Check provider-supported dates,
   periods and coverage. A linked finance or content source does not select

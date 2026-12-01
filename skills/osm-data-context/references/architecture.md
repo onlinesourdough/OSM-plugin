@@ -865,7 +865,11 @@ defines, and advances a checkpoint only after readback.
   it, whichever runner that is; the definition records this next to the job's
   checkpoint. Notion gets no run log: no log page, log entry or run list in
   Memory, Knowledge or elsewhere. What a run leaves in Notion is its real
-  Memory and Knowledge records, each with Source and Evidence.
+  Memory and Knowledge records, each with Source and Evidence. The receipt in
+  the runner's history carries a coverage line (what was inspected, and which
+  host, source or store was due but unreachable, with the reason) and the
+  pending items the next run picks up first. An unfinished repair to an
+  existing record is also flagged on that record, never logged in Notion.
 - **Retention.** Stale records are marked Superseded with a link to their
   replacement. A recurring job may move one to Notion's trash only when the
   route qualifies trash, it has been Superseded for at least 30 days (an owner

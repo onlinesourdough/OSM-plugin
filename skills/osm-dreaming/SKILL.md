@@ -2,7 +2,7 @@
 name: osm-dreaming
 description: "Keep the Notion context home useful, readable and current between tasks."
 metadata:
-  version: "1.7.0"
+  version: "1.8.0"
 ---
 
 # OSM:dreaming
@@ -23,8 +23,9 @@ The request or job prompt is the mandate. Fetch the home's root entry once per
 run and use the current definition to select sources, write policy and
 checkpoints. For each due source, follow its recorded scope, contract and
 reader. Skip automatic intake from a recurring source without its required
-agreement and note the gap. Use only this host's selected, qualified routes;
-keep transcripts and live records with their owners and note unavailable routes.
+agreement and note the gap. Source only this host's selected, qualified routes;
+other hosts use Log at the source. Keep transcripts and live records with their
+owners.
 
 The definition is a gateway, not an ingestion list. Query selected tools directly
 without importing their records. Apply permitted use, processing environment and
@@ -43,24 +44,23 @@ Defaults the owner can change in the definition:
 
 - **Stop** if the OSM MCP or Notion cannot be loaded; the failed run shows in the
   runner's history.
-- **Reach.** Source only what this host can reach; other hosts capture with Log
-  at the source.
 - **Budget.** About 15 minutes and at most 20 Notion writes per run.
-- **One fact, one owner.** Merge a duplicate or point it to the owning page; never
-  copy. Add a section to an existing page before creating one.
-- **Label.** Every record created or changed gets Evidence (Knowledge: its
-  provenance text) starting `OSM Dreaming YYYY-MM-DD:` with the run date, then
-  the real source. In Knowledge also set Evidence from to the existing agent-work
-  option. No schema change.
-- **Retention.** Mark stale records Superseded with a link to the replacement.
-  Trash one only after 30 days Superseded, when it links its replacement and has
-  no backlinks; never trash a decision with its rationale.
+- **One fact, one owner.** Merge a duplicate or link its owner in any store;
+  never copy. Rules in Tasks or Content, notes in Skills and records naming a
+  replaced owner are misplaced. Extend a page before creating one.
+- **Label.** Every record written gets `OSM Dreaming YYYY-MM-DD:` and the real
+  source in its existing provenance field; no schema change.
+- **Carry forward.** Earlier pending items and promised changes come first.
+- **Retention.** Mark stale records Superseded with a replacement link. Trash
+  one only 30 days later, with that link and no backlinks; never a decision with
+  its rationale.
 
 ## Select
 
 Work from sessions or items completed, materially changed or recently archived
 since the last verified progress, previously pending items, and records due
-or flagged. Follow the shared
+or flagged, in every covered store: Skills, Content, Tasks and control records
+too, per [coverage](references/coverage.md). Follow the shared
 [activity and checkpoint rules](../osm-manage-data-context/references/activity.md)
 for archived history, deduplication and selected operational sources. Read the
 smallest useful part and skip routine chatter.
@@ -145,5 +145,6 @@ verified progress and are noted as they are.
 The result is the Memory and Knowledge records written, each with Source and
 Evidence. Send no report and write no run log or meta record in Notion. End with
 a short summary in the runner's history: verified changes, what was inspected,
-what stays pending and why, and actionable failures. An empty summary means
-nothing needed attention in what was checked, not that the home is healthy.
+what stays pending and why, actionable failures and the coverage line. An empty
+summary means nothing needed attention in what was checked, not that the home is
+healthy.
