@@ -44,8 +44,11 @@ store's existing provenance text field:
 
 - Memory: Evidence.
 - Knowledge: Evidence when the store has it. Otherwise its Source or other
-  provenance text field, with the label first and the earlier source kept after
-  it. Also set Evidence from to the existing agent-work option.
+  provenance text field, with the label first and the earlier source kept
+  unchanged after it, which
+  [Manage Data & Context](../../osm-manage-data-context/index.md#keep-the-record-lifecycle)
+  does not count as overwriting the original Source. Also set Evidence from to
+  the existing agent-work option.
 - Other stores: their existing Source or Evidence text field.
 
 Never add a field, change the schema or put the label in the page body. A store
@@ -66,3 +69,22 @@ The summary in the runner's history has one coverage line: each store and
 source inspected, and each host, source or store that was due but unreachable
 or skipped, with the reason. Other hosts capture what they reach with Log at
 the source; an unreachable host is named in the line, never guessed.
+
+## Host setup
+
+A host fits Dreaming to its own setup with data, never with a copy of these
+rules in a routine or bot instruction. Keep one block in the definition, beside
+the recorded sources and write policy:
+
+```text
+Dreaming setup: <host>
+Runner: <routine or job name>, <schedule>, <model and effort>
+Stores: <store>: <database URL or ID>; query <property> since last progress
+Stale-owner terms: <old name> -> <current owner>, until <date or event>
+Not reached here: <host or source>, captured by Log at its source
+```
+
+The routine prompt calls the skill and points to this block; apart from the run
+rules Setup places there, it repeats no method. Update the block when the
+runner, a store or an owner changes. A stale-owner term leaves once its search
+finds nothing left to repair.

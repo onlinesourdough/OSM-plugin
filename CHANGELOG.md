@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Dreaming gains an `Every run` floor of five steps in order, within the budget: carry-forward items and records flagged Needs review first; a database query of every covered store since the last verified progress, since one search is not coverage; the page content opened for each changed, flagged or stale-owner record, since a title is never an inspection; authorized repairs applied and read back; and the Return summary naming each failed tool call. The `Carry forward` run rule moves into the first step, and lines the floor and `coverage.md` already cover are cut to keep the body under 8192 bytes (`osm-dreaming` `1.9.0`).
+- A dated run label placed before an unchanged original Source, in a store without an Evidence field, records provenance and is not an overwrite. `osm-manage-data-context` states it in its record lifecycle and Dreaming's `coverage.md` links it.
+- Dreaming's `coverage.md` gains a host-agnostic `Host setup` block kept in the definition (runner, stores with database URL or ID and query hint, stale-owner terms, hosts not reached), so routines and bot instructions point to it instead of copying the method.
+
 ## 0.40.0
 
 - Breaking: `osm-manage-skills` is renamed to `osm-skill-creator` with no alias. Hosts, bridges and saved prompts that load `osm-manage-skills` must load `osm-skill-creator`.

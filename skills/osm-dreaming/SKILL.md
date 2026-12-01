@@ -2,7 +2,7 @@
 name: osm-dreaming
 description: "Keep the Notion context home useful, readable and current between tasks."
 metadata:
-  version: "1.8.0"
+  version: "1.9.0"
 ---
 
 # OSM:dreaming
@@ -33,34 +33,43 @@ retention to reads, proposed memories and results. Source-only or restricted
 material stays at its owner: no hidden copy in a summary or receipt. Retain only
 permitted context and content-free progress.
 
-An unattended run uses the recorded mandate and already available evidence,
-applies authorized repairs without waiting, and notes specific failures while
-continuing independent work. Skip task-time Prime and Log and exclude
-maintenance sessions from chat intake.
+An unattended run uses the recorded mandate and available evidence, applies
+authorized repairs without waiting and notes specific failures while continuing
+independent work. Skip task-time Prime and Log and exclude maintenance sessions
+from chat intake.
 
 ## Run rules
 
 Defaults the owner can change in the definition:
 
-- **Stop** if the OSM MCP or Notion cannot be loaded; the failed run shows in the
-  runner's history.
+- **Stop** if the OSM MCP or Notion cannot be loaded.
 - **Budget.** About 15 minutes and at most 20 Notion writes per run.
 - **One fact, one owner.** Merge a duplicate or link its owner in any store;
-  never copy. Rules in Tasks or Content, notes in Skills and records naming a
-  replaced owner are misplaced. Extend a page before creating one.
+  never copy. Extend a page before creating one.
 - **Label.** Every record written gets `OSM Dreaming YYYY-MM-DD:` and the real
   source in its existing provenance field; no schema change.
-- **Carry forward.** Earlier pending items and promised changes come first.
 - **Retention.** Mark stale records Superseded with a replacement link. Trash
   one only 30 days later, with that link and no backlinks; never a decision with
   its rationale.
 
+## Every run
+
+In order, within the budget:
+
+1. Take carry-forward items and records flagged Needs review first.
+2. Query every covered store as a database since the last verified progress;
+   one search is not coverage.
+3. Open the page content of each changed, flagged or stale-owner record; a
+   title alone is never an inspection.
+4. Apply the authorized repairs and read each one back.
+5. End with the Return summary, naming each failed tool call.
+
 ## Select
 
 Work from sessions or items completed, materially changed or recently archived
-since the last verified progress, previously pending items, and records due
-or flagged, in every covered store: Skills, Content, Tasks and control records
-too, per [coverage](references/coverage.md). Follow the shared
+since the last verified progress, previously pending items, and records due or
+flagged, in every covered store, per [coverage](references/coverage.md). Follow
+the shared
 [activity and checkpoint rules](../osm-manage-data-context/references/activity.md)
 for archived history, deduplication and selected operational sources. Read the
 smallest useful part and skip routine chatter.
@@ -97,22 +106,20 @@ Check each candidate before keeping it:
 - **Repair.** Recheck recently changed or flagged records and the routes that
   made relevant evidence hard to find, using available authoritative evidence
   such as an attributed owner decision or a live record at its source. Recheck
-  Prime and Log's repair notes against their evidence. Review changed or due
-  records even without history, noting uninspected coverage. Correct a proven
-  error, broken link or stale projection in its existing record; note the impact
-  of a wrong Prime route on the earlier answer. Propose behavior or access
-  changes through their owners.
+  Prime and Log's repair notes against their evidence. Correct a proven error,
+  broken link or stale projection in its existing record; note the impact of a
+  wrong Prime route on the earlier answer. Propose behavior or access changes
+  through their owners.
 - **Memory.** Keep the current record concise with enough evidence to use it.
-  For verified duplicates or replaced decisions, preserve unique evidence in
-  the applicable records and use the schema's Superseded state to keep
-  replaced rows out of current retrieval. Use Needs review for a material
-  freshness gap under source policy. Age only breaks ties; it never retires
-  valid decisions or history.
+  For verified duplicates or replaced decisions, use the schema's Superseded
+  state to keep replaced rows out of current retrieval. Use Needs review for a
+  material freshness gap under source policy. Age only breaks ties; it never
+  retires valid decisions or history.
 - **Definition.** Check destinations and source references touched by this run
   or due for review, including missing or moved links. Before changing a route,
   verify identity, account and scope; read back the definition. Use the
   [drift rules](../osm-data-context/references/architecture.md#maintained-controls-and-skills)
-  for proposals. The job's recorded policy, sources and pins govern the run.
+  for proposals.
 - **Readability.** Within the changed, due or flagged set, repair misleading
   titles, incoherent Summaries, broken links and navigation when evidence and
   authority support it. Preserve owner-chosen titles, order, icons and voice; no
