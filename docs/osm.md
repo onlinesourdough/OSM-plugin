@@ -1,6 +1,6 @@
 # The Onlinesourdough Method
 
-OSM version: 0.39.1
+OSM version: 0.40.0
 
 **Business first. Productivity built in.**
 

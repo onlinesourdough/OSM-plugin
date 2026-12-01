@@ -176,7 +176,7 @@ package, so we do not describe that route as plug and play. See the
 Apps that support MCP without the plugin formats above can connect directly to the public, open-source [OSM MCP server](docs/mcp-server.md):
 
 - **Latest release:** `https://mcp.onlinesourdough.com/mcp`
-- **Pinned release:** `https://mcp.onlinesourdough.com/v0.39.1/mcp`
+- **Pinned release:** `https://mcp.onlinesourdough.com/v0.40.0/mcp`
 - **Health & SHA-256 verification:** `https://mcp.onlinesourdough.com/health`
 
 It is **public, stateless, read-only and login-free**: it stores no user data, logs no requests, rejects credentials/cookies, and never accesses Notion. Your official Notion MCP remains separate and owns your Notion home. Because MCP-only apps do not install local `SKILL.md` files, the six-line short host instructions are the backbone pointing to your `AI Operating Model`: connect the server and your Notion connector, ask the agent to run OSM Setup (`osm_get_setup_guide`), paste the six lines it returns into the app's persistent agent instructions (or standing memory if it has none), and check Prime in a fresh chat. See [MCP-only setup](docs/mcp-server.md#backbone-on-mcp-only-apps-openbot-grok-bot-and-similar).

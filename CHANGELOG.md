@@ -1,7 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.40.0
 
+- Breaking: `osm-manage-skills` is renamed to `osm-skill-creator` with no alias. Hosts, bridges and saved prompts that load `osm-manage-skills` must load `osm-skill-creator`.
+- Bind the updated Notion `entry`, `definition` and `data-context` guide originals (AI Operating Model capitalisation, the Agentic System link and the OSM setup guide link) and re-bind all eight guide originals for `0.40.0`, so public-guide parity passes before the tag.
+- Bump package declarations, `docs/osm.md` and the pinned MCP path to `0.40.0`.
 - Setup creates one daily Dreaming routine in the runner when recurring upkeep is set up, its prompt carrying Dreaming's run rules, and records in the definition only that run receipts stay in the runner's own history and Notion gets no meta log (`osm-setup` `4.1.0`, `bootstrap.md`, `architecture.md` maintenance loop).
 - Dreaming gains owner-adjustable run rules: stop when the OSM MCP or Notion cannot load, source only what the host reaches, about 15 minutes and at most 20 Notion writes per run, one fact one owner, an `OSM Dreaming YYYY-MM-DD:` Evidence label on every record it creates or changes, and Superseded-with-replacement retention with trash only after 30 days, a replacement link and no backlinks, never for a decision with its rationale (`osm-dreaming` `1.6.0`, `architecture.md` retention).
 - Dreaming sends no report and writes no run log or meta record in Notion; needs-attention items without a record stay in the run's result or runner history instead of a labelled line on a control record, and one that needs action becomes a real task for its existing owner (`osm-manage-data-context`).
@@ -9,7 +12,7 @@
 - The six-line host bridge drops the external-apps line and the side-panel clause, and gains one line: load OSM skills from the plugin or the OSM MCP (`osm_get_skill`), and before new work use or extend a matching OSM or Skills database skill. The bridge stays within the context-footprint ceiling (3 bytes margin). The public `Setup & tools` guide, `README.md`, `docs/osm.md`, `docs/native-installation.md` and `design.md` follow it.
 - MCP-only setup is explained end to end in the existing places instead of a new guide: an MCP-only section in `adapter-other.md` (connect, run Setup via `osm_get_setup_guide`, paste the bridge into the host's persistent agent instructions, check Prime), returned by `osm_get_setup_guide` and named in the server instructions; the public guide's Short agent instructions, `docs/mcp-server.md`, `apps/mcp/README.md` and `README.md` give the same steps.
 - Dreaming covers every store the write policy covers: Skills, Content, descendant Tasks and Projects and maintained control records, not only recently changed Memory and Knowledge. It finds copies of a fact across stores, rules or facts placed in Tasks or Content, reference notes in Skills and records that still name a replaced owner, job or schedule, without a whole-home sweep. A run starts with the previous run's pending items and promised changes and flags an unfinished repair on its record. The provenance label goes in the store's existing provenance field (in Knowledge, Evidence if present, otherwise Source, with Evidence from set to the agent-work option). The summary in the runner's history ends with a coverage line naming what was inspected and what was due but unreachable (`osm-dreaming` `1.8.0` with new `references/coverage.md`, `architecture.md` run receipts, `activity.md`).
-- Bind `skill_source` to the new skill commit and rebuild `docs-publisher/public-guide.json`, `runtime/notion/*` and `apps/mcp/bundle.generated.mjs`. No package version change; it follows at the next release.
+- Bind `skill_source` to the new skill commit and rebuild `docs-publisher/public-guide.json`, `runtime/notion/*` and `apps/mcp/bundle.generated.mjs`.
 
 ## 0.39.1
 

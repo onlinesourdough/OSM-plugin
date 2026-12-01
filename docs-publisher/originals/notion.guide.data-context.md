@@ -1,4 +1,4 @@
-An AI operating model is how the business puts AI to work: its goals, people and agents, data, working methods, tools and access, responsibilities, review and ongoing learning. OSM helps set up and maintain this arrangement. The Notion home carries its definition and routes; the actual work also depends on people, agents and the connected systems.
+An AI Operating Model is how the business puts AI to work: its goals, people and agents, data, working methods, tools and access, responsibilities, review and ongoing learning. OSM helps set up and maintain this arrangement. The Notion home carries its definition and routes; the actual work also depends on people, agents and the connected systems.
 
 Data and context are the shared foundation within that model. Skills are part of context: reusable ways to carry out and review the work. Goals and vision give it direction; they are not a replacement for an AI strategy. Knowledge, Memory and Skills organize the foundation. Setup also resolves where Content belongs; personal editorial methods remain optional.
 
@@ -6,7 +6,7 @@ The Content foundation described below requires OSM 0.35.0 or later. Follow the 
 
 ## A gateway to your sources
 
-The Data and Context Definition is a compact map inside your AI operating model. It tells the agent which system owns information, when to use it, which approved account and tool can reach it, and what may be processed or retained where. Notion provides a common foundation; it does not need to store every record.
+The Data and Context Definition is a compact map inside your AI Operating Model. It tells the agent which system owns information, when to use it, which approved account and tool can reach it, and what may be processed or retained where. Notion provides a common foundation; it does not need to store every record.
 
 A structured block such as YAML makes the selected routes explicit and consistently readable. Read it once for the relevant scope, then follow the routes the task needs. Reuse verified context while it remains applicable. The block is not executable access control, and formatting it as code does not make an AI host cache it automatically. Provider prompt caching, when available, reuses matching prompt prefixes; cached input still occupies context.
 
@@ -29,7 +29,7 @@ Keep useful names, native hierarchy and existing icons. New homes use the existi
 
 | Place | Existing method icon |
 | --- | --- |
-| AI operating model | [Root icon](https://raw.githubusercontent.com/onlinesourdough/OSM-plugin/47c354952b2b0daf9b1b846876d0dfbbe383b65d/assets/icon.png) |
+| AI Operating Model | [Root icon](https://raw.githubusercontent.com/onlinesourdough/OSM-plugin/47c354952b2b0daf9b1b846876d0dfbbe383b65d/assets/icon.png) |
 | Knowledge | [Knowledge icon](https://raw.githubusercontent.com/gustavonline/gustavonline/2b878911a0ddd8815833d67e7a326bfe186978b2/assets/notion-icons/osm/knowledge.png) |
 | Memory | [Memory icon](https://raw.githubusercontent.com/gustavonline/gustavonline/2b878911a0ddd8815833d67e7a326bfe186978b2/assets/notion-icons/osm/memory.png) |
 | Skills | [Skills icon](https://raw.githubusercontent.com/gustavonline/gustavonline/2b878911a0ddd8815833d67e7a326bfe186978b2/assets/notion-icons/osm/skills.png) |
