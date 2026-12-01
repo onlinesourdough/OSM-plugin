@@ -53,9 +53,10 @@ Open the actual project in your host. Keep one short set of OSM instructions
 per profile or project, and one verified route to the selected Notion home.
 Have Setup write the thin pointer in the host's persistent instruction file
 or, if the host has none, in its built-in persistent memory or standing
-instructions, then check it in a fresh session. Prefer the host's own workspace
-and tools, including its side panel when available. Use a desktop app or an
-external browser only when needed. Hooks and a scheduler are host facilities,
+instructions, then check it in a fresh session. On an MCP-only host, paste the
+six lines Setup returns from `osm_get_setup_guide` into its persistent agent
+instructions yourself; see [MCP-only setup](mcp-server.md#backbone-on-mcp-only-apps-openbot-grok-bot-and-similar).
+Prefer the host's own workspace and tools. Hooks and a scheduler are host facilities,
 used only when that host provides them.
 
 | Host | Instructions | Approvals and tools |

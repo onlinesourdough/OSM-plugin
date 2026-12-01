@@ -1,7 +1,7 @@
 # OSM interface
 
 The agent's workspace is the main working surface. Setup is conversational.
-OSM uses the host's built-in tools and side panel before external apps.
+OSM uses the host's built-in workspace and tools first.
 
 The Codex sidebar entry presents the public Notion method guide. It is separate
 from the owner's private Data & Context home. The former private dashboard,

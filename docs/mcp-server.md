@@ -20,7 +20,11 @@ Because MCP-only apps do not install local `SKILL.md` files, they still need a l
 
 1. Connect the public OSM MCP server (`https://mcp.onlinesourdough.com/mcp`) — no account or API key required.
 2. Connect your official Notion MCP / connector separately.
-3. Put the same six-line short host instructions (returned by `osm_get_setup_guide` and kept in [`skills/osm-data-context/assets/bridge.md`](../skills/osm-data-context/assets/bridge.md)) in the app's persistent instructions or standing memory (for example OpenBot agent instructions / `AGENTS.md` or Grok Bot persistent instructions), pointing `Data and Context:` to your verified Notion `AI Operating Model` URL.
+3. Ask the agent to run OSM Setup. It calls `osm_get_setup_guide`, which returns `osm-setup`, these MCP-only steps and the six-line bridge (kept in [`skills/osm-data-context/assets/bridge.md`](../skills/osm-data-context/assets/bridge.md)), and follows the setup against your Notion home.
+4. Paste the six lines into the app's persistent agent instructions or standing memory (for example OpenBot agent instructions / `AGENTS.md` or Grok Bot persistent instructions), with `Data and Context:` pointing to your verified Notion `AI Operating Model` URL. Keep your other instructions.
+5. In a fresh chat, check that the agent loads Prime with `osm_get_skill` and reads your Notion home.
+
+The agent-side version of these steps is the MCP-only section of [`adapter-other.md`](../skills/osm-setup/references/adapter-other.md).
 
 That way the agent loads OSM Prime, Setup, Log, Dreaming, Human Writing, Unslop, Interview or Council on demand from OSM MCP and reads/updates your private context through your own official Notion connection.
 
@@ -33,7 +37,7 @@ That way the agent loads OSM Prime, Setup, Log, Dreaming, Human Writing, Unslop,
 
 ## Tools
 
-- `osm_get_setup_guide` — fetches `osm-setup` and the short host bridge template.
+- `osm_get_setup_guide` — fetches `osm-setup`, the MCP-only setup steps and the short host bridge template.
 - `osm_list_skills` — returns the compact 8-skill index (keeps context small).
 - `osm_get_skill` — fetches one skill's full `SKILL.md` and reference paths.
 - `osm_get_reference` — fetches one bundled reference or `docs/osm.md` by exact path.
