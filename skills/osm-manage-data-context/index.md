@@ -46,8 +46,11 @@ In short:
   import, publication, processing and technical edit times distinct. Provenance
   and current-client fields keep their meaning; do not overwrite an original
   Source with the editing agent just to record who edited. In a store without
-  an Evidence field, a dated run label placed before the original Source, which
-  stays unchanged after it, records provenance and is not an overwrite.
+  an Evidence field, a text Source may take a dated run label and its evidence
+  reference before the original Source, which stays unchanged after them; that
+  records provenance and is not an overwrite. A label alone, or one in a URL
+  field, is not. A later run of the same skill replaces its earlier label and
+  evidence instead of stacking them.
 - Optional `Revised` marks a substantive change; reads, formatting, imports and
   no-op runs never set it. Optional `Review due` is a reconsideration signal with
   a reason, never expiry or falsehood. Unknown values stay unknown: no backfill

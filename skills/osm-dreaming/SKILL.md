@@ -10,8 +10,7 @@ metadata:
 Garden the selected context home between tasks: recover missed learning and
 keep its explanations and routes useful to people and AI. Verify meaningful
 progress, decisions and source changes; hand authorized curation to
-[Manage Data & Context](../osm-manage-data-context/index.md). Task-time Log
-captures lasting context at checkpoints; Dreaming reviews it across work.
+[Manage Data & Context](../osm-manage-data-context/index.md).
 
 A person or a runner's routine invokes it; it creates no schedule, store or
 service. The invocation owns model, effort and quota
@@ -20,8 +19,9 @@ service. The invocation owns model, effort and quota
 ## Start
 
 The request or job prompt is the mandate. Fetch the home's root entry once per
-run and use the current definition to select sources, write policy and
-checkpoints. For each due source, follow its recorded scope, contract and
+run and use the current definition, including this host's
+[Dreaming setup block](references/coverage.md#host-setup), to select sources,
+write policy and checkpoints. For each due source, follow its recorded scope, contract and
 reader. Skip automatic intake from a recurring source without its required
 agreement and note the gap. Source only this host's selected, qualified routes;
 other hosts use Log at the source. Keep transcripts and live records with their
@@ -47,32 +47,33 @@ Defaults the owner can change in the definition:
 - **One fact, one owner.** Merge a duplicate or link its owner in any store;
   never copy. Extend a page before creating one.
 - **Label.** Every record written gets `OSM Dreaming YYYY-MM-DD:` and the real
-  source in its existing provenance field; no schema change.
+  source in its existing provenance field; no schema change. A hygiene-only
+  repair never writes Source.
 - **Retention.** Mark stale records Superseded with a replacement link. Trash
   one only 30 days later, with that link and no backlinks; never a decision with
   its rationale.
 
 ## Every run
 
-In order, within the budget:
+In order, within the budget; the sections below say how:
 
-1. Take carry-forward items and records flagged Needs review first.
-2. Query every covered store as a database since the last verified progress;
-   one search is not coverage.
-3. Open the page content of each changed, flagged or stale-owner record; a
-   title alone is never an inspection.
-4. Apply the authorized repairs and read each one back.
-5. End with the Return summary, naming each failed tool call.
+1. Take carry-forward items and records due or flagged Needs review first.
+2. Query each covered database, and the sessions and selected sources, since
+   the last verified progress; open covered control pages. One search is not
+   coverage. With no recorded progress, take changed and due records; note
+   the gap.
+3. Open the page content of each changed, due, flagged or stale-owner record; a
+   title is never an inspection. Records not opened stay pending.
+4. Apply the authorized repairs through Curate and read each one back.
+5. End with the Return summary and its coverage line, naming each failed tool
+   call.
 
 ## Select
 
-Work from sessions or items completed, materially changed or recently archived
-since the last verified progress, previously pending items, and records due or
-flagged, in every covered store, per [coverage](references/coverage.md). Follow
-the shared
-[activity and checkpoint rules](../osm-manage-data-context/references/activity.md)
-for archived history, deduplication and selected operational sources. Read the
-smallest useful part and skip routine chatter.
+Sessions and items count when completed, materially changed or recently
+archived. Select per [coverage](references/coverage.md) and the shared
+[activity and checkpoint rules](../osm-manage-data-context/references/activity.md).
+Read the smallest useful part and skip routine chatter.
 
 A created-since boundary only helps discovery. Hold an unfinished active turn
 by its stable identity and revisit it as it progresses, however old; never
@@ -83,7 +84,7 @@ verified-write progress are separate; see the
 ## Reflect
 
 Look for decisions, corrections, constraints and supported patterns useful to
-later work: research, writing, client delivery, content, operations or code.
+later work.
 
 Classify each candidate with Manage Data & Context's
 [intake classes](../osm-manage-data-context/index.md#classify-what-comes-in). A
@@ -103,9 +104,9 @@ Check each candidate before keeping it:
 - **Records.** Compare identity and meaning. Consolidate only verified duplicates,
   preserving unique evidence, human originals and accepted decisions. Keep both
   versions of unsettled conflicts, including duplicate current Keys, and flag them.
-- **Repair.** Recheck recently changed or flagged records and the routes that
-  made relevant evidence hard to find, using available authoritative evidence
-  such as an attributed owner decision or a live record at its source. Recheck
+- **Repair.** Recheck the selected records and the routes that made relevant
+  evidence hard to find, using available authoritative evidence such as an
+  attributed owner decision or a live record at its source. Recheck
   Prime and Log's repair notes against their evidence. Correct a proven error,
   broken link or stale projection in its existing record; note the impact of a
   wrong Prime route on the earlier answer. Propose behavior or access changes
@@ -116,8 +117,8 @@ Check each candidate before keeping it:
   material freshness gap under source policy. Age only breaks ties; it never
   retires valid decisions or history.
 - **Definition.** Check destinations and source references touched by this run
-  or due for review, including missing or moved links. Before changing a route,
-  verify identity, account and scope; read back the definition. Use the
+  or due for review. Before changing a route, verify identity, account and
+  scope; read back the definition. Use the
   [drift rules](../osm-data-context/references/architecture.md#maintained-controls-and-skills)
   for proposals.
 - **Readability.** Within the changed, due or flagged set, repair misleading

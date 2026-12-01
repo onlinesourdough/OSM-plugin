@@ -43,16 +43,22 @@ Write the `OSM Dreaming YYYY-MM-DD:` label, followed by the real source, in the
 store's existing provenance text field:
 
 - Memory: Evidence.
-- Knowledge: Evidence when the store has it. Otherwise its Source or other
-  provenance text field, with the label first and the earlier source kept
-  unchanged after it, which
+- Knowledge: Evidence when the store has it. Otherwise a text Source field, as
+  `OSM Dreaming YYYY-MM-DD: <evidence> | <original Source>`: the label and the
+  evidence reference first, the original Source unchanged after ` | `, which
   [Manage Data & Context](../../osm-manage-data-context/index.md#keep-the-record-lifecycle)
-  does not count as overwriting the original Source. Also set Evidence from to
-  the existing agent-work option.
-- Other stores: their existing Source or Evidence text field.
+  does not count as overwriting it. A later run replaces the earlier
+  `OSM Dreaming` label and evidence before ` | `; labels never stack. Also set
+  Evidence from to the existing agent-work option.
+- Other stores: their existing Evidence text field, otherwise a text Source
+  field in the same form.
 
-Never add a field, change the schema or put the label in the page body. A store
-with no provenance text field gets no label, and the run's summary names it.
+A hygiene-only repair (title, Summary, link or navigation) writes the label only
+to an existing Evidence field. It never writes Source, because the Readability
+rule that hygiene never bumps Revised, Source or Source date wins over the
+label. Never add a field, change the schema or put the label in the page body.
+A store with no provenance text field, or only a URL-typed Source, gets no
+label, and the run's summary names it.
 
 ## Carry forward
 
@@ -65,26 +71,37 @@ write a run log in Notion to carry it.
 
 ## Coverage line
 
-The summary in the runner's history has one coverage line: each store and
-source inspected, and each host, source or store that was due but unreachable
-or skipped, with the reason. Other hosts capture what they reach with Log at
+The summary in the runner's history has one coverage line. For each store and
+source inspected it gives the query or filter used, the records it returned,
+the pages opened and the selected records not opened. Records not opened before
+the budget ends are counted there and stay pending for the next run's first
+step. A store with no query, or records returned but none opened, was not
+inspected. The line also names each host, source or store that was due but
+unreachable or skipped, with the reason. Other hosts capture what they reach with Log at
 the source; an unreachable host is named in the line, never guessed.
 
 ## Host setup
 
 A host fits Dreaming to its own setup with data, never with a copy of these
-rules in a routine or bot instruction. Keep one block in the definition, beside
-the recorded sources and write policy:
+rules in a routine or bot instruction. Keep one block per host in the
+definition, beside the recorded sources and write policy:
 
 ```text
 Dreaming setup: <host>
-Runner: <routine or job name>, <schedule>, <model and effort>
+Runner: <routine or job name>
 Stores: <store>: <database URL or ID>; query <property> since last progress
 Stale-owner terms: <old name> -> <current owner>, until <date or event>
 Not reached here: <host or source>, captured by Log at its source
 ```
 
-The routine prompt calls the skill and points to this block; apart from the run
-rules Setup places there, it repeats no method. Update the block when the
-runner, a store or an owner changes. A stale-owner term leaves once its search
-finds nothing left to repair.
+The runner keeps the schedule, model and effort; the block only names it. Each
+run reads the block at Start and queries the stores it lists. The routine
+prompt calls the skill and points to this block; apart from the run rules
+already in the prompt, it repeats no method.
+
+The owner, or whoever sets up the host, creates the block and updates it when
+the runner, a store or an owner changes. A run edits the block only as a
+control-record repair the write policy allows, through Manage Data & Context
+with readback: it removes a stale-owner term once that term's search finds
+nothing left to repair, or once its end date or event has passed. Without that
+permission the run proposes the edit in its summary.

@@ -88,7 +88,8 @@ runtime.
    daily Dreaming routine in the runner, its prompt carrying Dreaming's
    [run rules](../../osm-dreaming/SKILL.md#run-rules) and no-report return.
    Record in the definition only that its run receipts stay in the runner's own
-   history and Notion gets no meta log. A saved
+   history and Notion gets no meta log, plus its
+   [Dreaming setup block](../../osm-dreaming/references/coverage.md#host-setup). A saved
    schedule, a manual proof and actual timed use are different states; an
    unchanged run makes zero writes.
    An authorised source that is currently empty shows as configured/empty with
