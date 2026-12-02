@@ -95,7 +95,9 @@ Not reached here: <host or source>, captured by Log at its source
 ```
 
 The runner keeps the schedule, model and effort; the block only names it. Each
-run reads the block at Start and queries the stores it lists. The routine
+run reads the block at Start and queries the stores it lists. A host with no
+block yet, such as one just upgraded, still gets a run: it covers the stores in
+[Stores](#stores) and names the missing block in its summary. The routine
 prompt calls the skill and points to this block; apart from the run rules
 already in the prompt, it repeats no method.
 
