@@ -13,9 +13,9 @@
   },
   "editions": {
     "released": {
-      "label": "v0.40.0",
-      "tag": "v0.40.0",
-      "commit": "932b663dbc6636f214436b90fb4e887a699f9e0d",
+      "label": "v0.41.0",
+      "tag": "v0.41.0",
+      "commit": "34cf58eb1ab649a977e5778717fc810918f2b046",
       "approved": true
     },
     "main-working": {
