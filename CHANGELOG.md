@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.41.0
+
+- Dreaming gains an `Every run` floor of five steps in order, within the budget: carry-forward items, records flagged Needs review and due records first; a query of every covered database, the sessions and the selected sources since the last verified progress (with no recorded progress, changed and due records, with the gap noted), since one search is not coverage; the page content of each changed, flagged, due or stale-owner record opened, since a title is never an inspection, with records not opened left pending for the next run; authorized repairs applied and read back; and the Return summary naming each failed tool call. Lines the floor and `coverage.md` already cover are cut to keep the body under 8192 bytes (`osm-dreaming` `1.9.0`).
+- The coverage line gives, for each store and source, the query used, records returned, pages opened and records not opened. A store with no query, or with records returned and none opened, counts as not inspected.
+- In a store without an Evidence field, a text Source that starts with a dated run label and its evidence reference, followed by the unchanged original Source, records provenance and is not an overwrite. A label alone or a label in a URL field is not provenance, a later label replaces the earlier one instead of stacking, and a hygiene-only repair never writes it to Source (`osm-manage-data-context`, Dreaming's `coverage.md`).
+- Dreaming's `coverage.md` gains a host-agnostic `Host setup` block, one per host in the definition: the runner's name, stores with database URL or ID and query property, stale-owner terms with an end condition, and hosts not reached. Routines and bot instructions point to it instead of copying the method. A run reads it at Start; a host without a block yet still gets a run over the stores Dreaming covers, and the summary names the missing block. The owner or whoever sets up the host maintains it, and a run edits it only as a repair the write policy allows. Setup records the block beside the run receipts (`osm-setup` `4.1.2`, `bootstrap.md`).
+- Bump package declarations, `docs/osm.md` and the pinned MCP path to `0.41.0`, re-bind the eight unchanged guide originals for `0.41.0`, bind `skill_source` to the new skill commit and rebuild `docs-publisher/public-guide.json`, `runtime/notion/*` and `apps/mcp/bundle.generated.mjs`.
+
 ## 0.40.0
 
 - Breaking: `osm-manage-skills` is renamed to `osm-skill-creator` with no alias. Hosts, bridges and saved prompts that load `osm-manage-skills` must load `osm-skill-creator`.
