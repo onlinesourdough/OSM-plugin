@@ -21,6 +21,28 @@ labels and link text.
 
 These were draft and readback checks on local text. No workspace page was used.
 
+### Council verdict
+
+The council accepted candidate `33e5d068aa19e5b500340178e7ebece8943c7a29`
+against `ccddd8f`. Each score covers quality and value.
+
+- Sub - Codex, GPT 6.1 Sol High, **9/10**. Reproduced all three counts and
+  confirmed that the small-edit exception still requires ordinary long drafts
+  to split.
+- Sub - Claude Code, Claude Fable 5.2 High, **8/10**. Verified the repairs
+  and clean builds in a scratch clone. Identified both connections to check
+  from the handoff. Its source rendering counted 582 words versus 577 in the
+  trial. Template length and live rendering remain untested.
+- Gemini 4 Neon High on Antigravity, **8/10**. Reproduced the counts and
+  identified the next action and its owner. It found the handoff's setup
+  link landed one section too early. Claude confirmed the same issue.
+
+The first candidate, `27a5a7e`, scored 8/10 from Codex and 6/10 from Claude.
+The revision allows scoped corrections on protected long pages and keeps the
+trial drafts available for inspection. After the final review, the trial link
+was corrected and the counting method recorded. The shipped reference and
+generated artifacts match the reviewed candidate.
+
 ## 23 November 2026 — 0.36.1 stable source delivery
 
 [Tag CI 45174253960](https://github.com/onlinesourdough/OSM-plugin/actions/runs/45174253960)

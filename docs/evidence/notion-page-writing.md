@@ -40,7 +40,12 @@ MCP-only app. The team also needs setup instructions and a privacy reference.
 ### Before
 
 The starting draft consisted of the entire rendered [MCP guide](../mcp-server.md)
-at commit `ccddd8f`, including the title and table cells.
+at commit `ccddd8f`, including the title and table cells. The 577-word
+baseline uses the adapter's pinned Marked renderer. Render with
+`marked.parse`, parse the HTML with Python's `HTMLParser`, concatenate its
+`handle_data` strings in order and count with `len(text.split())`.
+A renderer that inserts different spaces between elements can give a different
+count.
 
 ### After
 
@@ -52,7 +57,7 @@ Workspace access needs a separate Notion connection.
 
 Next step: the pilot lead checks both connections before onboarding.
 
-[Setup and version pinning](../mcp-server.md#live-endpoint-and-version-pinning)
+[MCP-only app setup steps](../mcp-server.md#backbone-on-mcp-only-apps-openbot-grok-bot-and-similar)
 
 [Privacy and trust boundary](../mcp-server.md#privacy-and-trust-boundary)
 
