@@ -2,7 +2,7 @@
 
 ## Notion page writing trials
 
-Two local drafts exercised the shared writing reference. Counts use whitespace
+Two [local drafts](evidence/notion-page-writing.md) exercised the shared writing reference. Counts use whitespace
 in visible text, including titles, labels and link text.
 
 - **Project status, 79 to 29 words.** An existing dispatch page opened with the
