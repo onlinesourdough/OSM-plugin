@@ -1,5 +1,22 @@
 # Verification
 
+## Notion page writing trials
+
+Two local drafts exercised the shared writing reference. Counts use whitespace
+in visible text, including titles, labels and link text.
+
+- **Project status, 79 to 29 words.** An existing dispatch page opened with the
+  owner's line "Keep the first shipment on Friday." The edit kept it verbatim
+  and condensed the agent's status section to the confirmed carrier, the gap
+  in loading cover and one question for the shift lead before noon.
+- **Research handoff, 577 to 42 words.** The starting draft pasted the rendered
+  [MCP guide](mcp-server.md) into a requested decision page. The hub kept the
+  choice for the MCP-only pilot, the separate workspace connection and the
+  next check in three lines. Two links led to the guide's setup and privacy
+  sections. The guide stayed at its source.
+
+These were draft and readback checks on local text. No workspace page was used.
+
 ## 23 November 2026 — 0.36.1 stable source delivery
 
 [Tag CI 45174253960](https://github.com/onlinesourdough/OSM-plugin/actions/runs/45174253960)

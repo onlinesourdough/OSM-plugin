@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Shared Notion writing guidance adds a five-line opening, a 400-word page budget and a check before and after writing.
+
 ## 0.41.0
 
 - Dreaming gains an `Every run` floor of five steps in order, within the budget: carry-forward items, records flagged Needs review and due records first; a query of every covered database, the sessions and the selected sources since the last verified progress (with no recorded progress, changed and due records, with the gap noted), since one search is not coverage; the page content of each changed, flagged, due or stale-owner record opened, since a title is never an inspection, with records not opened left pending for the next run; authorized repairs applied and read back; and the Return summary naming each failed tool call. Lines the floor and `coverage.md` already cover are cut to keep the body under 8192 bytes (`osm-dreaming` `1.9.0`).
