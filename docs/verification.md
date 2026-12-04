@@ -2,8 +2,9 @@
 
 ## Notion page writing trials
 
-Two [local drafts](evidence/notion-page-writing.md) exercised the shared writing reference. Counts use whitespace
-in visible text, including titles, labels and link text.
+The project agent exercised the reference on three [local drafts](evidence/notion-page-writing.md)
+on 4 December 2026. Counts use whitespace in visible text, including titles,
+labels and link text.
 
 - **Project status, 79 to 29 words.** An existing dispatch page opened with the
   owner's line "Keep the first shipment on Friday." The edit kept it verbatim
@@ -14,6 +15,9 @@ in visible text, including titles, labels and link text.
   choice for the MCP-only pilot, the separate workspace connection and the
   next check in three lines. Two links led to the guide's setup and privacy
   sections. The guide stayed at its source.
+- **Checkpoint, 577 to 593 words.** A 16-word section on a protected guide
+  recorded the confirmed method access, the untested workspace connection and
+  the next check. The original text matched byte for byte.
 
 These were draft and readback checks on local text. No workspace page was used.
 

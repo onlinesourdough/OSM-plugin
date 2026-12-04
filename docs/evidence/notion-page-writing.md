@@ -55,3 +55,19 @@ Next step: the pilot lead checks both connections before onboarding.
 [Setup and version pinning](../mcp-server.md#live-endpoint-and-version-pinning)
 
 [Privacy and trust boundary](../mcp-server.md#privacy-and-trust-boundary)
+
+## Log a checkpoint on a protected guide
+
+The existing page is the same 577-word rendered MCP guide used above. Treat
+its text as owner-edited. The pilot lead has now checked method access, and
+asks for the checkpoint on this page. Workspace access is still untested.
+Keep every original block and append this section:
+
+**Pilot checkpoint**
+
+Method access confirmed. Workspace access untested.
+
+Next step: pilot lead checks the workspace connection.
+
+The page now has 593 words. The authorised addition has 16. Its length
+exception is the protected original. No extra page or replacement is needed.

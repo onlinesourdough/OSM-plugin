@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Shared Notion writing guidance adds a five-line opening, a 400-word page budget and a check before and after writing.
+- Notion writers reuse an existing section or database unless the owner asks for a page. The shared reference adds a five-line opening, a 400-word budget, protection for owner edits and Superseded originals, and a check before and after writing.
 
 ## 0.41.0
 
