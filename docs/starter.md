@@ -105,10 +105,14 @@ flowchart TB
     PRIME["Prime"]
     WORK["Your work"]
     LOG["Log · meaningful checkpoints"]
-    WRITING["Human Writing · when writing, incl. unslop"]
+    INTERVIEW["Interview · when direction is unclear"]
+    WRITING["Human Writing · when writing"]
+    UNSLOP["Unslop · thin writing helper"]
     COUNCIL["Council · review or bounded help"]
     PRIME --> WORK --> LOG
+    INTERVIEW -.-> WORK
     WRITING -.-> WORK
+    UNSLOP -.-> WORK
     WORK <-.-> COUNCIL
   end
   subgraph HOME["Your Notion AI operating model home"]

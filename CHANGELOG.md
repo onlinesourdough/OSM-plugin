@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Breaking: the standalone `unslop` skill is folded into Human Writing as its `Cut AI tells (unslop)` section, with the same thin fetch-at-use-time contract. Hosts, bridges and saved prompts that call `unslop` use `osm-human-writing`; the description now also triggers on cutting AI tells from any writing (`osm-human-writing` `2.2.0`).
+- Breaking: `osm-interview` moves under Setup as `references/interview.md`, with `conversation.md` and `owner-context.md` beside it. Setup's description and body take requests to be interviewed or to think something through first; an interview alone installs nothing. Callers of `osm-interview` use `osm-setup` (`osm-setup` `4.2.0`).
+- Prime and Log name each other as a pair: Prime loads at start or resume, Log saves at checkpoints and when work ends; Log names its destination stores (`osm-prime` `1.3.0`, `osm-log` `1.4.0`).
+- The OSM loop (Setup, Prime and Log, Dreaming, Council) is stated in Setup, Dreaming, Council, the procedure index, `README.md`, `docs/osm.md`, `docs/skills.md` and `docs/architecture.md`. Setup names where the write policy is recorded; a chat Dreaming run replies with its summary; Council records accepted outcomes with the work and durable owner facts through the lead's Log; Human Writing and Interview save only to a named destination (`osm-dreaming` `1.9.1`, `osm-council` `3.1.4`).
+- The package exposes six skills. The publisher folder map drops `skills/unslop/` and `skills/osm-interview/`; their class A rows stay bound to the released `v0.41.0` edition with `folded_into` until the next release retires them, and the guide reader omits them. `validate_manifest` checks `folded_into`.
+- Bind `skill_source` to the new skill commit and rebuild `docs-publisher/public-guide.json`, `runtime/notion/*` and `apps/mcp/bundle.generated.mjs`. No package version change; it follows at the next release.
+
 ## 0.41.0
 
 - Dreaming gains an `Every run` floor of five steps in order, within the budget: carry-forward items, records flagged Needs review and due records first; a query of every covered database, the sessions and the selected sources since the last verified progress (with no recorded progress, changed and due records, with the gap noted), since one search is not coverage; the page content of each changed, flagged, due or stale-owner record opened, since a title is never an inspection, with records not opened left pending for the next run; authorized repairs applied and read back; and the Return summary naming each failed tool call. Lines the floor and `coverage.md` already cover are cut to keep the body under 8192 bytes (`osm-dreaming` `1.9.0`).
