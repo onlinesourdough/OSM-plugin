@@ -15,9 +15,11 @@ from package_documentation import check as validate_documentation
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL_NAMES = {
-    "osm-council", "osm-dreaming", "osm-human-writing", "osm-interview",
-    "osm-log", "osm-prime", "osm-setup", "unslop",
+    "osm-council", "osm-dreaming", "osm-human-writing",
+    "osm-log", "osm-prime", "osm-setup",
 }
+# Folded into a remaining skill; the procedure index routes the old name.
+FOLDED_SKILLS = {"unslop": "osm-human-writing", "osm-interview": "osm-setup"}
 REFERENCE_ONLY = {"osm", "osm-data-context", "osm-manage-data-context", "osm-skill-creator"}
 RELEASE_ARCHIVE = "https://github.com/onlinesourdough/OSM-plugin/blob/v0.33.0/skills/"
 LEGACY_ROUTE_TARGETS = {
@@ -209,9 +211,14 @@ def validate(root=ROOT, release_tag=None):
     procedure_text = procedure_index.read_text()
     require(all(f"`{name}`" in procedure_text and not (skill_root / name).exists()
                 for name in retired_routes), "retired work skill route")
-    for name in ("osm-human-writing", "osm-interview", "osm-setup", "osm-dreaming"):
+    for name in ("osm-human-writing", "osm-setup", "osm-dreaming"):
         require((skill_root / name / "SKILL.md").resolve() in primary_targets,
                 f"built-in method route missing: {name}")
+    require((skill_root / "osm-setup/references/interview.md").resolve() in primary_targets,
+            "built-in method route missing: Setup's interview")
+    for name, owner in FOLDED_SKILLS.items():
+        require(not (skill_root / name).exists() and f"`{name}`" in procedure_text and
+                f"../{owner}/" in procedure_text, f"folded skill not routed: {name}")
     for name in ("osm-data-context", "osm-manage-data-context", "osm-skill-creator"):
         require((skill_root / name / "index.md").resolve() in primary_targets,
                 f"built-in reference route missing: {name}")

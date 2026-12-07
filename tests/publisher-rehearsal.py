@@ -877,6 +877,12 @@ def the_manifest_has_no_skill_generator_and_one_row_route_exists():
     bad = copy.deepcopy(MANIFEST)
     bad["generators"] = [{"key": "osm.working.skill.{name}"}]
     require(any("generator" in p for p in pub.validate_manifest(bad)), "a generator is refused")
+    for target in ("osm.released.skill.gone", "osm.working.readme", None):
+        folded = copy.deepcopy(MANIFEST)
+        row = next(a for a in folded["artifacts"] if a["class"] == "A")
+        row["folded_into"] = target or row["key"]
+        require(any("folded_into" in p for p in pub.validate_manifest(folded)),
+                f"a folded released row must name another current class A row: {target or 'itself'}")
     w = NotionWorld()
     result = pub.publish(MANIFEST, pub.DictSource(working_files(), "c-1"), w.transport, "r", tag_resolver, allow_fixture=True,
                          released_source=released_source(), only=ARCH)

@@ -8,8 +8,8 @@
 | Session context | Prime retrieves the definition and only relevant sources |
 | Lasting checkpoint context | Log, using the shared curation reference and permitted source/destination handling |
 | Reflection between sessions | Dreaming; the owner selects an existing daily caller, its identity, sources, limits and schedule |
-| Exploratory questions | Interview; clear tasks continue directly |
-| General prose | Human Writing; the author retains facts, uncertainty, wording and voice |
+| Exploratory questions | Setup's Interview; clear tasks continue directly |
+| General prose and AI-tell removal | Human Writing; the author retains facts, uncertainty, wording and voice |
 | Independent review or bounded delegated work | Council; the caller remains responsible for scope, access, acceptance and final delivery |
 | Private definition, facts, memory and personal methods | The owner in the selected Notion home and authoritative source systems |
 | Source access, processing and retention | The source's approved route and handling agreement; a home write grant does not allow copying source-only material |

@@ -139,6 +139,8 @@ def build(root=ROOT):
         name = artifact['key'].split('.')[-1]
         path = f'skills/{name}/SKILL.md'
         files = git.files(path)
+        if not files and artifact.get('folded_into'):
+            continue  # folded into another skill after its release; the released row stays until retired
         if list(files) != [path]:
             raise pub.SetupError(f'{name}: the bound skill source is missing')
         text = files[path].decode()
@@ -149,7 +151,7 @@ def build(root=ROOT):
         links.append(f'- [{title}]({PUBLIC}{artifact["notion"]})')
     add(config['catalogue'], 'OSM skills',
         'Shared methods for the context module. Setup conducts onboarding in the conversation. '
-        'Prime, Log and Dreaming maintain context; Interview, Human Writing and Council help when relevant; Unslop removes generic AI phrasing when selected.\n\n'
+        'Prime, Log and Dreaming maintain context; Setup also interviews when direction is unclear; Human Writing, including its unslop pass, and Council help when relevant.\n\n'
         + '\n'.join(links) + '\n\nThe source links identify the exact instruction edition. Personal skills belong in your own AI Operating Model home.\n')
     result = {'format': 'osm-public-guide/1', 'root': config['root'], 'source': PUBLIC + config['root'],
               'reader': 'bound-public-originals-and-exact-git-skills', 'pages': pages}

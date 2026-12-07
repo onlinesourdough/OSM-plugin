@@ -25,22 +25,11 @@
     "should_trigger": [
       "Draft an email from me to the team, in my usual voice.",
       "Edit my LinkedIn post while preserving my approved opening.",
-      "Write a short SMS from me to thank the host."
+      "Cut AI tells from this report and Notion page before I share it."
     ],
     "should_not_trigger": [
-      "Remove AI tells from your own status report.",
+      "Keep this quoted passage exactly as written.",
       "Compute the total of these invoice amounts."
-    ]
-  },
-  "osm-interview": {
-    "should_trigger": [
-      "Interview me to clarify what I want from this project.",
-      "I am unsure about the direction; help me think it through first.",
-      "Before building, help me restate my goals and the underlying problem."
-    ],
-    "should_not_trigger": [
-      "Rename this variable to customer_id.",
-      "What does HTTP 404 mean?"
     ]
   },
   "osm-log": {
@@ -68,23 +57,12 @@
   "osm-setup": {
     "should_trigger": [
       "Set up OSM and its Notion context home for me.",
-      "Resume our unfinished OSM onboarding from the next gap.",
+      "Interview me first; I am unsure about the direction and want to think it through.",
       "Check and repair my broken OSM installation."
     ],
     "should_not_trigger": [
       "Set up a Python virtual environment for this script.",
       "Write a message welcoming a new colleague."
-    ]
-  },
-  "unslop": {
-    "should_trigger": [
-      "Cut AI tells from this draft before I share it.",
-      "Clean up the AI phrasing in this report and Notion page.",
-      "Remove AI-sounding filler from this post and reply."
-    ],
-    "should_not_trigger": [
-      "Compute the total of these invoice amounts.",
-      "Keep this quoted passage exactly as written."
     ]
   }
 }

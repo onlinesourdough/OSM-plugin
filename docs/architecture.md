@@ -8,20 +8,21 @@ The [public diagram](https://gustavanderson.notion.site/40d6d2e17f568113a397fb6e
 shows these responsibilities. Its [editable source](../assets/diagrams/osm-architecture.html)
 contains no private routes.
 
-## Seven skills
+## Six skills
 
 | Skill | Responsibility |
 | --- | --- |
-| Setup | Connect the selected route and establish or reuse a useful home |
+| Setup | Connect the selected route and establish or reuse a useful home; interview the user when direction is unclear |
 | Prime | Read the definition and retrieve context the task needs |
 | Log | Save lasting decisions, corrections and learning at checkpoints, in the format the destination already uses |
 | Dreaming | Review recent and unfinished work, check selected sources and maintain context between sessions |
-| Interview | Explore material uncertainty in the goal when needed |
-| Human Writing | Write for the reader while preserving the author's voice and facts |
+| Human Writing | Write for the reader while preserving the author's voice and facts; cut AI tells with its unslop pass |
 | Council | Ask another agent for a review, second opinion or bounded contribution |
 
-Prime starts a configured session. Log runs at meaningful checkpoints or on
-request. A shared writing reference serves authorised Notion pages and their
+Setup establishes or repairs the home, Prime starts or resumes a configured
+session, Log runs at meaningful checkpoints, when work ends or on request,
+Dreaming tends the home between sessions, and Council gives an independent
+check when a result needs one. A shared writing reference serves authorised Notion pages and their
 accompanying replies across these methods; it adds no global Log hook.
 Dreaming uses a person or an existing selected daily caller; it
 creates no timer. The other skills are selected when useful. The host and

@@ -71,7 +71,7 @@ const TOOL_DEFINITIONS = [
   {
     name: 'osm_get_skill',
     description:
-      'Return the full SKILL.md instructions, version, SHA-256 digest, and list of supporting reference paths for one OSM skill by exact name (for example osm-setup, osm-prime, osm-log, osm-dreaming, osm-interview, osm-human-writing, osm-council, unslop).',
+      'Return the full SKILL.md instructions, version, SHA-256 digest, and list of supporting reference paths for one OSM skill by exact name (for example osm-setup, osm-prime, osm-log, osm-dreaming, osm-human-writing, osm-council).',
     inputSchema: {
       type: 'object',
       additionalProperties: false,
