@@ -22,11 +22,12 @@ authorized. OSM helps it find that context, apply useful methods and retain
 reviewed learning. It does not upload all your data, connect every account or
 grant access merely because you installed a plugin.
 
-The skills form one loop. Setup establishes or repairs your home. Prime finds
-the smallest relevant context when a task starts or resumes, Log saves lasting
-changes at a useful checkpoint or when work ends, and Dreaming checks recent
-work and selected sources between tasks. Council gives an independent check
-when a result needs one. Your Notion home keeps the definition
+The OSM loop is Prime then Log (Lock), repeated for each task: Prime finds the
+smallest relevant context when a task starts or resumes, and Log saves lasting
+changes at a useful checkpoint or when work ends. Dreaming is a separate
+periodic cleanup that checks recent work and selected sources; it is not a step
+in the loop. Setup (including its interview) and Council are separate tools,
+for setting up or repairing your home and for an independent review. Your Notion home keeps the definition
 and databases. The short host instructions link to it, point to the OSM skills and prefer
 the host's built-in workspace and tools.
 

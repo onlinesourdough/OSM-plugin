@@ -32,9 +32,7 @@ package installation or a requested bridge-only change, use the
 needs no global instruction edit. Use the [Notion access](references/panel.md) procedure for Codex connection checks.
 Use the [procedure index](../osm/index.md) for earlier names and package recovery.
 
-Loop: Setup builds or repairs the home, Prime and Log open and close each
-task, Dreaming tends it between tasks and Council checks results. For a
-foundation gap, the user or lead reruns Setup.
+Setup is a separate tool, not a step in the OSM loop of Prime then Log.
 
 ## One path
 

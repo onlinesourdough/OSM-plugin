@@ -9,8 +9,7 @@ metadata:
 
 Use Council when the user asks for another agent or when an independent
 perspective or separable contribution would materially improve the result.
-In the OSM loop, Setup establishes the home, Prime and Log carry each task,
-Dreaming tends the home between tasks and Council gives the independent check.
+Council is a separate tool, not a step in the OSM loop of Prime then Log.
 
 - **Review.** Give the reviewer the exact artifact or decision, the question
   and the criteria. Ask for findings with evidence. Review is read-only.

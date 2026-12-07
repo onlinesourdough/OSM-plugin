@@ -107,9 +107,11 @@ and effective permissions. Verify authority before external actions and confirm
 their result at the destination.
 
 The standard package exposes Setup, Prime, Log, Dreaming, Human Writing and
-Council. They form one loop: Setup establishes or repairs the home, Prime and
-Log open and close each piece of work, Dreaming tends the home between tasks,
-and Council gives an independent check when a result needs one. Earlier
+Council. The OSM loop is Prime then Log (Lock), repeated for each task: Prime loads
+relevant context when work starts or resumes, and Log saves what lasts at
+checkpoints and when work ends. Dreaming is a separate periodic cleanup, not a
+step in the loop. Setup (including its interview) and Council are separate
+tools, used to set up or repair the home and to get an independent review. Earlier
 `unslop` and `osm-interview` callers use Human Writing and Setup. Context setup, curation and personal skill maintenance
 have linked procedures. Update older saved calls to a retired entry to use
 the relevant procedure or the project's own workflow. Previous entries remain

@@ -20,11 +20,11 @@ is available at [v0.33.0](https://github.com/onlinesourdough/OSM-plugin/blob/v0.
 | [OSM:setup](../skills/osm-setup/SKILL.md) | Set up or resume OSM and its Notion context home, check and repair a broken install, or interview the user when goals or direction are unclear. |
 | [OSM:council](../skills/osm-council/SKILL.md) | Ask another agent or model for a second opinion, an independent review or bounded help. |
 
-The skills form one loop. Setup establishes or repairs the home. Prime loads
-context when work starts or resumes, and Log saves what lasts at checkpoints
-and when work ends. Dreaming tends the home between tasks. Council gives an
-independent check when a result needs one. A foundation gap found later is
-repaired by running Setup again.
+The OSM loop is Prime then Log (Lock), repeated for each task: Prime loads
+relevant context when work starts or resumes, and Log saves what lasts at
+checkpoints and when work ends. Dreaming is a separate periodic cleanup, not a
+step in the loop. Setup (including its interview) and Council are separate
+tools, used to set up or repair the home and to get an independent review.
 
 Council replaces `osm-orchestrate-workers` in OSM 0.33.0. If you call it
 by identifier in a script or saved prompt, update the caller to `osm-council`
@@ -89,8 +89,10 @@ copying the article.
 
 ## Agent text and author text
 
-Human Writing's unslop pass edits any writing, including the agent's own
-replies, reports and Notion pages. It fetches Lauren Tan's MIT pstack method
+Human Writing's unslop section is only a reference to Lauren Tan's unslop
+skill in pstack; OSM keeps no unslop rules of its own. It applies to any
+writing, including the agent's own replies, reports and Notion pages, and
+fetches the [upstream skill](https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md)
 from `cursor/plugins` main at use time with the host's own tool. No upstream
 rules are bundled or recalled from memory; a failed fetch stops that pass.
 Non-English text uses the language-neutral rules and skips the English word

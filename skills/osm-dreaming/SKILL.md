@@ -12,7 +12,8 @@ keep its explanations and routes useful to people and AI. Verify meaningful
 progress, decisions and source changes; hand authorized curation to
 [Manage Data & Context](../osm-manage-data-context/index.md).
 
-A person or a runner's routine invokes it; it creates no schedule, store or
+It is a periodic cleanup, not a step in the OSM loop of Prime then Log. A
+person or a runner's routine invokes it; it creates no schedule, store or
 service. The invocation owns model, effort and quota
 ([model measurement](../osm/references/model-measurement.md)).
 
@@ -153,6 +154,5 @@ The result is the Memory and Knowledge records written, each with Source and
 Evidence. Send no report and write no run log or meta record in Notion. End with
 a short summary in the runner's history: verified changes, what was inspected,
 what stays pending and why, actionable failures and the coverage line; a chat
-run replies with it. Name foundation or access gaps for Setup and contested
-results for Council. An empty summary means nothing needed attention in what
+run replies with it. An empty summary means nothing needed attention in what
 was checked, not that the home is healthy.

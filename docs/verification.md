@@ -4325,8 +4325,7 @@ creation and native adoption remain separate post-review steps.
 
 Folded `unslop` into Human Writing's `Cut AI tells (unslop)` section and moved
 `osm-interview` under Setup as `references/interview.md`. Prime and Log name
-each other, the OSM loop is stated in Setup, Dreaming, Council, the procedure
-index and the top-level docs, and save locations were clarified. The class A
+each other as the OSM loop, and save locations were clarified. The class A
 rows for the two folded skills stay bound to the released `v0.41.0` edition with
 `folded_into`. `skill_source` is bound to the candidate's skill commit, and the
 guide, `runtime/notion/` and MCP bundle were rebuilt. The OSM MCP tools were
@@ -4355,3 +4354,11 @@ the earlier skill set and change only in Notion first; the class A rows for
 `unslop` and `osm-interview` need retiring at the next release; native trigger
 trials, a live Notion save check and a save-destination assertion test have not
 been run.
+
+Owner correction on the same candidate: the OSM loop is Prime then Log (Lock),
+repeated for each task. Dreaming is a separate periodic cleanup, and Setup and
+Council are separate tools outside the loop; the broader loop and return-edge
+wording from the earlier rounds was removed. Human Writing's unslop section is
+reference-only: it fetches Lauren Tan's pstack skill at use time, credits and
+links it, and the contract test refuses inlined rule lists or a separate
+`skills/unslop` folder.

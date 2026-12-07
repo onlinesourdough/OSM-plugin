@@ -13,12 +13,13 @@ A chat can continue after Log. Repeated checkpoints review only evidence added
 since the last verified checkpoint.
 The lead retains Log in delegated work. Dreaming uses its own run result.
 
-Log closes what Prime (`osm-prime`) opened: Prime loads context at
-the start or resume, Log saves lasting context at each checkpoint and when the
-work ends. Reuse the home Prime or Setup already resolved. If neither ran,
-resolve the `Data and Context:` root through Manage Data & Context, read only
-what the save needs, then write. A direct request to remember something is
-not held just because Prime did not run earlier.
+Log closes what Prime (`osm-prime`) opened; together they are the OSM loop,
+repeated for each task. Prime loads context at the start or resume, Log saves
+lasting context at each checkpoint and when the work ends. Reuse the home Prime
+or Setup already resolved. If neither ran, resolve the `Data and Context:` root
+through Manage Data & Context, read only what the save needs, then write. A
+direct request to remember something is not held just because Prime did not
+run earlier.
 
 Before a checkpoint write, follow [Writing for a person](../osm-manage-data-context/references/human-output.md).
 

@@ -12,11 +12,11 @@ when asked to prime. Start with the request and applicable project instructions.
 A scheduled Dreaming run uses its own entrypoint. A scoped worker uses the
 inputs selected by the lead.
 
-Prime and Log (`osm-log`) are a pair: Prime loads context when work
-starts or resumes, including after a handoff or compaction; Log saves what
-lasts at checkpoints and when work ends. Prime loads rather than checkpoints,
-apart from a verified repair in step 4; Log reuses the resolved home rather
-than priming the task again.
+Prime and Log (`osm-log`) are the OSM loop, repeated for each task: Prime
+loads context when work starts or resumes, including after a handoff or
+compaction; Log saves what lasts at checkpoints and when work ends. Prime loads
+rather than checkpoints, apart from a verified repair in step 4; Log reuses the
+resolved home rather than priming the task again.
 
 1. Resolve the scope before opening a source. A task that can clearly be solved
    within an independent project uses its local instructions and sources only.

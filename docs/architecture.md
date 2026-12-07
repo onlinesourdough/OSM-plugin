@@ -19,10 +19,10 @@ contains no private routes.
 | Human Writing | Write for the reader while preserving the author's voice and facts; cut AI tells with its unslop pass |
 | Council | Ask another agent for a review, second opinion or bounded contribution |
 
-Setup establishes or repairs the home, Prime starts or resumes a configured
-session, Log runs at meaningful checkpoints, when work ends or on request,
-Dreaming tends the home between sessions, and Council gives an independent
-check when a result needs one. A shared writing reference serves authorised Notion pages and their
+The OSM loop is Prime then Log (Lock), repeated for each task: Prime starts or
+resumes a configured session, and Log runs at meaningful checkpoints, when work
+ends or on request. Dreaming is a separate periodic cleanup, not a loop step.
+Setup and Council are separate tools, used when needed. A shared writing reference serves authorised Notion pages and their
 accompanying replies across these methods; it adds no global Log hook.
 Dreaming uses a person or an existing selected daily caller; it
 creates no timer. The other skills are selected when useful. The host and
