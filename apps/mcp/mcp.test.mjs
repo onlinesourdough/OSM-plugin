@@ -20,7 +20,7 @@ test('generated bundle matches deterministic rebuild byte-for-byte', () => {
   const rendered = renderBundleSource(rebuilt);
   const checkedIn = readFileSync(resolve(HERE, 'bundle.generated.mjs'), 'utf8');
   assert.equal(checkedIn, rendered);
-  assert.equal(rebuilt.skill_count, 8);
+  assert.equal(rebuilt.skill_count, 6);
   assert.equal(rebuilt.version, JSON.parse(readFileSync(resolve(REPO_ROOT, 'package.json'), 'utf8')).version);
 });
 
@@ -64,7 +64,7 @@ test('MCP initialize, ping, tools/list, tools/call, resources, and prompts work'
     method: 'tools/call',
     params: { name: 'osm_list_skills', arguments: {} },
   });
-  assert.equal(listedSkills.result.structuredContent.skills.length, 8);
+  assert.equal(listedSkills.result.structuredContent.skills.length, 6);
   assert.equal(listedSkills.result.structuredContent.privacy.auth, 'none');
   assert.equal(listedSkills.result.structuredContent.privacy.logs_user_data, false);
 
@@ -266,7 +266,7 @@ test('local HTTP runner serves live Streamable HTTP requests', async () => {
     });
     assert.equal(res.status, 200);
     const data = await res.json();
-    assert.equal(data.result.structuredContent.skills.length, 8);
+    assert.equal(data.result.structuredContent.skills.length, 6);
   } finally {
     await new Promise((r) => server.close(r));
   }
