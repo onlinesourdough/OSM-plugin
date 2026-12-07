@@ -4320,3 +4320,27 @@ suite (`npm test --prefix apps/notion`, `tests/validate.py --release-tag v0.38.0
 all 16 rehearsal/parity/reader checks, and `docs-publisher/publisher.py reconcile --check --release-tag v0.38.0`):
 all passed locally. GitHub PR CI, live `osm/public-guide-parity` on `main`, tag
 creation and native adoption remain separate post-review steps.
+
+### 7 December: six-skill restructure candidate (`osm-skills-restructure`)
+
+Folded `unslop` into Human Writing's `Cut AI tells (unslop)` section and moved
+`osm-interview` under Setup as `references/interview.md`. Prime and Log name
+each other, the OSM loop is stated in Setup, Dreaming, Council, the procedure
+index and the top-level docs, and save locations were clarified. The class A
+rows for the two folded skills stay bound to the released `v0.41.0` edition with
+`folded_into`. `skill_source` is bound to the candidate's skill commit, and the
+guide, `runtime/notion/` and MCP bundle were rebuilt. The OSM MCP tools were
+not available in the authoring session, so the comparison used the repository
+`skills/` source only.
+
+Local results on Node 26 and Python 3: `build-guide.py`, `npm ci`, `npm run
+build` and `node apps/mcp/build.mjs` left no diff. `npm test --prefix
+apps/notion`, `node --test apps/mcp/mcp.test.mjs`, the 15 Python checks listed
+in AGENTS.md, `node --test docs-publisher/public-browser-read.test.mjs`,
+`publisher.py reconcile --check` (with and without `--base ccddd8f`),
+`tests/validate.py --baseline v0.41.0` and `git diff --check` all passed. This
+is source and fixture proof only: no native discovery, trigger trial, live
+Notion, public-guide parity or release step was run. The Notion-authored guide
+diagram exported in `docs/starter.md` still shows Interview and Unslop nodes,
+and the released public skill pages still list eight skills until the next
+release.
