@@ -2,14 +2,15 @@
 name: osm-dreaming
 description: "Keep the Notion context home useful, readable and current between tasks."
 metadata:
-  version: "1.9.0"
+  version: "1.9.1"
 ---
 
 # OSM:dreaming
 
-Garden the selected context home between tasks: recover missed learning and
-keep its explanations and routes useful to people and AI. Verify meaningful
-progress, decisions and source changes; hand authorized curation to
+Garden the selected context home between tasks, after Setup and each task's
+Prime and Log: recover missed learning and keep its explanations and routes
+useful to people and AI. Verify meaningful progress, decisions and source
+changes; hand authorized curation to
 [Manage Data & Context](../osm-manage-data-context/index.md).
 
 A person or a runner's routine invokes it; it creates no schedule, store or
@@ -136,8 +137,8 @@ access, or send anything.
 
 Manage Data & Context owns writes and readback under its
 [upkeep rules](../osm-manage-data-context/index.md#upkeep) and recorded
-[home write policy](../osm-data-context/references/architecture.md#home-write-policy).
-Use its writing and schema procedures, without a second writer. Method changes
+[home write policy](../osm-data-context/references/architecture.md#home-write-policy),
+without a second writer. Method changes
 and skill reviews go to [Skill Creator](../osm-skill-creator/index.md); a note
 does not become a skill by itself. When neither the mandate nor a recorded policy covers a result, return
 the proposed change.
@@ -153,6 +154,6 @@ verified progress and are noted as they are.
 The result is the Memory and Knowledge records written, each with Source and
 Evidence. Send no report and write no run log or meta record in Notion. End with
 a short summary in the runner's history: verified changes, what was inspected,
-what stays pending and why, actionable failures and the coverage line. An empty
+what stays pending and why, actionable failures and the coverage line; a chat run replies with it. An empty
 summary means nothing needed attention in what was checked, not that the home is
 healthy.
