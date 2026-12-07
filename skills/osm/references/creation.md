@@ -5,7 +5,7 @@ context and place for its material; it need not be software or a Git repository.
 Confirm the outcome and location with the project’s chosen workflow. Native project controls are optional;
 OSM adds no second project registration or automatic new task.
 
-Use [Interview](../../osm-interview/SKILL.md) when requested or when material
+Use Setup's [Interview](../../osm-setup/references/interview.md) when requested or when material
 uncertainty at the start prevents choosing a direction. Reuse accepted answers.
 A small self-contained task needs no project setup.
 

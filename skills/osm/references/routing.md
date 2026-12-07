@@ -12,7 +12,7 @@ Record a material decision and its rationale in the source that owns the work.
 
 ## Methods
 
-- [Interview](../../osm-interview/SKILL.md) develops shared understanding when
+- [Interview](../../osm-setup/references/interview.md), part of Setup, develops shared understanding when
   requested or when material uncertainty at the start prevents choosing a
   direction. Use its activation rules; ordinary execution continues without it.
 - For visual direction and assets, use an installed design method if the host

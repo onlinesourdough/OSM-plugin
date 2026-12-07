@@ -24,8 +24,8 @@ for answers, source/scope, confirmation and gaps. Keep facts at their owner and
 unknowns unknown. Classify learning as [durable, provisional or source-only](../../osm-manage-data-context/index.md#classify-what-comes-in);
 the business snapshot stays provisional until confirmed.
 
-When useful first work needs exploration, use [Interview](../../osm-interview/SKILL.md)
-under its activation rules; its [owner-context guide](../../osm-interview/references/owner-context.md)
+When useful first work needs exploration, use [Interview](interview.md)
+under its activation rules; its [owner-context guide](owner-context.md)
 is only for missing foundation. Reuse answers. Established focus and technical
 setup proceed from known facts.
 
@@ -34,7 +34,7 @@ useful read and guide one authorised native connection step. Declined/unavailabl
 access stays a gap while independent work continues. No vendor/account inventory
 or secrets in chat/context; access grants no write, send or publish authority.
 
-For individual choices, use the [conversation procedure](../../osm-interview/references/conversation.md)
+For individual choices, use the [conversation procedure](conversation.md)
 for tools, fallback and pending input; no broader interview. Reuse answers and
 resolve corrections. A useful result may be understanding.
 

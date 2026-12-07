@@ -12,16 +12,18 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 EXPECTED = {
-    "osm-council", "osm-dreaming", "osm-human-writing", "osm-interview",
-    "osm-log", "osm-prime", "osm-setup", "unslop",
+    "osm-council", "osm-dreaming", "osm-human-writing",
+    "osm-log", "osm-prime", "osm-setup",
 }
 REFERENCES = {"osm", "osm-data-context", "osm-manage-data-context", "osm-skill-creator"}
 RETIRED = {
     "osm-check", "osm-update", "osm-select-model", "osm-context", "osm-maintain-context",
     "content", "diffusion-studio", "osm-build-work", "osm-clarify", "osm-create-project",
     "osm-review-work", "osm-risky-changes", "osm-ship-work", "osm-spec-work",
-    "osm-triage-improvement", "osm-write-code",
+    "osm-triage-improvement", "osm-write-code", "osm-interview", "unslop",
 }
+# Setup owns the interview as a reference procedure, not a skill entry.
+ENTRIES = {"interview": "osm-setup/references/interview.md"}
 # One owner per operation; each caller must link to it.
 OWNERS = {
     "conduct onboarding": ("osm-setup/SKILL.md", ["osm/index.md"]),
@@ -80,17 +82,16 @@ TRIGGER_ROWS = {
     "Start a configured session": "osm-prime/SKILL.md",
     "Save lasting context": "osm-log/SKILL.md",
     "Review recent work": "osm-dreaming/SKILL.md",
-    "Explore direction": "osm-interview/SKILL.md",
+    "Explore direction": "osm-setup/references/interview.md",
     "Get another agent’s review": "osm-council/SKILL.md",
     "Write prose": "osm-human-writing/SKILL.md",
-    "Remove AI tells": "unslop/SKILL.md",
     "Inspect installation": "osm/references/check.md", "Update, roll back": "osm/references/update.md",
     "Model advice": "osm/references/model-advice.md",
 }
 # Calls are checked against the skill's own links for the context chain and Interview.
 CALLS_CHECKED = {"osm-setup": None, "osm-data-context": None, "osm-manage-data-context": None, "osm-skill-creator": None,
-                 "osm-interview": None, "osm-prime": None, "osm-log": None, "osm-dreaming": None}
-DISPLAY = {"osm-interview": r"Interview", "osm-data-context": r"(?<!Manage )Data & Context",
+                 "interview": None, "osm-prime": None, "osm-log": None, "osm-dreaming": None}
+DISPLAY = {"osm-data-context": r"(?<!Manage )Data & Context",
            "osm-manage-data-context": r"Manage Data & Context", "osm-skill-creator": r"Skill Creator",
            "osm-dreaming": r"Dreaming", "osm-log": r"\bLog\b"}
 ACTIVE_DENY = ("AIOS_ROOT", "provider selection", "existing-home", "Use a folder or other link",
@@ -126,7 +127,7 @@ def has_cycle(graph):
 
 
 def entry(name):
-    return name + ("/index.md" if name in REFERENCES else "/SKILL.md")
+    return ENTRIES.get(name) or name + ("/index.md" if name in REFERENCES else "/SKILL.md")
 
 
 def check(root=ROOT):
@@ -338,12 +339,12 @@ def negative_controls():
     rejected(history_exempt_file, "shipped text names")
     rejected(link_back, "curation links back to Setup")
     rejected(dropped_owner_row, "docs/skills.md omits the owner")
-    interview_row = "| Explore direction | [OSM:interview](../skills/osm-interview/SKILL.md) | Active specification method when needed, Log (durable owner facts only) |"
+    interview_row = "| Explore direction | [Setup's Interview](../skills/osm-setup/references/interview.md) | Active specification method when needed, Log (durable owner facts only) |"
     rejected(table_edit(interview_row + "\n", ""), "triggers table has no row for 'Explore direction'")
     rejected(table_edit("| Engineer the Notion home | [Data & Context setup](../skills/osm-data-context/index.md) |",
                         "| Engineer the Notion home | [OSM:manage-data-context](../skills/osm-manage-data-context/index.md) |"),
              "omits the owner of engineer the Notion home")
-    rejected(table_edit("Log (durable owner facts only)", "None"), "Calls for osm-interview omits osm-log")
+    rejected(table_edit("Log (durable owner facts only)", "None"), "Calls for interview omits osm-log")
     rejected(table_edit("| Interview (only if context is missing), Data & Context, Manage Data & Context, Dreaming (optional upkeep), Skill Creator |",
                         "| Interview (only if context is missing), Manage Data & Context, Dreaming (optional upkeep), Skill Creator |"), "Calls for osm-setup omits osm-data-context")
     rejected(table_edit("Dreaming (optional upkeep), ", ""), "Calls for osm-setup omits osm-dreaming")

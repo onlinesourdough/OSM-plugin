@@ -2,7 +2,7 @@
 
 Use during business onboarding or a requested foundation audit, not as a daily
 preload. Inspect the selected sources and reuse accepted answers. The
-[business lenses](../../osm-interview/references/owner-context.md) help find gaps:
+[business lenses](owner-context.md) help find gaps:
 
 | Area | What the agent should be able to find when relevant |
 | --- | --- |
