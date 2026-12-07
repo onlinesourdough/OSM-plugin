@@ -4333,7 +4333,7 @@ guide, `runtime/notion/` and MCP bundle were rebuilt. The OSM MCP tools were
 not available in the authoring session, so the comparison used the repository
 `skills/` source only.
 
-Local results on Node 26 and Python 3: `build-guide.py`, `npm ci`, `npm run
+Local results on Node 22.22.1 and Python 3.14.4: `build-guide.py`, `npm ci`, `npm run
 build` and `node apps/mcp/build.mjs` left no diff. `npm test --prefix
 apps/notion`, `node --test apps/mcp/mcp.test.mjs`, the 15 Python checks listed
 in AGENTS.md, `node --test docs-publisher/public-browser-read.test.mjs`,
