@@ -7,6 +7,9 @@ metadata:
 
 # OSM:setup
 
+Asked to interview or think first, or when unclear goals change the next
+action, use only the [interview](references/interview.md); it installs nothing.
+
 Conduct onboarding from a connected Notion workspace to a verified home and a
 useful first task. Reuse answers; resume at the next gap. Explain the useful
 result before unfamiliar questions; use [Setup](references/setup.md) for the welcome. Use the conversation's
@@ -30,9 +33,8 @@ needs no global instruction edit. Use the [Notion access](references/panel.md) p
 Use the [procedure index](../osm/index.md) for earlier names and package recovery.
 
 Loop: Setup builds or repairs the home, Prime and Log open and close each
-task, Dreaming tends it between tasks and Council checks results; gaps return
-here. Asked to interview or think first, or when unclear goals change the next
-action, use the [interview](references/interview.md); it installs nothing.
+task, Dreaming tends it between tasks and Council checks results. For a
+foundation gap, the user or lead reruns Setup.
 
 ## One path
 
@@ -53,9 +55,7 @@ calls back into Setup:
 2. **Understand the business.** Use the [business coverage check](references/business-context.md)
    for goals, offers, customers, positioning and systems, reusing what the
    workspace already shows. [Interview](references/interview.md) only where
-   material context is missing, with its
-   [owner-context guide](references/owner-context.md); never a
-   fixed questionnaire.
+   material context is missing; never a fixed questionnaire.
 3. **Map sources, artifacts and authority.** The definition is the gateway:
    record each source's purpose, scope, actual account/reader, permitted
    actions, processing environment and retention. Keep operational originals
@@ -118,7 +118,7 @@ depend on an optional guard implementation.
 - Notion is the only supported context home. A legacy folder, vault or
   `AIOS_FORMAT` home is recognized read-only and left untouched; the
   [update procedure](../osm/references/update.md#legacy-file-and-vault-homes)
-  gives the honest incompatibility and migration guidance. Setup offers no
+  has the migration guidance. Setup offers no
   file or vault option.
 - Never interrupt unrelated work or restart established setup. Do not install
   anything or change global settings unless the current task authorizes it. Preserve unrelated instructions, secrets and

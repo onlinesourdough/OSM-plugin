@@ -4344,3 +4344,14 @@ Notion, public-guide parity or release step was run. The Notion-authored guide
 diagram exported in `docs/starter.md` still shows Interview and Unslop nodes,
 and the released public skill pages still list eight skills until the next
 release.
+
+Council review fixes on the same candidate: the MCP instructions and
+`osm_list_skills` description now take their skill count from the bundle,
+with a regression test, and `osm_get_skill` points `unslop` and
+`osm-interview` to their new owners. Pre-release open items, not in this
+candidate: the Notion-authored architecture diagram (`docs/starter.md`,
+`assets/diagrams/osm-architecture.html`) and the releases original still show
+the earlier skill set and change only in Notion first; the class A rows for
+`unslop` and `osm-interview` need retiring at the next release; native trigger
+trials, a live Notion save check and a save-destination assertion test have not
+been run.

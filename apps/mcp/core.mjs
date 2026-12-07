@@ -23,12 +23,18 @@ export const PRIVACY_POLICY = Object.freeze({
 
 export const SERVER_INSTRUCTIONS =
   'Public, read-only, login-free MCP server for The Onlinesourdough Method (OSM). ' +
-  'Call osm_list_skills to see all 8 discoverable OSM skills (tiny summary) before loading a full body with osm_get_skill. ' +
+  `Call osm_list_skills to see all ${OSM_BUNDLE.skill_count} discoverable OSM skills (tiny summary) before loading a full body with osm_get_skill. ` +
   'Call osm_get_setup_guide when setting up or resuming an AI Operating Model in Notion. ' +
   'Call osm_get_reference to read one specific supporting reference or docs/osm.md. ' +
   'On hosts without local OSM skill files, this server is where the short OSM host instructions resolve: when they say "Use OSM Prime" or "run OSM Log" (or name another OSM skill), load that skill with osm_get_skill (for example osm-prime or osm-log) and follow it against the Data and Context URL in those instructions. ' +
   'If no such instructions exist yet, offer OSM Setup (osm_get_setup_guide): it creates the AI Operating Model home and returns the six-line bridge to paste into the host\'s persistent agent instructions, or its standing memory if it has none. ' +
   'This server never authenticates, never stores or logs user data, and never accesses Notion — use your official Notion connector for workspace access.';
+
+// Former skill entries folded into a remaining skill after 0.41.0.
+const FOLDED_SKILLS = Object.freeze({
+  unslop: 'osm-human-writing (its "Cut AI tells (unslop)" section)',
+  'osm-interview': 'osm-setup (references/interview.md)',
+});
 
 const TOOL_DEFINITIONS = [
   {
@@ -55,7 +61,7 @@ const TOOL_DEFINITIONS = [
   {
     name: 'osm_list_skills',
     description:
-      'List all 8 discoverable OSM skills (name, short description, version, sha256) and 4 supporting reference folders without loading full skill bodies.',
+      `List all ${OSM_BUNDLE.skill_count} discoverable OSM skills (name, short description, version, sha256) and 4 supporting reference folders without loading full skill bodies.`,
     inputSchema: {
       type: 'object',
       additionalProperties: false,
@@ -247,8 +253,10 @@ function executeTool(name, args = {}, bundle = OSM_BUNDLE) {
       }
       const skill = bundle.skills.find((entry) => entry.name === skillName);
       if (!skill) {
+        const folded = FOLDED_SKILLS[skillName];
         return toolText(
-          `Unknown OSM skill "${skillName}". Valid skills: ${bundle.skills.map((s) => s.name).join(', ')}`,
+          (folded ? `"${skillName}" is now part of ${folded}. ` : `Unknown OSM skill "${skillName}". `) +
+            `Valid skills: ${bundle.skills.map((s) => s.name).join(', ')}`,
           undefined,
           true,
         );

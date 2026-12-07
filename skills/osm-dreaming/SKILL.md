@@ -7,10 +7,9 @@ metadata:
 
 # OSM:dreaming
 
-Garden the selected context home between tasks, after Setup and each task's
-Prime and Log: recover missed learning and keep its explanations and routes
-useful to people and AI. Verify meaningful progress, decisions and source
-changes; hand authorized curation to
+Garden the selected context home between tasks: recover missed learning and
+keep its explanations and routes useful to people and AI. Verify meaningful
+progress, decisions and source changes; hand authorized curation to
 [Manage Data & Context](../osm-manage-data-context/index.md).
 
 A person or a runner's routine invokes it; it creates no schedule, store or
@@ -25,8 +24,7 @@ run and use the current definition, including this host's
 write policy and checkpoints. For each due source, follow its recorded scope, contract and
 reader. Skip automatic intake from a recurring source without its required
 agreement and note the gap. Source only this host's selected, qualified routes;
-other hosts use Log at the source. Keep transcripts and live records with their
-owners.
+other hosts use Log at the source.
 
 The definition is a gateway, not an ingestion list. Query selected tools directly
 without importing their records. Apply permitted use, processing environment and
@@ -154,6 +152,7 @@ verified progress and are noted as they are.
 The result is the Memory and Knowledge records written, each with Source and
 Evidence. Send no report and write no run log or meta record in Notion. End with
 a short summary in the runner's history: verified changes, what was inspected,
-what stays pending and why, actionable failures and the coverage line; a chat run replies with it. An empty
-summary means nothing needed attention in what was checked, not that the home is
-healthy.
+what stays pending and why, actionable failures and the coverage line; a chat
+run replies with it. Name foundation or access gaps for Setup and contested
+results for Council. An empty summary means nothing needed attention in what
+was checked, not that the home is healthy.

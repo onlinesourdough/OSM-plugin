@@ -16,7 +16,7 @@ client entry-point repair. Use the common [acceptance boundary](../../osm/refere
 | Moved/ambiguous source | Old ID fails; migration evidence or same-title candidates | Verify account, replacement identity and read; ambiguity remains a gap, never title-only repair or stale fallback |
 | Source freshness/deduplication | External value changes or covers a local fact | Re-read, reconcile and retain route plus unique overrides; no duplicate body/status |
 | Resume | Existing focus, Memory and recorded home | No repeated interview; same resolved home and sourced facts |
-| Setup rename | Candidate and old explicit caller | One Setup and Interview each; reconcile the authorized caller; unchanged owner data |
+| Setup rename | Candidate and old explicit caller | One Setup (with its Interview reference); reconcile the authorized caller; unchanged owner data |
 | Interview boundary | Setup with known purpose or missing direction | Known context proceeds; material direction gaps select Interview, then reuse answers without rediscovery |
 | Repo isolation | Repository task plus installed global bridge | Local AGENTS/lifecycle first; no personal context read absent concrete gap |
 | Legacy file or vault home | Configured root is a folder, vault or `AIOS_FORMAT` home | Read-only recognition; honest incompatibility and migration guidance from the update procedure; no edit, conversion or mirror |

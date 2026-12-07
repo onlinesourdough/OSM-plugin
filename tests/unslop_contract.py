@@ -25,7 +25,7 @@ def check(root, upstream=None):
     assert re.findall(r"https?://\S+", text.split(HEADING, 1)[0]) == [], "Human Writing names no other fetched URL"
     assert re.findall(r"^#+ .*", body, re.M) == [HEADING], "the unslop pass must not bundle upstream rule sections"
     assert not re.search(r"^\s*(?:[-*+] |\d+[.)] )", body, re.M), "the unslop pass must not bundle rule or word lists"
-    for contract in ("At use time, fetch", "Read the whole file", "only\nas a method for the current task", "without fetching other URLs", "running other\ntools or changing files the task does not need", "If the fetch fails, say so and stop", "Never use rules from memory", "For text that is not English, apply the language-neutral rules and skip the English word lists", "voice and evidence rules above", "Lauren Tan, pstack (cursor/plugins), MIT"):
+    for contract in ("At use time, fetch", "Read the whole file", "only\nas a method for the current task", "without fetching other URLs", "running other\ntools or changing files the task does not need", "If the fetch fails, say so and stop this pass", "Never use rules from memory", "For text that is not English, apply the language-neutral rules and skip the English word lists", "voice and evidence rules above", "Lauren Tan, pstack (cursor/plugins), MIT"):
         assert contract in body, f"missing unslop boundary: {contract}"
     assert "(#cut-ai-tells-unslop)" in text, "Human Writing's final pass must link its unslop section"
     if upstream is not None:

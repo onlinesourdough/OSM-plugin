@@ -7,7 +7,8 @@ If a source is unavailable, report the gap and continue independent work.
 The OSM loop: Setup establishes or repairs the home, Prime loads context when
 work starts or resumes, Log saves what lasts at checkpoints and when work ends,
 Dreaming tends the home between tasks, and Council gives an independent check
-when a result needs one.
+when a result needs one. Foundation or access gaps go back to Setup, which the
+user or lead reruns; results that need an independent review go to Council.
 
 - Onboard or resume: [Setup](../osm-setup/SKILL.md).
 - Engineer the home: [Data & Context](../osm-data-context/index.md).

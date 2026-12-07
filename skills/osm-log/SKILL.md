@@ -15,8 +15,10 @@ The lead retains Log in delegated work. Dreaming uses its own run result.
 
 Log closes what Prime (`osm-prime`) opened: Prime loads context at
 the start or resume, Log saves lasting context at each checkpoint and when the
-work ends. Log works from the verified home and destinations Prime or Setup
-already resolved.
+work ends. Reuse the home Prime or Setup already resolved. If neither ran,
+resolve the `Data and Context:` root through Manage Data & Context, read only
+what the save needs, then write. A direct request to remember something is
+not held just because Prime did not run earlier.
 
 Before a checkpoint write, follow [Writing for a person](../osm-manage-data-context/references/human-output.md).
 

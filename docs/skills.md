@@ -6,9 +6,9 @@ as `OSM:setup`. Each entry carries an independent `metadata.version`.
 Repository development methods live separately. [Version maintenance](skill-versioning.md)
 
 The standard package exposes six skill entries. Context setup, curation and
-personal skill maintenance are linked procedures. The next release folds `unslop`
-into Human Writing and Interview into Setup; both behaviours stay reachable
-through those skills. The previous 20-skill package
+personal skill maintenance are linked procedures. `unslop` is folded into
+Human Writing and Interview into Setup; both behaviours stay reachable through
+those skills. The previous 20-skill package
 is available at [v0.33.0](https://github.com/onlinesourdough/OSM-plugin/blob/v0.33.0/docs/skills.md).
 
 | Skill | Responsibility |
@@ -84,7 +84,7 @@ At the close of an interview, once the goal is clear, Setup's Interview asks one
 ambition question before its summary: expert depth, the wider purpose and next
 outcome, or a useful approach from another field. It selects one angle, accepts
 a decline or an answer that changes nothing, and continues. An explicit stop
-or skip still ends the interview. The skill links its inspiration without
+or skip still ends the interview. The procedure links its inspiration without
 copying the article.
 
 ## Agent text and author text

@@ -21,7 +21,7 @@
 | Content methods | The separate OSM Content library; its five templates remain optional examples |
 | Paper design copy | The separate OpenPaperDesign package and its artifact-specific method |
 
-OSM distributes seven discoverable skills. Context architecture, curation, personal
+OSM distributes six discoverable skills. Context architecture, curation, personal
 skill maintenance and package guidance are supporting references, not extra
 user-invoked skills. They are still source that must be maintained and reviewed.
 
