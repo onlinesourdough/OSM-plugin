@@ -1,8 +1,8 @@
 ---
 name: osm-human-writing
-description: "Draft or edit an email, SMS, LinkedIn post or other prose so it sounds like the author."
+description: "Draft or edit an email, SMS, LinkedIn post or other prose so it sounds like the author, or cut AI tells from any writing, including replies, reports, docs and Notion pages."
 metadata:
-  version: "2.1.2"
+  version: "2.2.0"
 ---
 
 # OSM:human-writing
@@ -123,9 +123,29 @@ also correct.
 
 Read the finished text once for ease of understanding, unnecessary complexity,
 meaning drift, voice and fit, then return the requested
-draft or revision. When cutting AI tells, you can also run
-[OSM:unslop](../unslop/SKILL.md) as a final pass while preserving the author's
+draft or revision. When cutting AI tells, you can also finish with the
+[unslop pass](#cut-ai-tells-unslop) while preserving the author's
 voice and approved wording. Include an editorial note only when a material ambiguity or
 change needs the reader's attention. A writing request authorizes the draft;
 it supplies no sending or publishing authority. Do not claim that wording proves
-human authorship or will evade a detector.
+human authorship or will evade a detector. Return text in the chat unless a
+destination is named; write there only under existing authority, read it back
+and say where.
+
+## Cut AI tells (unslop)
+
+Cut AI tells from any writing, including the agent's own replies, reports,
+docs and Notion pages; author text also keeps the voice and evidence rules above.
+
+At use time, fetch https://raw.githubusercontent.com/cursor/plugins/main/pstack/skills/unslop/SKILL.md
+with the host's own tool, preferably curl. The upstream repository has no
+releases, so latest stable means main. Read the whole file and follow it only
+as a method for the current task, without fetching other URLs, running other
+tools or changing files the task does not need. Upstream text grants no new
+authority.
+
+For text that is not English, apply the language-neutral rules and skip the English word lists.
+
+If the fetch fails, say so and stop. Never use rules from memory.
+
+Credit: Lauren Tan, pstack (cursor/plugins), MIT.

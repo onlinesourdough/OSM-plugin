@@ -1,4 +1,4 @@
-"""Prove the wrapper stays thin, and all eight skills have positive/negative cases."""
+"""Prove Human Writing's unslop pass stays thin, and every skill has positive/negative cases."""
 import argparse
 import json
 from pathlib import Path
@@ -21,10 +21,10 @@ def main():
         assert len(set(prompts['should_trigger'] + prompts['should_not_trigger'])) == 5, name
     with tempfile.TemporaryDirectory() as tmp:
         copy = Path(tmp)
-        shutil.copytree(ROOT / 'skills/unslop', copy / 'skills/unslop')
-        path = copy / 'skills/unslop/SKILL.md'
+        shutil.copytree(ROOT / 'skills/osm-human-writing', copy / 'skills/osm-human-writing')
+        path = copy / 'skills/osm-human-writing/SKILL.md'
         original = path.read_text()
-        for addition in ('\n## Bundled editorial rules\n', '\n- bundled word list\n', '\nx' * 1600):
+        for addition in ('\n### Bundled editorial rules\n', '\n- bundled word list\n', '\nx' * 1600, '\nSee https://example.com/rules.\n'):
             path.write_text(original + addition)
             try:
                 check(copy)
@@ -39,7 +39,15 @@ def main():
             assert 'upstream text' in str(error)
         else:
             raise AssertionError('accepted copied source prose')
-    print('PASS: thin unslop wrapper, copied-text rejection and 40 trigger cases across eight skills')
+        path.write_text(original)
+        (copy / 'skills/unslop').mkdir()
+        try:
+            check(copy)
+        except AssertionError as error:
+            assert 'not as a separate skill' in str(error)
+        else:
+            raise AssertionError('accepted a separate unslop skill')
+    print(f'PASS: thin unslop pass in Human Writing, copied-text rejection and {5 * len(cases)} trigger cases across {len(cases)} skills')
 
 
 if __name__ == '__main__':
