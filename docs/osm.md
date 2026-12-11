@@ -41,7 +41,7 @@ handback follow the destination's useful format. Short notes stay short; long
 guides and the author's outward prose keep their purpose. [Dreaming](../skills/osm-dreaming/SKILL.md)
 reads the current definition, checks recent work and due sources, and can
 correct proven context errors. It uses the host's scheduler or routines, if
-available, for a daily run.
+available, for a weekly run by default.
 [Manage Data & Context](../skills/osm-manage-data-context/index.md) owns
 retrieval and verified curation for all three. The shared
 [host instruction template](../skills/osm-data-context/assets/bridge.md)

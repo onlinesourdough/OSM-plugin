@@ -2,7 +2,7 @@
 name: osm-setup
 description: "Set up or resume OSM and its Notion context home, repair a broken install, or interview the user when goals are unclear or they want to think it through first."
 metadata:
-  version: "4.2.0"
+  version: "4.2.1"
 ---
 
 # OSM:setup
@@ -90,7 +90,8 @@ calls back into Setup:
    across recent work. Scheduling through the host needs an explicit request
    and exact authority. Record only readable history/source routes; unavailable
    or unqualified routes stay explicit gaps. For recurring upkeep, create one
-   daily Dreaming routine in the runner whose prompt carries Dreaming's
+   weekly Dreaming routine in the runner, by default once as the owner's week
+   ends (for example Saturday afternoon in their time zone), whose prompt carries Dreaming's
    [run rules](../osm-dreaming/SKILL.md#run-rules) and no-report return. The
    definition records only its
    [setup block](../osm-dreaming/references/coverage.md#host-setup) and that
