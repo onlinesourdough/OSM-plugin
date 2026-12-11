@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — Claude MCP compatibility
+
+- The OSM MCP server no longer returns `structuredContent` for `osm_get_skill`, `osm_get_reference` and `osm_get_setup_guide`. Claude Code, Claude Desktop and Claude.ai show `structuredContent` instead of the text when both exist, so Claude saw only metadata (name, version, sha256) and never the skill body. These tools now return the document as text only, with version, path and sha256 in the text header. `osm_list_skills` and `osm_version` keep `structuredContent` because it is identical to their JSON text. No tool declares an `outputSchema`.
+- The server negotiates protocol `2025-11-25` (older versions still supported), accepts JSON-RPC responses from clients with `202`, and allows `Mcp-Session-Id` and `Last-Event-ID` in CORS.
+
 ## 0.41.0
 
 - Dreaming gains an `Every run` floor of five steps in order, within the budget: carry-forward items, records flagged Needs review and due records first; a query of every covered database, the sessions and the selected sources since the last verified progress (with no recorded progress, changed and due records, with the gap noted), since one search is not coverage; the page content of each changed, flagged, due or stale-owner record opened, since a title is never an inspection, with records not opened left pending for the next run; authorized repairs applied and read back; and the Return summary naming each failed tool call. Lines the floor and `coverage.md` already cover are cut to keep the body under 8192 bytes (`osm-dreaming` `1.9.0`).

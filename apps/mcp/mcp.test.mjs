@@ -85,7 +85,8 @@ test('MCP initialize, ping, tools/list, tools/call, resources, and prompts work'
     method: 'tools/call',
     params: { name: 'osm_get_skill', arguments: { name: 'osm-prime' } },
   });
-  assert.equal(prime.result.structuredContent.name, 'osm-prime');
+  assert.equal(prime.result.structuredContent, undefined);
+  assert.match(prime.result.content[0].text, new RegExp(`^<!-- OSM ${OSM_BUNDLE.version} \\| osm-prime `));
   assert.match(prime.result.content[0].text, /# OSM:prime/);
 
   const ref = handleJsonRpcMessage({
@@ -94,7 +95,8 @@ test('MCP initialize, ping, tools/list, tools/call, resources, and prompts work'
     method: 'tools/call',
     params: { name: 'osm_get_reference', arguments: { path: 'docs/osm.md' } },
   });
-  assert.equal(ref.result.structuredContent.path, 'docs/osm.md');
+  assert.equal(ref.result.structuredContent, undefined);
+  assert.match(ref.result.content[0].text, /<!-- OSM [^|]+\| docs\/osm\.md \| sha256:[0-9a-f]{64} -->/);
   assert.match(ref.result.content[0].text, new RegExp(`OSM version: ${OSM_BUNDLE.version}`));
 
   const version = handleJsonRpcMessage({
@@ -270,4 +272,51 @@ test('local HTTP runner serves live Streamable HTTP requests', async () => {
   } finally {
     await new Promise((r) => server.close(r));
   }
+});
+
+test('Claude clients: structuredContent never hides or replaces the text a tool returns', () => {
+  const call = (name, args = {}) =>
+    handleJsonRpcMessage({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } }).result;
+
+  // Claude Code, Claude Desktop and Claude.ai show structuredContent instead of content[0].text when
+  // both exist. Document tools must therefore return text only, with the full body in the text.
+  for (const skill of OSM_BUNDLE.skills) {
+    const result = call('osm_get_skill', { name: skill.name });
+    assert.equal(result.structuredContent, undefined, `${skill.name}: no structuredContent`);
+    assert.ok(result.content[0].text.includes(OSM_BUNDLE.files[skill.path].content.trimEnd()));
+    assert.ok(result.content[0].text.includes(skill.sha256), 'metadata stays in the text header');
+  }
+  assert.equal(call('osm_get_setup_guide').structuredContent, undefined);
+  assert.equal(call('osm_get_reference', { path: 'docs/osm.md' }).structuredContent, undefined);
+
+  // JSON tools may carry structuredContent only when it is the exact same data as the text.
+  for (const name of ['osm_list_skills', 'osm_version']) {
+    const result = call(name);
+    assert.deepEqual(result.structuredContent, JSON.parse(result.content[0].text));
+  }
+
+  // No tool declares an outputSchema, so no client can demand or validate one.
+  const tools = handleJsonRpcMessage({ jsonrpc: '2.0', id: 2, method: 'tools/list' }).result.tools;
+  for (const tool of tools) assert.equal(tool.outputSchema, undefined);
+});
+
+test('Claude clients: protocol 2025-11-25 is negotiated and client responses are accepted', async () => {
+  for (const version of ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05']) {
+    const init = handleJsonRpcMessage({
+      jsonrpc: '2.0',
+      id: 1,
+      method: 'initialize',
+      params: { protocolVersion: version, capabilities: {}, clientInfo: { name: 'claude-code', version: '2' } },
+    });
+    assert.equal(init.result.protocolVersion, version);
+  }
+  // A client may POST a JSON-RPC response; the server answers 202 with no body.
+  const res = await handleHttpRequest(
+    new Request('https://mcp.example/mcp', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ jsonrpc: '2.0', id: 'ping-1', result: {} }),
+    }),
+  );
+  assert.equal(res.status, 202);
 });
