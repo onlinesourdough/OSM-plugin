@@ -3,6 +3,8 @@
 ## Unreleased
 
 - Notion writers reuse an existing section or database unless the owner asks for a page. The shared reference adds a five-line opening, a 400-word budget, protection for owner edits and Superseded originals, and a check before and after writing.
+- The OSM MCP server no longer returns `structuredContent` for `osm_get_skill`, `osm_get_reference` and `osm_get_setup_guide`. Claude Code, Claude Desktop and Claude.ai show `structuredContent` instead of the text when both exist, so Claude saw only metadata (name, version, sha256) and never the skill body. These tools now return the document as text only, with version, path and sha256 in the text header. `osm_list_skills` and `osm_version` keep `structuredContent` because it is identical to their JSON text. No tool declares an `outputSchema`.
+- The server negotiates protocol `2025-11-25` (older versions still supported), accepts JSON-RPC responses from clients with `202`, and allows `Mcp-Session-Id` and `Last-Event-ID` in CORS.
 
 ## 0.41.0
 
