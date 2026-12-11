@@ -10,7 +10,7 @@
 
 import { OSM_BUNDLE } from './bundle.generated.mjs';
 
-export const SUPPORTED_PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
+export const SUPPORTED_PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 
 export const PRIVACY_POLICY = Object.freeze({
   auth: 'none',
@@ -140,6 +140,15 @@ function jsonRpcError(id, code, message, data) {
   return { jsonrpc: '2.0', id: id ?? null, error };
 }
 
+/**
+ * Build a tool result.
+ *
+ * Claude clients (Claude Code, Claude Desktop, Claude.ai connectors) show structuredContent
+ * INSTEAD of content[0].text when both are present. So structuredContent may only be set when it
+ * carries exactly the same information as the text (the JSON tools). Tools whose text is a
+ * document (SKILL.md, references, the setup guide) return text only; their metadata is in the
+ * text header. No outputSchema is declared, so no client can require or validate one.
+ */
 function toolText(text, structuredContent, isError = false) {
   const payload = {
     content: [{ type: 'text', text }],
@@ -199,16 +208,9 @@ function executeTool(name, args = {}, bundle = OSM_BUNDLE) {
         );
       }
 
-      return toolText(sections.join('\n'), {
-        package_version: bundle.version,
-        release_tag: bundle.release_tag,
-        release_url: bundle.release_url,
-        skill_name: 'osm-setup',
-        skill_version: skill.version,
-        sha256: setupFile.sha256,
-        references: skill.references,
-        bridge_path: includeBridge ? 'skills/osm-data-context/assets/bridge.md' : null,
-      });
+      // Body tool: the text IS the result (version, release and sha256 are in its header lines).
+      // No structuredContent, so Claude clients that prefer it cannot hide the body.
+      return toolText(sections.join('\n'));
     }
 
     case 'osm_list_skills': {
@@ -263,14 +265,7 @@ function executeTool(name, args = {}, bundle = OSM_BUNDLE) {
         file.content.trimEnd(),
       ].join('\n');
 
-      return toolText(header, {
-        package_version: bundle.version,
-        name: skill.name,
-        version: skill.version,
-        path: skill.path,
-        sha256: skill.sha256,
-        references: skill.references,
-      });
+      return toolText(header);
     }
 
     case 'osm_get_reference': {
@@ -298,12 +293,7 @@ function executeTool(name, args = {}, bundle = OSM_BUNDLE) {
         file.content.trimEnd(),
       ].join('\n');
 
-      return toolText(text, {
-        package_version: bundle.version,
-        path: requestedPath,
-        sha256: file.sha256,
-        bytes: file.bytes,
-      });
+      return toolText(text);
     }
 
     case 'osm_version': {
@@ -391,6 +381,17 @@ function readResource(uri, bundle = OSM_BUNDLE) {
 export function handleJsonRpcMessage(message, bundle = OSM_BUNDLE) {
   if (!message || typeof message !== 'object' || Array.isArray(message)) {
     return jsonRpcError(null, -32600, 'Invalid Request');
+  }
+  // A client may POST a JSON-RPC response (result or error) to a server request or ping. This
+  // server never sends requests, so accept and ignore it (the HTTP layer answers 202).
+  if (
+    message.jsonrpc === '2.0' &&
+    message.method === undefined &&
+    message.id !== undefined &&
+    (Object.prototype.hasOwnProperty.call(message, 'result') ||
+      Object.prototype.hasOwnProperty.call(message, 'error'))
+  ) {
+    return null;
   }
   if (message.jsonrpc !== '2.0' || typeof message.method !== 'string') {
     return jsonRpcError(message.id ?? null, -32600, 'Invalid JSON-RPC 2.0 request');
@@ -502,7 +503,8 @@ export function handleJsonRpcMessage(message, bundle = OSM_BUNDLE) {
 const CORS_HEADERS = {
   'access-control-allow-origin': '*',
   'access-control-allow-methods': 'GET, POST, OPTIONS',
-  'access-control-allow-headers': 'Content-Type, Accept, MCP-Protocol-Version',
+  'access-control-allow-headers': 'Content-Type, Accept, MCP-Protocol-Version, Mcp-Session-Id, Last-Event-ID',
+  'access-control-expose-headers': 'Mcp-Session-Id, MCP-Protocol-Version',
   'cache-control': 'no-store',
   'x-content-type-options': 'nosniff',
 };
