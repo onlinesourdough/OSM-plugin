@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 import { buildBundle, renderBundleSource } from './build.mjs';
 import { OSM_BUNDLE } from './bundle.generated.mjs';
-import { handleHttpRequest, handleJsonRpcMessage } from './core.mjs';
+import { SERVER_INSTRUCTIONS, handleHttpRequest, handleJsonRpcMessage } from './core.mjs';
 import { startHttpServer } from './http.mjs';
 import worker from './worker.mjs';
 
@@ -20,8 +20,25 @@ test('generated bundle matches deterministic rebuild byte-for-byte', () => {
   const rendered = renderBundleSource(rebuilt);
   const checkedIn = readFileSync(resolve(HERE, 'bundle.generated.mjs'), 'utf8');
   assert.equal(checkedIn, rendered);
-  assert.equal(rebuilt.skill_count, 8);
+  assert.equal(rebuilt.skill_count, 6);
   assert.equal(rebuilt.version, JSON.parse(readFileSync(resolve(REPO_ROOT, 'package.json'), 'utf8')).version);
+});
+
+test('stated skill counts match the bundle, and folded names point to their owner', () => {
+  const count = OSM_BUNDLE.skill_count;
+  assert.equal(OSM_BUNDLE.skills.length, count);
+  const counts = (text) => [...text.matchAll(/all (\d+) discoverable/g)].map((m) => Number(m[1]));
+  assert.deepEqual(counts(SERVER_INSTRUCTIONS), [count]);
+  const tools = handleJsonRpcMessage({ jsonrpc: '2.0', id: 1, method: 'tools/list' }).result.tools;
+  const description = tools.find((tool) => tool.name === 'osm_list_skills').description;
+  assert.deepEqual(counts(description), [count]);
+  for (const [name, owner] of [['unslop', 'osm-human-writing'], ['osm-interview', 'osm-setup']]) {
+    const reply = handleJsonRpcMessage({
+      jsonrpc: '2.0', id: 2, method: 'tools/call', params: { name: 'osm_get_skill', arguments: { name } },
+    });
+    assert.equal(reply.result.isError, true);
+    assert.match(reply.result.content[0].text, new RegExp(`is now part of ${owner}`));
+  }
 });
 
 test('every bundled file matches disk bytes and SHA-256', () => {
@@ -64,7 +81,7 @@ test('MCP initialize, ping, tools/list, tools/call, resources, and prompts work'
     method: 'tools/call',
     params: { name: 'osm_list_skills', arguments: {} },
   });
-  assert.equal(listedSkills.result.structuredContent.skills.length, 8);
+  assert.equal(listedSkills.result.structuredContent.skills.length, 6);
   assert.equal(listedSkills.result.structuredContent.privacy.auth, 'none');
   assert.equal(listedSkills.result.structuredContent.privacy.logs_user_data, false);
 
@@ -268,7 +285,7 @@ test('local HTTP runner serves live Streamable HTTP requests', async () => {
     });
     assert.equal(res.status, 200);
     const data = await res.json();
-    assert.equal(data.result.structuredContent.skills.length, 8);
+    assert.equal(data.result.structuredContent.skills.length, 6);
   } finally {
     await new Promise((r) => server.close(r));
   }

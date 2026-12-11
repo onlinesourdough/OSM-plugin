@@ -2,13 +2,14 @@
 name: osm-council
 description: "Ask another agent or model for a second opinion, an independent review or bounded help."
 metadata:
-  version: "3.1.3"
+  version: "3.1.4"
 ---
 
 # OSM:council
 
 Use Council when the user asks for another agent or when an independent
 perspective or separable contribution would materially improve the result.
+Council is a separate tool, not a step in the OSM loop of Prime then Log.
 
 - **Review.** Give the reviewer the exact artifact or decision, the question
   and the criteria. Ask for findings with evidence. Review is read-only.
@@ -51,7 +52,11 @@ keep the work local.
   unresolved gaps.
 
 Check findings against the artifact, test any changes and report unresolved
-gaps that block the result. The lead owns the result, decisions, Prime and Log. Delegation
+gaps that block the result. The lead owns the result, decisions, Prime and Log.
+Record the accepted outcome where the task's work lives, such as the reviewed
+artifact, its issue or the handback. A durable owner decision or correction
+from the review is saved by the lead's Log; raw worker output is not owner
+memory. Delegation
 grants no new account, project, issue, publication or sidebar-task authority.
 If a writer is interrupted, [verify state and effects before retrying](../osm/references/recovery.md).
 Codex's `create_thread` requires an explicit request for a new user-owned chat.

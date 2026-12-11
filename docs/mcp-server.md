@@ -26,7 +26,7 @@ Because MCP-only apps do not install local `SKILL.md` files, they still need a l
 
 The agent-side version of these steps is the MCP-only section of [`adapter-other.md`](../skills/osm-setup/references/adapter-other.md).
 
-That way the agent loads OSM Prime, Setup, Log, Dreaming, Human Writing, Unslop, Interview or Council on demand from OSM MCP and reads/updates your private context through your own official Notion connection.
+That way the agent loads OSM Prime, Setup, Log, Dreaming, Human Writing or Council on demand from OSM MCP and reads/updates your private context through your own official Notion connection.
 
 ## Privacy and trust boundary
 

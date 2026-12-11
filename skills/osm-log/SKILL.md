@@ -2,7 +2,7 @@
 name: osm-log
 description: "Checkpoint or save meaningful context when needed or work ends"
 metadata:
-  version: "1.3.3"
+  version: "1.4.0"
 ---
 
 # OSM:log
@@ -12,6 +12,14 @@ user asks in ordinary language to save a decision, correction or other learning.
 A chat can continue after Log. Repeated checkpoints review only evidence added
 since the last verified checkpoint.
 The lead retains Log in delegated work. Dreaming uses its own run result.
+
+Log closes what Prime (`osm-prime`) opened; together they are the OSM loop,
+repeated for each task. Prime loads context at the start or resume, Log saves
+lasting context at each checkpoint and when the work ends. Reuse the home Prime
+or Setup already resolved. If neither ran, resolve the `Data and Context:` root
+through Manage Data & Context, read only what the save needs, then write. A
+direct request to remember something is not held just because Prime did not
+run earlier.
 
 Before a checkpoint write, follow [Writing for a person](../osm-manage-data-context/references/human-output.md).
 
@@ -39,5 +47,10 @@ Before a checkpoint write, follow [Writing for a person](../osm-manage-data-cont
    [repair rules](../osm-manage-data-context/references/activity.md#repair-in-the-current-session)
    to verify the correction and leave a short note for Dreaming.
 
-If anything lasting was saved or held, name it and its destination briefly
-with the result. Leave an ordinary no-change checkpoint quiet.
+Saved context goes to its owning store in the verified home, following the
+architecture's [storage roles](../osm-data-context/references/architecture.md#areas-and-storage-roles):
+decisions, reasons and corrections to Memory, a useful business topic or result
+to Knowledge, a route or authority change to the definition, and a method change
+to Skills through Skill Creator. Nothing goes
+to a log page or run list. If anything lasting was saved or held,
+name it and its destination briefly with the result. Leave an ordinary no-change checkpoint quiet.

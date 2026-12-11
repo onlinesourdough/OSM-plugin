@@ -178,6 +178,7 @@
       "adoption_state": "adopted",
       "notion": "40d6d2e17f5681349ac5c2c48acbf6ed",
       "row_key": "osm:osm-interview",
+      "folded_into": "osm.released.skill.osm-setup",
       "handoff": {
         "native": {
           "files": "50b16b2242717180d1152bdf2b76d3ceeb5d53d360b97220e930ac4561cfbaaf",
@@ -302,6 +303,7 @@
       "adoption_state": "adopted",
       "notion": "4226d2e17f568196a197f5c5618b51f4",
       "row_key": "osm:unslop",
+      "folded_into": "osm.released.skill.osm-human-writing",
       "handoff": {
         "native": {
           "files": "91afeaaedbe975a62778351850ee64680075cc541febc797059be787903ccd04",
@@ -714,9 +716,6 @@
   ],
   "folders_note": "Every method content folder names the public guide page that explains it; every technical folder states its own role. skills/ and docs/ are mapped one level down, every other top-level folder as one unit. reconcile --check fails on a folder with no entry.",
   "folders": {
-    "skills/unslop/": {
-      "page": "osm.released.skill.unslop"
-    },
     "skills/osm/": {
       "page": "notion.guide.work"
     },
@@ -725,9 +724,6 @@
     },
     "skills/osm-human-writing/": {
       "page": "osm.released.skill.osm-human-writing"
-    },
-    "skills/osm-interview/": {
-      "page": "osm.released.skill.osm-interview"
     },
     "skills/osm-setup/": {
       "page": "osm.released.skill.osm-setup"
@@ -802,11 +798,11 @@
   "renames": {
     "osm.released.skill.osm-orchestrate-workers": "osm.released.skill.osm-council"
   },
-  "renames_note": "Class A keys retired from the 0.30.x set. osm-context and osm-maintain-context were renamed to osm-data-context and osm-manage-data-context. osm-check, osm-update and osm-select-model were folded into references under osm; the mapped key is where the method now lives. content and diffusion-studio left the package and have no destination key; their history is the v0.30.1 tag and docs/content-drafts. Informational only: it changes no writer, row or public page. OSM 0.33.0 replaces osm-orchestrate-workers with osm-council. OSM 0.34.0 has seven discoverable SKILL.md entries. The osm, osm-data-context, osm-manage-data-context and osm-skill-creator (formerly osm-manage-skills) folders now supply reference resources only; historical renames into them remain in v0.33.0 history, not current released-skill rows.",
+  "renames_note": "Class A keys retired from the 0.30.x set. osm-context and osm-maintain-context were renamed to osm-data-context and osm-manage-data-context. osm-check, osm-update and osm-select-model were folded into references under osm; the mapped key is where the method now lives. content and diffusion-studio left the package and have no destination key; their history is the v0.30.1 tag and docs/content-drafts. Informational only: it changes no writer, row or public page. OSM 0.33.0 replaces osm-orchestrate-workers with osm-council. OSM 0.34.0 has seven discoverable SKILL.md entries. The osm, osm-data-context, osm-manage-data-context and osm-skill-creator (formerly osm-manage-skills) folders now supply reference resources only; historical renames into them remain in v0.33.0 history, not current released-skill rows. After 0.41.0, unslop is folded into osm-human-writing and osm-interview into osm-setup (references/interview.md); their class A rows carry folded_into and stay bound to the released edition until the next release retires them here, and the public reader omits them once their folders are gone from skill_source.",
   "reading_export": {
     "root": "40d6d2e17f568124af82ceb93dabf77a",
     "catalogue": "6abfc738a9604ddc806432721813712b",
-    "skill_source": "518eeb77a59f75c7003ae54cb8f4ca13006f5458",
+    "skill_source": "11681c5c08329417b214cf9fd137f1932a7ae873",
     "supplements": [
       {
         "id": "40d6d2e17f5681219a81e13317a19339",

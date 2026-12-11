@@ -1,11 +1,8 @@
----
-name: osm-interview
-description: "Interview the user when goals or direction are unclear, or when they ask to think something through first."
-metadata:
-  version: "2.2.0"
----
+# Interview
 
-# OSM:interview
+Setup owns this conversation. Use it when the user asks to be interviewed or to
+think something through first, or when goals or direction are unclear. An
+interview request alone starts no installation, connection or home change.
 
 Help the user think through a situation while giving the assistant the context
 needed for a useful next action. Use this for setup, a new agent or automation,
@@ -31,8 +28,9 @@ Read the relevant existing context before asking. Independent repository work
 starts with local instructions and accepted inputs; this method neither loads
 personal context by default nor creates an owner home, repository or agent.
 For owner-level first setup, use the conditional
-[owner-context guide](references/owner-context.md). Setup retains installation,
-access, source verification and continuity; Interview owns the conversation.
+[owner-context guide](owner-context.md). The rest of [Setup](../SKILL.md)
+keeps installation, access, source verification and continuity; this procedure
+owns the conversation.
 
 ## Follow what changes the decision
 
@@ -50,7 +48,7 @@ action. This is neither a quota nor a cap; let remaining uncertainty and the
 user's chosen depth govern. A correction replaces the mistaken interpretation
 and changes the next action where needed.
 Ask one material question at a time in the user's language, following the
-[conversation procedure](references/conversation.md). Prefer a concrete recent
+[conversation procedure](conversation.md). Prefer a concrete recent
 example over an abstract questionnaire. Let answers change the next question;
 do not run a fixed list or ask the user to restate discoverable facts.
 
@@ -92,8 +90,9 @@ directly. Reuse the accepted answers. An interview-only request ends with the
 useful understanding.
 
 Keep project decisions with the project and external facts at their source.
-Only relevant durable owner facts use [Log](../osm-log/SKILL.md)
+Only relevant durable owner facts use [Log](../../osm-log/SKILL.md)
 under existing authority. Do not save raw transcripts, temporary project plans
-or speculative answers as owner memory. A separate document is optional.
+or speculative answers as owner memory. A separate document is optional:
+write it only where the user or task names a destination, and say where it went.
 
 Source: [Felix Rieseberg, “How to be more ambitious: A tutorial for humans with models” (13 October 2026)](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/).

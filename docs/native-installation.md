@@ -196,7 +196,7 @@ Package installation creates no home.
 ## Evidence and limits
 
 The table below is historical evidence from 0.8.0; its 17-skill counts do not
-describe the current seven-skill package. For current release and native
+describe the current six-skill package. For current release and native
 adoption evidence, use [verification](verification.md).
 
 Native checks are recorded separately from instruction behavior. A successful

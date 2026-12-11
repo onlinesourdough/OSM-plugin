@@ -85,7 +85,8 @@ runtime.
 7. **Show state.** Report current coverage, the qualified reader and source-route
    states and the actual last scheduled result, each as its own readiness state.
    Establish maintenance only under the owner's recurring-work authority: one
-   daily Dreaming routine in the runner, its prompt carrying Dreaming's
+   weekly Dreaming routine in the runner, by default once as the owner's week
+   ends (for example Saturday afternoon in their time zone), its prompt carrying Dreaming's
    [run rules](../../osm-dreaming/SKILL.md#run-rules) and no-report return.
    Record in the definition only that its run receipts stay in the runner's own
    history and Notion gets no meta log, plus its

@@ -2,7 +2,7 @@
 name: osm-prime
 description: "Load relevant Notion Data and Context when starting or resuming work."
 metadata:
-  version: "1.2.6"
+  version: "1.3.0"
 ---
 
 # OSM:prime
@@ -11,6 +11,12 @@ Use when starting or resuming work that needs the selected Notion context, or
 when asked to prime. Start with the request and applicable project instructions.
 A scheduled Dreaming run uses its own entrypoint. A scoped worker uses the
 inputs selected by the lead.
+
+Prime and Log (`osm-log`) are the OSM loop, repeated for each task: Prime
+loads context when work starts or resumes, including after a handoff or
+compaction; Log saves what lasts at checkpoints and when work ends. Prime loads
+rather than checkpoints, apart from a verified repair in step 4; Log reuses the
+resolved home rather than priming the task again.
 
 1. Resolve the scope before opening a source. A task that can clearly be solved
    within an independent project uses its local instructions and sources only.
@@ -46,6 +52,7 @@ inputs selected by the lead.
    When writing or revising
    an authorised Notion page or row, and for its accompanying reply, follow
    [Writing for a person](../osm-manage-data-context/references/human-output.md).
+   Close substantive work with Log.
 
 Prime keeps its work inside the selected home and scope. Report concrete gaps
 when they affect the result.

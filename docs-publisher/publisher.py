@@ -240,6 +240,10 @@ def validate_manifest(manifest):
         if a["public_writer"] not in manifest["writers"]:
             problems.append(f"{a['key']}: unknown writer")
         problems += [f"{a['key']}: {problem}" for problem in binding_shape(a)]
+    released_rows = {a["key"] for a in manifest["artifacts"] if a["class"] == "A"}
+    problems += [f"{a['key']}: folded_into names a current class A row other than itself"
+                 for a in manifest["artifacts"] if "folded_into" in a and
+                 (a["class"] != "A" or a["folded_into"] not in released_rows - {a["key"]})]
     pages = [a["notion"] for a in manifest["artifacts"] if a.get("notion")]
     originals = {a["notion"] for a in manifest["artifacts"] if a["class"] == "G" and a.get("notion")}
     problems += [f"page {page} is bound to more than one artifact" for page in sorted({p for p in pages if pages.count(p) > 1})]

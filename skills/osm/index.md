@@ -4,6 +4,12 @@ Use local instructions and accepted inputs for independent projects. When a
 task needs owner context, use the selected Notion home and its source routes.
 If a source is unavailable, report the gap and continue independent work.
 
+The OSM loop is Prime then Log (Lock), repeated for each task: Prime loads
+relevant context when work starts or resumes, and Log saves what lasts at
+checkpoints and when work ends. Dreaming is a separate periodic cleanup, not a
+step in the loop. Setup (including its interview) and Council are separate
+tools, used to set up or repair the home and to get an independent review.
+
 - Onboard or resume: [Setup](../osm-setup/SKILL.md).
 - Engineer the home: [Data & Context](../osm-data-context/index.md).
 - Read at start: [Prime](../osm-prime/SKILL.md).
@@ -13,11 +19,11 @@ If a source is unavailable, report the gap and continue independent work.
 - Retrieve and curate: [Manage Data & Context](../osm-manage-data-context/index.md).
 - Review and repair between sessions: [Dreaming](../osm-dreaming/SKILL.md).
 - Change a method: [Skill Creator](../osm-skill-creator/index.md).
-- Explore or find direction: [Interview](../osm-interview/SKILL.md). Reuse accepted
-  answers; clear work and isolated questions proceed directly.
+- Explore or find direction: Setup's [Interview](../osm-setup/references/interview.md).
+  Reuse accepted answers; clear work and isolated questions proceed directly.
 - [Work routing](references/routing.md) selects context and method. Use the
   project's instructions for implementation and delivery, [Human Writing](../osm-human-writing/SKILL.md)
-  for prose, and [Council](../osm-council/SKILL.md) for independent review or
+  for prose and cutting AI tells, and [Council](../osm-council/SKILL.md) for independent review or
   bounded help. Respect the host's persistent-goal request boundary.
 
 ## Procedures kept here
@@ -51,6 +57,8 @@ skill and no second discovery entry.
 | `osm-review-work`, `osm-risky-changes`, `osm-ship-work`, `osm-triage-improvement` | Use the project or host method. Ask [Council](../osm-council/SKILL.md) for an independent review. |
 | `osm-clarify`, `clarify`, `write-code` | Use the host directly or a specialist already selected for the task. |
 | `human-writing` | [Human Writing](../osm-human-writing/SKILL.md) remains available as `osm-human-writing`. |
+| `unslop`, `OSM:unslop` | [Human Writing](../osm-human-writing/SKILL.md#cut-ai-tells-unslop) includes the unslop pass. |
+| `osm-interview`, `OSM:interview` | Setup's [Interview](../osm-setup/references/interview.md); ask Setup to interview you or to think something through first. |
 | `content`, `diffusion-studio` | Outside OSM: a separate, tailored Content method. Drafts are history only |
 
 See the [AIOS compatibility map](../osm-setup/references/legacy-parity.md) for

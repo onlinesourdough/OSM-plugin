@@ -28,7 +28,7 @@ OSM uses the same hybrid model proven by Notion:
 | Tool | Purpose |
 | --- | --- |
 | `osm_get_setup_guide` | Returns `osm-setup/SKILL.md`, the MCP-only setup steps and the short host bridge template |
-| `osm_list_skills` | Compact index of all 8 discoverable skills (name, description, version, SHA-256) and 4 reference folders |
+| `osm_list_skills` | Compact index of all 6 discoverable skills (name, description, version, SHA-256) and 4 reference folders |
 | `osm_get_skill` | Full `SKILL.md` and supporting reference list for one skill by exact name |
 | `osm_get_reference` | Exact content and SHA-256 of one bundled reference file or `docs/osm.md` |
 | `osm_version` | Package version, GitHub release URL, bundle SHA-256, and privacy guarantee |

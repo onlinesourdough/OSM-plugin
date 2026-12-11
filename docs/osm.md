@@ -35,13 +35,13 @@ what exists and creating only what is missing. New-home Setup also resolves the
 reuse an existing owner, defer, or propose one empty store. Personal Content
 methods remain optional; existing-home resume adds no store.
 [Prime](../skills/osm-prime/SKILL.md) uses the host's short pointer to find the
-smallest relevant context and [Log](../skills/osm-log/SKILL.md) saves lasting
-changes after meaningful work or on request. Authorised Notion pages and their
+smallest relevant context when work starts or resumes, and [Log](../skills/osm-log/SKILL.md) saves lasting
+changes at meaningful checkpoints, when work ends or on request. Authorised Notion pages and their
 handback follow the destination's useful format. Short notes stay short; long
 guides and the author's outward prose keep their purpose. [Dreaming](../skills/osm-dreaming/SKILL.md)
 reads the current definition, checks recent work and due sources, and can
 correct proven context errors. It uses the host's scheduler or routines, if
-available, for a daily run.
+available, for a weekly run by default.
 [Manage Data & Context](../skills/osm-manage-data-context/index.md) owns
 retrieval and verified curation for all three. The shared
 [host instruction template](../skills/osm-data-context/assets/bridge.md)
@@ -97,15 +97,22 @@ source, that is an evidence gap—not a reason to invent an answer from memory.
 ## Native harnesses and access
 
 [Human Writing](../skills/osm-human-writing/SKILL.md) helps with prose while
-preserving meaning, evidence and voice. [Interview](../skills/osm-interview/SKILL.md)
-helps when an unresolved question changes the next action. Setup uses it when
-existing context leaves a material gap. Project work uses the project's own
+preserving meaning, evidence and voice, and its unslop pass cuts AI tells from
+any writing. Setup's [Interview](../skills/osm-setup/references/interview.md)
+helps when an unresolved question changes the next action, or when you ask to
+think something through first. Setup also uses it when existing context leaves
+a material gap. Project work uses the project's own
 instructions or a selected specialist. The native app owns projects, sessions
 and effective permissions. Verify authority before external actions and confirm
 their result at the destination.
 
-The standard package exposes Setup, Prime, Log, Dreaming, Interview, Human
-Writing and Council. Context setup, curation and personal skill maintenance
+The standard package exposes Setup, Prime, Log, Dreaming, Human Writing and
+Council. The OSM loop is Prime then Log (Lock), repeated for each task: Prime loads
+relevant context when work starts or resumes, and Log saves what lasts at
+checkpoints and when work ends. Dreaming is a separate periodic cleanup, not a
+step in the loop. Setup (including its interview) and Council are separate
+tools, used to set up or repair the home and to get an independent review. Earlier
+`unslop` and `osm-interview` callers use Human Writing and Setup. Context setup, curation and personal skill maintenance
 have linked procedures. Update older saved calls to a retired entry to use
 the relevant procedure or the project's own workflow. Previous entries remain
 available from [v0.33.0](https://github.com/onlinesourdough/OSM-plugin/tree/v0.33.0/skills).

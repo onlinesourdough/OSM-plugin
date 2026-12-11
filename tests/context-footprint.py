@@ -15,13 +15,11 @@ MANIFEST = ROOT / "tests/fixtures/context-footprint-legacy.json"
 MAX_SKILL_BODY_BYTES = 8192
 MAX_DESCRIPTION_BYTES = 240
 JOB_PREFIXES = {
-    "unslop": "Cut AI tells ",
     "osm-human-writing": "Draft ",
     "osm-dreaming": "Keep ",
     "osm-prime": "Load ",
     "osm-log": "Checkpoint or save ",
     "osm-setup": "Set up or resume ",
-    "osm-interview": "Interview ",
     "osm-council": "Ask another agent ",
 }
 # The Notion-only flow ships one thin host pointer and no owner-file scaffold.
@@ -43,7 +41,7 @@ CURRENT_JOURNEYS = {
         # Package and pointer journey for the Notion-only flow.
         "skills/osm-setup/SKILL.md",
         "skills/osm-setup/references/setup.md",
-        "skills/osm-interview/references/conversation.md",
+        "skills/osm-setup/references/conversation.md",
         "skills/osm-manage-data-context/references/curation.md",
         "skills/osm-setup/references/adapters.md",
         "skills/osm-setup/references/adapter-codex.md",
@@ -53,7 +51,7 @@ CURRENT_JOURNEYS = {
         # Package and pointer journey for the Notion-only flow.
         "skills/osm-setup/SKILL.md",
         "skills/osm-setup/references/setup.md",
-        "skills/osm-interview/references/conversation.md",
+        "skills/osm-setup/references/conversation.md",
         "skills/osm-manage-data-context/references/curation.md",
         "skills/osm-setup/references/adapters.md",
         "skills/osm-setup/references/adapter-codex.md",
@@ -222,8 +220,8 @@ def main():
         print(f"{name}|{legacy_journey['stage']}|{legacy}|{working}|{change:.1f}%|~{estimate}")
 
     interview = sum((ROOT / path).stat().st_size for path in (
-        "skills/osm-interview/SKILL.md",
-        "skills/osm-interview/references/owner-context.md",
+        "skills/osm-setup/references/interview.md",
+        "skills/osm-setup/references/owner-context.md",
     ))
     print(f"conditional_owner_interview_extra_bytes={interview}")
     print("NOTE: matched setup routes have an accepted focus and count the shared question procedure; missing foundation adds Interview and its owner-context guide")

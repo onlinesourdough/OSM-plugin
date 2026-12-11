@@ -1,11 +1,14 @@
 ---
 name: osm-setup
-description: "Set up or resume OSM and its Notion context home, or check and repair a broken install."
+description: "Set up or resume OSM and its Notion context home, repair a broken install, or interview the user when goals are unclear or they want to think it through first."
 metadata:
-  version: "4.1.2"
+  version: "4.2.1"
 ---
 
 # OSM:setup
+
+Asked to interview or think first, or when unclear goals change the next
+action, use only the [interview](references/interview.md); it installs nothing.
 
 Conduct onboarding from a connected Notion workspace to a verified home and a
 useful first task. Reuse answers; resume at the next gap. Explain the useful
@@ -29,10 +32,12 @@ package installation or a requested bridge-only change, use the
 needs no global instruction edit. Use the [Notion access](references/panel.md) procedure for Codex connection checks.
 Use the [procedure index](../osm/index.md) for earlier names and package recovery.
 
+Setup is a separate tool, not a step in the OSM loop of Prime then Log.
+
 ## One path
 
 Setup leads Data & Context, Manage Data & Context and Skill Creator; nothing
-calls back into Setup. Interview's new-connection route is separate:
+calls back into Setup:
 
 1. **Connection and access.** Inspect exposed connections first and reuse a
    working connection or recorded choice. For new ordinary setup, check the
@@ -40,17 +45,15 @@ calls back into Setup. Interview's new-connection route is separate:
    route when authorised, guide sign-in and verify the workspace with a scoped
    safe read. Use a
    dedicated connection when the selected team, worker or unattended workflow
-   needs its own identity or access scope. Preserve an existing recorded choice.
+   needs its own identity or access scope.
    Unavailable or declined access stays an explicit gap while other work
    continues. If the selected route requires a credential or rotation, use
    [credential setup and verification](references/credentials.md).
    No secrets in chat or context.
 2. **Understand the business.** Use the [business coverage check](references/business-context.md)
    for goals, offers, customers, positioning and systems, reusing what the
-   workspace already shows. [Interview](../osm-interview/SKILL.md) only where
-   material context is missing, with its
-   [owner-context guide](../osm-interview/references/owner-context.md); never a
-   fixed questionnaire.
+   workspace already shows. [Interview](references/interview.md) only where
+   material context is missing; never a fixed questionnaire.
 3. **Map sources, artifacts and authority.** The definition is the gateway:
    record each source's purpose, scope, actual account/reader, permitted
    actions, processing environment and retention. Keep operational originals
@@ -73,10 +76,10 @@ calls back into Setup. Interview's new-connection route is separate:
    [root template](../osm-data-context/assets/data-and-context-root.md) for the
    definition and existing public-guide icons. Start the body with the definition,
    then native databases; existing roots follow the owner's request/write policy.
-   Keep onboarding in the conversation, referencing the public guide when useful.
-5. **Adopt.** Record the owner's write policy once: whole-home proposed, never
-   assumed. Save the thin pointer in the host's persistent instruction file,
-   or built-in standing memory/instructions if it has no file.
+5. **Adopt.** Record the owner's write policy once (a new root's definition
+   `write_policy`): whole-home proposed, never assumed. Save the thin pointer in
+   the host's persistent instruction file, or built-in standing
+   memory/instructions if it has no file.
    Instantiate the [bridge](../osm-data-context/assets/bridge.md)
    with the verified root; check its shared lines and refer to policy, never
    copy it. Keep its conditional Prime line for ordinary chats: Prime excludes
@@ -87,7 +90,8 @@ calls back into Setup. Interview's new-connection route is separate:
    across recent work. Scheduling through the host needs an explicit request
    and exact authority. Record only readable history/source routes; unavailable
    or unqualified routes stay explicit gaps. For recurring upkeep, create one
-   daily Dreaming routine in the runner whose prompt carries Dreaming's
+   weekly Dreaming routine in the runner, by default once as the owner's week
+   ends (for example Saturday afternoon in their time zone), whose prompt carries Dreaming's
    [run rules](../osm-dreaming/SKILL.md#run-rules) and no-report return. The
    definition records only its
    [setup block](../osm-dreaming/references/coverage.md#host-setup) and that
@@ -113,13 +117,11 @@ depend on an optional guard implementation.
 - Notion is the only supported context home. A legacy folder, vault or
   `AIOS_FORMAT` home is recognized read-only and left untouched; the
   [update procedure](../osm/references/update.md#legacy-file-and-vault-homes)
-  gives the honest incompatibility and migration guidance. Setup offers no
+  has the migration guidance. Setup offers no
   file or vault option.
-- Never interrupt unrelated work, restart established setup or infer install
-  authority. Do not install anything or change global settings unless the
-  current task authorizes it. Preserve unrelated instructions, secrets and
+- Never interrupt unrelated work or restart established setup. Do not install
+  anything or change global settings unless the current task authorizes it. Preserve unrelated instructions, secrets and
   configuration keys.
 - New setups use the clean six-line bridge without HTML comment markers; the
-  official Notion plugin requires no local state files. Optional adapter state
-  uses the brand-neutral `context-state/` directory while earlier `AIOS:BEGIN`
-  blocks and `aios/panel/` or `osm/panel/` files remain readable automatically.
+  official Notion plugin requires no local state files. Earlier adapter state
+  stays readable ([migration](references/migration.md)).

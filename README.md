@@ -22,9 +22,12 @@ authorized. OSM helps it find that context, apply useful methods and retain
 reviewed learning. It does not upload all your data, connect every account or
 grant access merely because you installed a plugin.
 
-Prime finds the smallest relevant context for a task,
-Log saves lasting changes at a useful checkpoint, and Dreaming checks recent
-work and selected sources between tasks. Your Notion home keeps the definition
+The OSM loop is Prime then Log (Lock), repeated for each task: Prime finds the
+smallest relevant context when a task starts or resumes, and Log saves lasting
+changes at a useful checkpoint or when work ends. Dreaming is a separate
+periodic cleanup that checks recent work and selected sources; it is not a step
+in the loop. Setup (including its interview) and Council are separate tools,
+for setting up or repairing your home and for an independent review. Your Notion home keeps the definition
 and databases. The short host instructions link to it, point to the OSM skills and prefer
 the host's built-in workspace and tools.
 
@@ -64,11 +67,11 @@ with me on your data, context and AI workflows.
 | Need | Skill |
 | --- | --- |
 | Connect a Notion home and complete a first task | Setup |
+| Explore an unresolved goal or decision | Setup (interview) |
 | Retrieve relevant context in a new session | Prime |
 | Save a lasting decision at a useful checkpoint | Log |
 | Review recent work and maintain context between tasks | Dreaming |
-| Explore an unresolved goal or decision | Interview |
-| Draft or edit user-facing prose | Human Writing |
+| Draft or edit user-facing prose, or cut AI tells | Human Writing |
 | Get another agent's independent review or bounded help | Council |
 
 Use the [skill index](docs/skills.md) for entrypoints and the
@@ -243,7 +246,7 @@ After installation, try:
 - “Make this draft easier to understand without losing its meaning.”
 - “Set up OSM for my work. My current focus is …”
 
-Writing, Interview and Council can help with supplied inputs before a personal context home is set up.
+Human Writing, Setup's interview and Council can help with supplied inputs before a personal context home is set up.
 Projects keep their own instructions, files, checks and delivery decisions.
 
 ## Update or remove
@@ -276,7 +279,7 @@ onboarding runs through Setup in conversation.
 
 | Folder | Contains |
 | --- | --- |
-| `skills/` | Eight discoverable skills and four supporting reference folders |
+| `skills/` | Six discoverable skills and four supporting reference folders |
 | `apps/mcp/` | Zero-dependency, login-free MCP server (Cloudflare Worker + local stdio/HTTP) |
 | `apps/notion/` | Public guide reader and optional scoped Notion adapter source |
 | `runtime/notion/` | Reproducible, ready-to-run build |

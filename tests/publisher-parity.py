@@ -182,6 +182,10 @@ class FolderPages(unittest.TestCase):
         for artifact in manifest['artifacts']:
             if artifact['class'] == 'A' and artifact.get('notion'):
                 folder = artifact['source_paths'][0]
+                if artifact.get('folded_into') and not (ROOT / folder).exists():
+                    # Folded after its release: the folder is gone, and the row awaits retirement at the next release.
+                    self.assertNotIn(folder, manifest['folders'])
+                    continue
                 self.assertEqual(manifest['folders'][folder]['page'], artifact['key'])
         self.assertFalse(pub.folder_problems(manifest, pub.DirSource(ROOT).paths()))
         bad = copy.deepcopy(manifest)

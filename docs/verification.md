@@ -4363,3 +4363,45 @@ suite (`npm test --prefix apps/notion`, `tests/validate.py --release-tag v0.38.0
 all 16 rehearsal/parity/reader checks, and `docs-publisher/publisher.py reconcile --check --release-tag v0.38.0`):
 all passed locally. GitHub PR CI, live `osm/public-guide-parity` on `main`, tag
 creation and native adoption remain separate post-review steps.
+
+### 7 December: six-skill restructure candidate (`osm-skills-restructure`)
+
+Folded `unslop` into Human Writing's `Cut AI tells (unslop)` section and moved
+`osm-interview` under Setup as `references/interview.md`. Prime and Log name
+each other as the OSM loop, and save locations were clarified. The class A
+rows for the two folded skills stay bound to the released `v0.41.0` edition with
+`folded_into`. `skill_source` is bound to the candidate's skill commit, and the
+guide, `runtime/notion/` and MCP bundle were rebuilt. The OSM MCP tools were
+not available in the authoring session, so the comparison used the repository
+`skills/` source only.
+
+Local results on Node 22.22.1 and Python 3.14.4: `build-guide.py`, `npm ci`, `npm run
+build` and `node apps/mcp/build.mjs` left no diff. `npm test --prefix
+apps/notion`, `node --test apps/mcp/mcp.test.mjs`, the 15 Python checks listed
+in AGENTS.md, `node --test docs-publisher/public-browser-read.test.mjs`,
+`publisher.py reconcile --check` (with and without `--base ccddd8f`),
+`tests/validate.py --baseline v0.41.0` and `git diff --check` all passed. This
+is source and fixture proof only: no native discovery, trigger trial, live
+Notion, public-guide parity or release step was run. The Notion-authored guide
+diagram exported in `docs/starter.md` still shows Interview and Unslop nodes,
+and the released public skill pages still list eight skills until the next
+release.
+
+Council review fixes on the same candidate: the MCP instructions and
+`osm_list_skills` description now take their skill count from the bundle,
+with a regression test, and `osm_get_skill` points `unslop` and
+`osm-interview` to their new owners. Pre-release open items, not in this
+candidate: the Notion-authored architecture diagram (`docs/starter.md`,
+`assets/diagrams/osm-architecture.html`) and the releases original still show
+the earlier skill set and change only in Notion first; the class A rows for
+`unslop` and `osm-interview` need retiring at the next release; native trigger
+trials, a live Notion save check and a save-destination assertion test have not
+been run.
+
+Owner correction on the same candidate: the OSM loop is Prime then Log (Lock),
+repeated for each task. Dreaming is a separate periodic cleanup, and Setup and
+Council are separate tools outside the loop; the broader loop and return-edge
+wording from the earlier rounds was removed. Human Writing's unslop section is
+reference-only: it fetches Lauren Tan's pstack skill at use time, credits and
+links it, and the contract test refuses inlined rule lists or a separate
+`skills/unslop` folder.
