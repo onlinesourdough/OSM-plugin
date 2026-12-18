@@ -583,7 +583,7 @@
           "notion": {
             "fence": "mermaid"
           },
-          "sha256": "03f71d608fda2cdee3daf2756663cada774c916bcc5c8a3e26a097f3a5dc9ef6"
+          "sha256": "cb3dd31a6c2c8eb2b88f15b8acace984be22fb172eff20d2e7e333238ff496e0"
         }
       ]
     },
@@ -802,7 +802,7 @@
   "reading_export": {
     "root": "40d6d2e17f568124af82ceb93dabf77a",
     "catalogue": "6abfc738a9604ddc806432721813712b",
-    "skill_source": "11681c5c08329417b214cf9fd137f1932a7ae873",
+    "skill_source": "ed1a8caf7c1238e6cb45daf84f9bfa19235ad38d",
     "supplements": [
       {
         "id": "40d6d2e17f5681219a81e13317a19339",
