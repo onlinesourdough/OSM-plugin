@@ -66,3 +66,5 @@ node apps/mcp/http.mjs
 ```sh
 npx wrangler deploy --config apps/mcp/wrangler.jsonc
 ```
+
+The public mirror at `https://mcp.onlinesourdough.com` also deploys automatically from `main` via Cloudflare Workers Builds (root directory `/apps/mcp`).
