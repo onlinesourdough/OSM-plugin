@@ -31,8 +31,8 @@ Maintain one coherent current topic for each scope. Accepted corrections revise 
 
 Select relevant material by scope and task, accepted authority and comparable source freshness. Technical last-edited time is not confirmation that a fact is current.
 
-## Your own AI operating model
+## Your own Business Operating Model
 
-Your AI operating model is the whole working arrangement: goals, people and AI, tools, methods, access and responsibilities. Its Data and Context Definition is a compact route and authority map inside that arrangement, not another name for the whole method. A structured block such as YAML helps people and AI read the map consistently; it is neither executable permission enforcement nor a promise of automatic caching.
+Your Business Operating Model is the whole working arrangement: goals, people and AI, tools, methods, access and responsibilities. Its Data and Context Definition is a compact route and authority map inside that arrangement, not another name for the whole method. A structured block such as YAML helps people and AI read the map consistently; it is neither executable permission enforcement nor a promise of automatic caching.
 
-Your own AI operating model home holds your company's selected configuration and knowledge. Setup adapts the shared template to that home. Follow <mention url="https://app.notion.com/p/40d6d2e17f56812bb597fef2bdc1265d">Setup & tools</mention> for first use and <mention url="https://app.notion.com/p/40d6d2e17f56816da06ff15c39dcc038">AI Operating Model</mention> for the definition and database fields.
+Your own Business Operating Model home holds your company's selected configuration and knowledge. Setup adapts the shared template to that home. Follow <mention url="https://app.notion.com/p/40d6d2e17f56812bb597fef2bdc1265d">Setup & tools</mention> for first use and <mention url="https://app.notion.com/p/40d6d2e17f56816da06ff15c39dcc038">Business Operating Model</mention> for the definition and database fields.

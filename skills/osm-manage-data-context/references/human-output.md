@@ -45,7 +45,7 @@ Without a suitable authorised destination, keep the draft with the task.
   with the task.
 
 The selected root template and schema govern new home structures, including
-the AI Operating Model title, definition-first layout and approved icons.
+the Business Operating Model title, definition-first layout and approved icons.
 
 ## Draft for one reader decision
 

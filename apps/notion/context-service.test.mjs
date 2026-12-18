@@ -172,7 +172,7 @@ const seen = { at, access: 'readable', capabilities: ['read_content'] };
 const notionLink = id => `https://www.notion.so/${id}`;
 // A fictional projection in OSM's product format, generated from a fictional definition.
 const studioProjection = () => ({
-  definition: { id: ids.definition, title: 'Fictional AI Operating Model', revision: 'fictional-r1', generatedAt: at },
+  definition: { id: ids.definition, title: 'Fictional Business Operating Model', revision: 'fictional-r1', generatedAt: at },
   selectedMode: 'internal_selected_pages',
   connection: { kind: 'notion-internal', botId: ids.bot, workspaceId: ids.ws, workspaceName: 'Fictional workspace' },
   root: { id: ids.root, title: 'Fictional Studio OSM', link: notionLink(ids.root), observed: seen },

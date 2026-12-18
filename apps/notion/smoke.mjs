@@ -88,7 +88,7 @@ try {
   assert.equal(text(await client.callTool({ name: 'osm_context_list', arguments: { section: 'memory' } })).state, unready);
   assert.equal(text(await client.callTool({ name: 'osm_context_read', arguments: { section: 'memory', id: '00000000000000000000000000000001' } })).state, unready);
   const at = '2026-10-26T12:00:00.000Z', fictional = n => n.toString(16).padStart(32, '0');
-  const projection = { definition: { id: fictional(0xd01), title: 'Fictional AI Operating Model', revision: 'fictional-r1', generatedAt: at },
+  const projection = { definition: { id: fictional(0xd01), title: 'Fictional Business Operating Model', revision: 'fictional-r1', generatedAt: at },
     selectedMode: 'official_notion_user',
     root: { id: fictional(1), title: 'Fictional OSM', link: `https://www.notion.so/${fictional(1)}`, observed: { at, access: 'readable' } },
     sections: [{ key: 'tasks', label: 'Tasks', role: 'related', order: 0, destination: { title: 'Tasks', link: 'https://www.notion.so/fictional-tasks' } }] };

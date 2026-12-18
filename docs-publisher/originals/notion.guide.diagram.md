@@ -1,6 +1,6 @@
 ## How OSM works
 
-Your agent uses OSM to find relevant business context, save useful learning and keep that context current. The diagram shows seven broad skills and the thin Unslop helper, your Notion AI operating model home and connected sources.
+Your agent uses OSM to find relevant business context, save useful learning and keep that context current. The diagram shows seven broad skills and the thin Unslop helper, your Notion Business Operating Model home and connected sources.
 
 <image source="notion-file-block://4236d2e1-7f56-81cc-99bb-f2fe84c50658/00637f92-2735-4d2b-9218-91723b774b96?space_id=eee27a39-7e8a-48e6-9bd4-f3bc51a333fe&name=osm-architecture.png" />
 
@@ -31,7 +31,7 @@ flowchart TB
     UNSLOP -.-> WORK
     WORK <-.-> COUNCIL
   end
-  subgraph HOME["Your Notion AI operating model home"]
+  subgraph HOME["Your Notion Business Operating Model home"]
     subgraph DEFINITION["Data and Context Definition · route and authority map"]
     KNOWLEDGE["Knowledge<br/>Start from verified direction and goals<br/>Business context and source map<br/>Maintain understanding through work"]
     MEMORY["Memory<br/>May start empty<br/>Keep genuine decisions and corrections"]

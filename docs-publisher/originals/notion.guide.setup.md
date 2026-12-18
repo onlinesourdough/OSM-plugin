@@ -1,5 +1,5 @@
 <callout icon="🧭">
-Looking for the illustrated getting-started guide? Read the [OSM setup guide on Resources](https://resources.onlinesourdough.com/collection/in-practice/osm-setup-guide) (maintained in <mention url="https://app.notion.com/p/4246d2e17f56816a9d92d598c22d6cd8">OSM setup guide</mention>). This page holds the detailed technical reference for workspace setup, scoped connections and access boundaries.
+Looking for the illustrated getting-started guide? Read the [OSM setup guide on Starters](https://starters.onlinesourdough.com/guide/osm-setup-guide/) (maintained in <mention url="https://app.notion.com/p/4246d2e17f56816a9d92d598c22d6cd8">OSM setup guide</mention>). This page holds the detailed technical reference for workspace setup, scoped connections and access boundaries.
 </callout>
 
 Use AI to establish a shared data and context foundation for the way your business works. Notion is OSM's supported context home.
@@ -32,14 +32,14 @@ OSM distributes the same reviewed method from GitHub through two complementary c
 | --- | --- | --- |
 | <b>Native plugin</b> | Local <code>SKILL.md</code> files, native pickers/slash commands and offline discovery | <b>Best default</b> for plugin-capable apps (Codex, Claude Code, Pi, Gemini CLI, Copilot CLI, Cursor). |
 | <b>Public OSM MCP server</b> (<code>https://mcp.onlinesourdough.com/mcp</code>) | Read-only MCP access to the exact same reviewed GitHub release — zero login, zero user data, no manual ZIP upkeep (pin with <code>/vX.Y.Z/mcp</code> when needed) | <b>Best fit</b> for MCP-capable apps without those plugin formats (such as OpenBot, Grok Bot or custom MCP clients). Set it up with the steps under Short agent instructions. |
-| <b>Official Notion connector / MCP</b> | Authorized read/write access to your private Notion workspace and <code>AI Operating Model</code> | <b>Always separate.</b> OSM MCP only serves the public method and never touches Notion. |
+| <b>Official Notion connector / MCP</b> | Authorized read/write access to your private Notion workspace and <code>Business Operating Model</code> | <b>Always separate.</b> OSM MCP only serves the public method and never touches Notion. |
 
 ### Set up through a conversation
 
 1. Install OSM in your agent app, open a fresh chat and ask it to run OSM Setup. In Codex you can also select OSM:setup in the skill picker. Bare /setup can select another installed plugin.
 2. Have Setup check whether the official Notion plugin is installed and connected. Install and connect it when needed, then verify the intended account and an existing home or parent page. The ordinary official Notion connection needs no OpenAI API key.
 3. Describe your business and choose a useful first task. Share relevant existing material, or let the agent help find it. If you mention notes, a file or a system needed for that task, Setup clarifies its purpose and location before substituting a generic draft. You do not need to know database IDs, schemas or technical paths.
-4. Review the short concrete plan: what is reused, what is added and where originals stay. Setup then builds or adapts AI operating model with its definition, needed Knowledge, Memory and Skills roles, and the existing method icons. New-home Setup also resolves Content: reuse its existing owner or propose one empty database. Deferral is the owner's choice. Existing homes keep their identities and choices; resume adds nothing by default.
+4. Review the short concrete plan: what is reused, what is added and where originals stay. Setup then builds or adapts Business Operating Model with its definition, needed Knowledge, Memory and Skills roles, and the existing method icons. New-home Setup also resolves Content: reuse its existing owner or propose one empty database. Deferral is the owner's choice. Existing homes keep their identities and choices; resume adds nothing by default.
 5. Complete the agreed useful task and check the saved business snapshot. Choose the continuing write policy and intended scope for the short agent instructions. Ask an ordinary question in a fresh chat to verify that the agent can find the relevant context and sources. Add daily Dreaming only when you choose recurring upkeep.
 
 Use the official Notion plugin with a person's authorized account for ordinary work. Select a dedicated connection when a team workflow, delegated worker or unattended job needs a separate identity or a narrower scope. Each person can have their own authorized account. Being a team member alone does not require a new integration. Store credentials in the host or provider credential store.
@@ -54,7 +54,7 @@ Codex's bundled OSM tools use Node.js 22 or later. If the host does not provide 
 
 ### Data & Context definition template
 
-Use the definition and database guidance in <mention url="https://app.notion.com/p/40d6d2e17f56816da06ff15c39dcc038">AI Operating Model</mention>. Setup adapts that template to the company's actual sources and existing databases.
+Use the definition and database guidance in <mention url="https://app.notion.com/p/40d6d2e17f56816da06ff15c39dcc038">Business Operating Model</mention>. Setup adapts that template to the company's actual sources and existing databases.
 
 Replace the placeholders with identities and routes that have actually been verified. Store credential values in the host or provider credential store.
 
@@ -75,7 +75,7 @@ The Content foundation is part of authorised new-home Setup in OSM 0.35.0 or lat
 | You work for several clients | Select the appropriate client's home, account and permissions for the task. Keep each client's context in its own home. |
 | A connection fails or is revoked | Report the affected source and restore the selected connection. A different connected account is a separate choice. |
 
-A company can own its shared AI Operating Model while employees keep personal homes, including in different Notion workspaces. Each home has its own definition, account, policy and destinations. Record a deliberately selected cross-home source with its actual reader, grants and retention; do not merge private Memory or automatically switch the agent's default home. An employee can use their own authorised Notion account, or a dedicated connection when a narrower identity is needed. A link to the company home creates no access.
+A company can own its shared Business Operating Model while employees keep personal homes, including in different Notion workspaces. Each home has its own definition, account, policy and destinations. Record a deliberately selected cross-home source with its actual reader, grants and retention; do not merge private Memory or automatically switch the agent's default home. An employee can use their own authorised Notion account, or a dedicated connection when a narrower identity is needed. A link to the company home creates no access.
 
 A scoped connection limits the pages available through that connection. An agent that can also call a broader account still has that other route. When a workflow needs a technical boundary, configure its actual tools and credentials to match that boundary. Database views and labels help retrieval; Notion sharing controls access.
 
