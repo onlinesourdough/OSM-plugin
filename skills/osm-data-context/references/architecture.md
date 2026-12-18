@@ -18,7 +18,7 @@ separate-entry layouts remain supported; see [superseded defaults](#superseded-d
 ## Root and entry
 
 - **One neutral root.** OSM is the method and plugin, not the customer's brand.
-  A new root defaults to the untranslated title "AI Operating Model";
+  A new root defaults to the untranslated title "Business Operating Model";
   the owner may choose any title. Identify the root by its stable ID and its role,
   never by title.
 - **The root is the one agent entry.** It holds one active Data and Context
@@ -43,7 +43,7 @@ separate-entry layouts remain supported; see [superseded defaults](#superseded-d
 
 ## The home and the operating model
 
-An AI Operating Model is the business's actual way of working with AI: its goals,
+A Business Operating Model is the business's actual way of working with AI: its goals,
 people and agents, information, workflows, tools and access, decision rights,
 review and ongoing improvement. The data and context foundation supports that
 work. Skills describe reusable working and review methods; they do not by
@@ -1038,7 +1038,7 @@ working until an explicit [migration](migration.md).
 
 | Earlier default | Replaced by |
 | --- | --- |
-| A separate mandatory AI Operating Model page holding the definition, plus an OSM-branded home ([OSM page](../assets/notion-osm.md)) | One neutral root with one definition ([Root and entry](#root-and-entry)) |
+| A separate mandatory Business Operating Model page holding the definition, plus an OSM-branded home ([OSM page](../assets/notion-osm.md)) | One neutral root with one definition ([Root and entry](#root-and-entry)) |
 | A human Business Docs or Document Hub library as the curation destination | The root's own knowledge store; human originals keep their body and structure ([Human originals](#human-originals-and-selected-excerpts)) |
 | An enforced dedicated connection for every owner | The official Notion plugin for normal owner setup; a dedicated connection when its scope is selected ([Access roles](#access-roles)) |
 | Writes allowed by a destination-level allowlist | The owner's recorded write policy, applied by containment ([Home write policy](#home-write-policy)) |

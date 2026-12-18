@@ -421,7 +421,7 @@
       "authoritative_for": "The method overview: what OSM is, the foundation it builds and where each topic is explained",
       "original": {
         "notion": "40d6d2e17f568124af82ceb93dabf77a",
-        "revision": "02cc20440c7d8c72c18c172aca5d7e39a80b78e1a5d0e1ee4f8263f7a6ddff59",
+        "revision": "b03de33a4080cabfe0d49b3eaa116afe1d7a0d7b0d5a788458941d4e69d7666e",
         "edition": "0.41.0",
         "reader": "notion-api-markdown-v2-stable-media/1",
         "read_at": "2026-12-02T07:31:28+00:00",
@@ -442,7 +442,7 @@
       "authoritative_for": "The method explanation: data and context, what each place owns, shared method and personal configuration",
       "original": {
         "notion": "40d6d2e17f56811885ced64930bb22ba",
-        "revision": "b2d12defee5efac689aa4f08ad072a9faca7696baae2b10cb7a6338350511171",
+        "revision": "3456ab04ee991672b9bb3f8a2d965c43b7c9b3a8fa34e9a04ca8db9395f5244f",
         "edition": "0.41.0",
         "reader": "notion-api-markdown-v2-stable-media/1",
         "read_at": "2026-12-02T07:31:28+00:00",
@@ -463,7 +463,7 @@
       "authoritative_for": "Setup and configuration explanation and its special cases: Notion access choices, provider API keys, agent workspace and tools",
       "original": {
         "notion": "40d6d2e17f56812bb597fef2bdc1265d",
-        "revision": "65f9992966caba2bc94c5aaeb6bce5704290420bbed786ece4e9106470484d53",
+        "revision": "30074e3c6ebd1e26bdc53c896ffef9d44bdd3066d626dd387096c127b6c22b32",
         "edition": "0.41.0",
         "reader": "notion-api-markdown-v2-stable-media/1",
         "read_at": "2026-12-02T07:31:28+00:00",
@@ -480,11 +480,11 @@
       "public_writer": "notion-authored",
       "adoption_state": "original",
       "notion": "40d6d2e17f56816da06ff15c39dcc038",
-      "title": "AI Operating Model",
+      "title": "Business Operating Model",
       "authoritative_for": "The Data & Context explanation and the Data & Context definition template (the YAML block)",
       "original": {
         "notion": "40d6d2e17f56816da06ff15c39dcc038",
-        "revision": "039617ea6991c0e683c4b425cfff94e228e02d6e5a08cac8fe16e88cc7cb9aa5",
+        "revision": "70b7015792f4690a9229fa519a2f0d577180763d5591752577b2153a1c3ce5e5",
         "edition": "0.41.0",
         "reader": "notion-api-markdown-v2-stable-media/1",
         "read_at": "2026-12-02T07:31:28+00:00",
@@ -568,7 +568,7 @@
       "authoritative_for": "The architecture diagrams, including the working-relationships map (the Mermaid block)",
       "original": {
         "notion": "40d6d2e17f568113a397fb6ecd9b5fff",
-        "revision": "75dbe7733f1a234990a6145e4a24ec4792a4926bd8b97012d7cb88a80fbc56d3",
+        "revision": "3f96995a18bbe0739f796c1aa82c5d6c595a43755ea21e31eac3ecc8b1671ca5",
         "edition": "0.41.0",
         "reader": "notion-api-markdown-v2-stable-media/1",
         "read_at": "2026-12-02T07:31:28+00:00",
@@ -583,7 +583,7 @@
           "notion": {
             "fence": "mermaid"
           },
-          "sha256": "03f71d608fda2cdee3daf2756663cada774c916bcc5c8a3e26a097f3a5dc9ef6"
+          "sha256": "cb3dd31a6c2c8eb2b88f15b8acace984be22fb172eff20d2e7e333238ff496e0"
         }
       ]
     },
@@ -802,14 +802,14 @@
   "reading_export": {
     "root": "40d6d2e17f568124af82ceb93dabf77a",
     "catalogue": "6abfc738a9604ddc806432721813712b",
-    "skill_source": "11681c5c08329417b214cf9fd137f1932a7ae873",
+    "skill_source": "ed1a8caf7c1238e6cb45daf84f9bfa19235ad38d",
     "supplements": [
       {
         "id": "40d6d2e17f5681219a81e13317a19339",
         "title": "Content build your own setup",
         "path": "docs-publisher/originals/notion.content.entry.md",
         "sha256": "5507c6548b6a4114469f0366535fda19766ad6265ac3dbabe2e46042662e1f58",
-        "edition": "Optional Content · method 0.14.0; channel template 0.14.0; retained responsibility templates 0.10.0",
+        "edition": "Optional Content \u00b7 method 0.14.0; channel template 0.14.0; retained responsibility templates 0.10.0",
         "source_commit": "667544af9380335956e42fea95b97375f5d43f7e",
         "source_release": "https://github.com/onlinesourdough/OSM-Content/releases/tag/v0.14.0",
         "body_origin": "Exact renderer projection from the accepted same-version Content publication source; whole SHA matches complete API readback in run 45614481593. This is not an independent raw API capture by Core. Core never writes this page; public qualification is recorded separately.",

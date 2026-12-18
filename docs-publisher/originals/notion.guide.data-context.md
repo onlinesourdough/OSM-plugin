@@ -1,4 +1,4 @@
-An AI Operating Model is how the business puts AI to work: its goals, people and agents, data, working methods, tools and access, responsibilities, review and ongoing learning. OSM helps set up and maintain this arrangement. The Notion home carries its definition and routes; the actual work also depends on people, agents and the connected systems.
+A Business Operating Model is how the business puts AI to work: its goals, people and agents, data, working methods, tools and access, responsibilities, review and ongoing learning. OSM helps set up and maintain this arrangement. The Notion home carries its definition and routes; the actual work also depends on people, agents and the connected systems.
 
 Data and context are the shared foundation within that model. Skills are part of context: reusable ways to carry out and review the work. Goals and vision give it direction; they are not a replacement for an AI strategy. Knowledge, Memory and Skills organize the foundation. Setup also resolves where Content belongs; personal editorial methods remain optional.
 
@@ -6,7 +6,7 @@ The Content foundation described below requires OSM 0.35.0 or later. Follow the 
 
 ## A gateway to your sources
 
-The Data and Context Definition is a compact map inside your AI Operating Model. It tells the agent which system owns information, when to use it, which approved account and tool can reach it, and what may be processed or retained where. Notion provides a common foundation; it does not need to store every record.
+The Data and Context Definition is a compact map inside your Business Operating Model. It tells the agent which system owns information, when to use it, which approved account and tool can reach it, and what may be processed or retained where. Notion provides a common foundation; it does not need to store every record.
 
 A structured block such as YAML makes the selected routes explicit and consistently readable. Read it once for the relevant scope, then follow the routes the task needs. Reuse verified context while it remains applicable. The block is not executable access control, and formatting it as code does not make an AI host cache it automatically. Provider prompt caching, when available, reuses matching prompt prefixes; cached input still occupies context.
 
@@ -29,7 +29,7 @@ Keep useful names, native hierarchy and existing icons. New homes use the existi
 
 | Place | Existing method icon |
 | --- | --- |
-| AI Operating Model | [Root icon](https://raw.githubusercontent.com/onlinesourdough/OSM-plugin/47c354952b2b0daf9b1b846876d0dfbbe383b65d/assets/icon.png) |
+| Business Operating Model | [Root icon](https://raw.githubusercontent.com/onlinesourdough/OSM-plugin/47c354952b2b0daf9b1b846876d0dfbbe383b65d/assets/icon.png) |
 | Knowledge | [Knowledge icon](https://raw.githubusercontent.com/gustavonline/gustavonline/2b878911a0ddd8815833d67e7a326bfe186978b2/assets/notion-icons/osm/knowledge.png) |
 | Memory | [Memory icon](https://raw.githubusercontent.com/gustavonline/gustavonline/2b878911a0ddd8815833d67e7a326bfe186978b2/assets/notion-icons/osm/memory.png) |
 | Skills | [Skills icon](https://raw.githubusercontent.com/gustavonline/gustavonline/2b878911a0ddd8815833d67e7a326bfe186978b2/assets/notion-icons/osm/skills.png) |
@@ -91,9 +91,9 @@ Maintain useful new information, source changes and real review signals. Read be
 
 Keep private context and customer material in their chosen home. This guide contains generic methods and reference material; using it does not require making your own foundation public.
 
-## AI operating model home template
+## Business Operating Model home template
 
-A new private home is called AI operating model by default, including when the conversation is in another language. It starts with its Data and Context Definition, followed by its native databases. The owner can choose another name. Existing homes keep their identities and names unless a rename is requested. Setup fills the definition from the company's actual sources and verified destinations; onboarding explanations stay in the conversation.
+A new private home is called Business Operating Model by default, including when the conversation is in another language. It starts with its Data and Context Definition, followed by its native databases. The owner can choose another name. Existing homes keep their identities and names unless a rename is requested. Setup fills the definition from the company's actual sources and verified destinations; onboarding explanations stay in the conversation.
 
 During authorised new-home setup, include Content in the short plan. Reuse an adequate existing Notion store or authoritative external workflow, or propose one empty Content database where no suitable owner exists. Record a deferral only when the owner actually chooses it; an unanswered proposal remains an unresolved setup choice. An external workflow gets no parallel Notion store. Installation and normal existing-home resume create nothing; a deferred choice is not asked again until its condition is met. No personal Content methods or example records are automatically installed.
 

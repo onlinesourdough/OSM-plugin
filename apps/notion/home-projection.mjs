@@ -5,7 +5,7 @@ import { readContextRoute } from './context-route.mjs';
 import { contextIdentity, location, legacyLocations, readPanelSnapshot, stateRevision, replaceState } from './sources.mjs';
 import { notionId } from './notion-internal.mjs';
 
-// The Home projection is generated from one revision of the AI Operating Model's
+// The Home projection is generated from one revision of the Business Operating Model's
 // Data and Context Definition, which alone owns source and query identities. It maps
 // what OSM's own connection may list and read. Setup generates it; it is replaced whole
 // when that revision changes, refused without a revision, and never edited here or

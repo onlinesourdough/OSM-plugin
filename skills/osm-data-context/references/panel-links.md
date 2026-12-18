@@ -30,7 +30,7 @@ saved local source links:
 
 ## Home projection
 
-The AI Operating Model's Data and Context Definition is the one place that holds
+The Business Operating Model's Data and Context Definition is the one place that holds
 source and query identities. The optional adapter stores only a projection generated from one of
 its revisions; never edit that projection or keep it as a second map.
 
